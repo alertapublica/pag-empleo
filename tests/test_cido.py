@@ -45,6 +45,9 @@ class RssTest(unittest.TestCase):
         with self.assertRaises(LayoutError):
             cido.parse_rss("<rss><channel><item><title>x</title><link>http://cido.diba.cat/oposicions/1/x</link>"
                            "<description>sin ente</description></item></channel></rss>")
+        with self.assertRaises(LayoutError):
+            cido.parse_rss("<rss><channel><item><title>x</title><link>http://169.254.169.254/oposicions/1/x</link>"
+                           "<description><p><strong>Ens:</strong> Ens</p></description></item></channel></rss>")
 
 
 class CriteriosTest(unittest.TestCase):

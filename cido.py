@@ -78,6 +78,8 @@ def parse_rss(xml: str) -> list[dict]:
         match = ID.search(link)
         if not match:
             raise LayoutError(f"RSS: enlace sin identificador: {link!r}")
+        if urlsplit(link).hostname != "cido.diba.cat":  # se pide desde el runner: solo fichas del propio CIDO
+            raise LayoutError(f"RSS: enlace fuera del CIDO: {link!r}")
         datos = {}
         for p in BeautifulSoup(node.findtext("description") or "", "html.parser").find_all("p"):
             label = p.find("strong")

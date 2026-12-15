@@ -73,6 +73,13 @@ class CandidatosTest(unittest.TestCase):
         self.assertEqual(cuerpo.count("### "), 1)
         self.assertIn("zonafrancacadiz.com", cuerpo)
 
+    def test_el_texto_del_pag_no_da_formato_ni_menciona(self):
+        f = ficha(1)
+        f["titulo"] = "TÉCNICO @equipo [pulse](https://mal.example) <img src=x> *urgente*"
+        cuerpo, _ = candidatos.build([f], {}, set(), HOY)
+        self.assertIn("TÉCNICO @\u200bequipo \\[pulse\\](https://mal.example) \\<img src=x\\> \\*urgente\\*", cuerpo)
+        self.assertNotIn("@equipo", cuerpo)
+
 
 if __name__ == "__main__":
     unittest.main()
