@@ -38,7 +38,9 @@ def clave(ficha: dict) -> str:
 
 def pendientes(fichas: list[dict], criterios: dict) -> list[list[dict]]:
     """Fichas de interés agrupadas por órgano (sin distinguir mayúsculas ni tildes), sin los ya revisados."""
-    revisados = {originales.normal(k) for k in criterios.get("revisados", {}) if not k.startswith("_")}
+    # Sin el espacio invisible tras la @ ni las barras del escape, por si el nombre se copia del issue.
+    revisados = {originales.normal(k.replace("\u200b", "").replace("\\", ""))
+                 for k in criterios.get("revisados", {}) if not k.startswith("_")}
     grupos: dict[str, list[dict]] = defaultdict(list)
     for ficha in fichas:
         grupo = originales.normal(clave(ficha))
@@ -72,7 +74,7 @@ def build(fichas: list[dict], criterios: dict, dominios: set[str] | None, hoy: d
     for items in grupos:
         hosts = {h for i in items for campo in informe.ENLACES
                  for u in i["secciones"].get(campo, {}).get("enlaces", []) if (h := informe.dominio(u))}
-        visto = lambda h: f"{h} (ya visto en el portal)" if dominios and h in dominios else h  # noqa: E731
+        visto = lambda h: texto(f"{h} (ya visto en el portal)" if dominios and h in dominios else h)  # noqa: E731
         personal = Counter(texto(f'{i["campos"].get("Tipo de personal", "?")} / {i["campos"].get("Tipo de vía", "?")}')
                            for i in items)
         abiertas = sum(1 for i in items if informe.abierta(i, hoy))

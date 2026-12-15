@@ -80,6 +80,17 @@ class CandidatosTest(unittest.TestCase):
         self.assertIn("TÉCNICO @\u200bequipo \\[pulse\\](https://mal.example) \\<img src=x\\> \\*urgente\\*", cuerpo)
         self.assertNotIn("@equipo", cuerpo)
 
+    def test_revisado_copiado_del_encabezado_con_arroba(self):
+        f = ficha(1, organo="Instituto Valenciano de Investigaciones Agrarias (IVIA) @Valencia")
+        cuerpo, _ = candidatos.build([f], {}, set(), HOY)
+        self.assertIn("### Instituto Valenciano de Investigaciones Agrarias (IVIA) @\u200bValencia", cuerpo)
+        copiado = "Instituto Valenciano de Investigaciones Agrarias (IVIA) @\u200bValencia"
+        self.assertEqual(candidatos.build([f], {"revisados": {copiado: "fuente"}}, set(), HOY), ("", ""))
+
+    def test_dominio_raro_no_da_formato(self):
+        cuerpo, _ = candidatos.build([ficha(1, url="http://*ivia*/convocatorias")], {}, set(), HOY)
+        self.assertIn("Dominios: \\*ivia\\*.", cuerpo)
+
 
 if __name__ == "__main__":
     unittest.main()

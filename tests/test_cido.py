@@ -2,6 +2,7 @@ import json
 import tempfile
 import unittest
 import urllib.error
+import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -48,6 +49,17 @@ class RssTest(unittest.TestCase):
         with self.assertRaises(LayoutError):
             cido.parse_rss("<rss><channel><item><title>x</title><link>http://169.254.169.254/oposicions/1/x</link>"
                            "<description><p><strong>Ens:</strong> Ens</p></description></item></channel></rss>")
+
+    def test_solo_urls_y_redirecciones_del_cido(self):
+        self.assertTrue(cido.del_cido("http://CIDO.diba.cat/oposicions/1/x"))
+        self.assertTrue(cido.del_cido("https://cido.diba.cat:443/oposicions/1/x"))
+        self.assertFalse(cido.del_cido("ftp://cido.diba.cat/oposicions/1/x"))
+        self.assertFalse(cido.del_cido("https://cido.diba.cat.example/oposicions/1/x"))
+        handler, request = cido.SoloCido(), urllib.request.Request("https://cido.diba.cat/oposicions/1/x")
+        with self.assertRaises(urllib.error.HTTPError):
+            handler.redirect_request(request, None, 302, "Found", {}, "http://169.254.169.254/latest/")
+        self.assertEqual(handler.redirect_request(request, None, 302, "Found", {}, "https://cido.diba.cat/oposicions/1/y")
+                         .full_url, "https://cido.diba.cat/oposicions/1/y")
 
 
 class CriteriosTest(unittest.TestCase):
