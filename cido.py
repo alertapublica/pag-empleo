@@ -18,6 +18,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
@@ -66,6 +67,20 @@ def https(url: str) -> str:
     return "https://" + url.removeprefix("http://") if url.startswith("http://") else url
 
 
+def del_cido(url: str) -> bool:
+    parts = urlsplit(url)
+    return parts.scheme in ("http", "https") and parts.hostname == "cido.diba.cat"
+
+
+class SoloCido(urllib.request.HTTPRedirectHandler):
+    """Una redirección fuera del CIDO no se sigue: es un error de esa ficha."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not del_cido(newurl):
+            raise urllib.error.HTTPError(newurl, code, f"redirección fuera del CIDO: {newurl}", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def parse_rss(xml: str) -> list[dict]:
     """Elementos del RSS con los datos literales de la descripción («Número de referència», «Ens»…)."""
     try:
@@ -78,7 +93,7 @@ def parse_rss(xml: str) -> list[dict]:
         match = ID.search(link)
         if not match:
             raise LayoutError(f"RSS: enlace sin identificador: {link!r}")
-        if urlsplit(link).hostname != "cido.diba.cat":  # se pide desde el runner: solo fichas del propio CIDO
+        if not del_cido(link):  # se pide desde el runner: solo fichas del propio CIDO
             raise LayoutError(f"RSS: enlace fuera del CIDO: {link!r}")
         datos = {}
         for p in BeautifulSoup(node.findtext("description") or "", "html.parser").find_all("p"):
@@ -176,7 +191,7 @@ def parse_ficha(html: str, item: dict) -> dict:
 
 def fetch(url: str) -> str:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=60) as response:
+    with urllib.request.build_opener(SoloCido).open(request, timeout=60) as response:
         return response.read().decode("utf-8")
 
 
