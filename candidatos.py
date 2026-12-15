@@ -8,6 +8,7 @@ issue no notifica.
 """
 from __future__ import annotations
 
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date, datetime, timezone
@@ -19,6 +20,13 @@ from pag import DATOS, _load
 
 SALIDA = Path(__file__).parent / "candidatos.md"
 NUEVOS = Path(__file__).parent / "candidatos-nuevos.md"
+# El texto del PAG va al issue como Markdown: sin escapar podría dar formato, enlaces o HTML, y una @ mencionaría a
+# un usuario de GitHub (el espacio de ancho cero tras ella lo evita, como hace Dependabot).
+MARKDOWN = re.compile(r"([\\`*_\[\]<>|~#!])")
+
+
+def texto(valor: str) -> str:
+    return MARKDOWN.sub(r"\\\1", valor).replace("@", "@\u200b")
 
 
 def clave(ficha: dict) -> str:
@@ -48,7 +56,7 @@ def build(fichas: list[dict], criterios: dict, dominios: set[str] | None, hoy: d
                     key=lambda items: (_desde(items), max(i["ref"] for i in items)), reverse=True)
     if not grupos:
         return "", ""
-    nombre = lambda items: clave(max(items, key=lambda i: i["ref"]))  # noqa: E731
+    nombre = lambda items: texto(clave(max(items, key=lambda i: i["ref"])))  # noqa: E731
     out = [
         f"Convocantes de interés del PAG que aún no se han revisado como posible fuente del portal: "
         f"{len(grupos)} {'órgano' if len(grupos) == 1 else 'órganos'} (lista del {hoy.isoformat()}).",
@@ -65,7 +73,7 @@ def build(fichas: list[dict], criterios: dict, dominios: set[str] | None, hoy: d
         hosts = {h for i in items for campo in informe.ENLACES
                  for u in i["secciones"].get(campo, {}).get("enlaces", []) if (h := informe.dominio(u))}
         visto = lambda h: f"{h} (ya visto en el portal)" if dominios and h in dominios else h  # noqa: E731
-        personal = Counter(f'{i["campos"].get("Tipo de personal", "?")} / {i["campos"].get("Tipo de vía", "?")}'
+        personal = Counter(texto(f'{i["campos"].get("Tipo de personal", "?")} / {i["campos"].get("Tipo de vía", "?")}')
                            for i in items)
         abiertas = sum(1 for i in items if informe.abierta(i, hoy))
         out += [
@@ -75,7 +83,7 @@ def build(fichas: list[dict], criterios: dict, dominios: set[str] | None, hoy: d
             f"el {_desde(items)}; {abiertas} con plazo sin vencer.",
             f"- {'; '.join(f'{k}: {v}' for k, v in personal.most_common())}.",
             f"- Dominios: {', '.join(visto(h) for h in sorted(hosts)) or '—'}.",
-            *[f"- [{i['ref']}]({i['url']}) {i.get('titulo', '')}, "
+            *[f"- [{i['ref']}]({i['url']}) {texto(i.get('titulo', ''))}, "
               f"{'hasta el ' + i['plazo_fin'] if i.get('plazo_fin') else 'sin fecha de fin'}."
               for i in sorted(items, key=lambda i: -i["ref"])[:3]],
             "",

@@ -11,15 +11,16 @@ on:
         description: Solo si hoy no hay lectura y dentro del horario del robots.txt (lo usa el Worker)
         type: boolean
         default: false
-permissions:
-  contents: write
-  issues: write
+# Cada job pide lo suyo: el que mira si ya hay lectura solo lee.
+permissions: {}
 concurrency:
   group: noche
   cancel-in-progress: false
 jobs:
   hoy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     outputs:
       saltar: ${{ steps.mirar.outputs.saltar }}
     steps:
@@ -44,6 +45,9 @@ jobs:
     needs: hoy
     if: needs.hoy.outputs.saltar != 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
