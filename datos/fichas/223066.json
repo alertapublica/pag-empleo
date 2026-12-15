@@ -1,0 +1,62 @@
+{
+ "ref": 223066,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223066?selectorServicio=bolsa_empleo&selectorget=223066",
+ "titulo": "LETRADOS",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "NAVARRA",
+  "Titulación": "Licenciatura o Grado en Derecho",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Pública de Navarra"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "LETRADA/O ASESOR/A JURÍDICA/O",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/11/2026 Hasta el 23/11/2026. Veinte días naturales",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?submenu=yes&opcion=2",
+   "enlaces": [
+    "https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?submenu=yes&opcion=2"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": "2026-11-03",
+   "titulo": "Resolución de 26 de octubre de 2026, de la Universidad Pública de Navarra, por la que se convocan pruebas selectivas para la provisión de plaza de Letrada/o Asesor/a Jurídica/o.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/02/pdfs/BOE-A-2026-22958.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-04",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "15",
+  "idsProvincia": "31"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

@@ -1,0 +1,78 @@
+{
+ "ref": 223335,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223335?selectorServicio=bolsa_empleo&selectorget=223335",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Título universitario de grado o bien licenciatura, ingeniería superior o arquitectura, o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico superior de investigación, subescala de microscopía.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/",
+   "enlaces": [
+    "https://www.uv.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+   "enlaces": [
+    "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-19",
+   "titulo": "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Superior de Investigación.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24243.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  }
+ ]
+}

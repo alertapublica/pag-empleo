@@ -1,0 +1,72 @@
+{
+ "ref": 223421,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223421?selectorServicio=bolsa_empleo&selectorget=223421",
+ "titulo": "TÉCNICOS ESPECIALISTAS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Ciclo formativo de grado medio o superior en el ámbito de las ciencias ambientales o la agronomía, o titulación superior. Formación especializada (bloque II, punto 2.10 del Anexo II): Ámbito de las ciencias ambientales y la agronomía. Prevención de riesgos laborales. Conocimientos de informática.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Universidad de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala de técnicos especialistas de la UIB, subgrupo C1",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Isla de Mallorca.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seu.uib.cat/",
+   "enlaces": [
+    "https://seu.uib.cat/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución del rector de la Universidad de las Illes Balears de día 19 de noviembre de 2026 por la que se convoca un concurso de méritos para constituir las bolsas de trabajo temporal de personal técnico, de gestión y de administración y servicios de la Universidad de las Illes Balears.",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/151/1233656"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

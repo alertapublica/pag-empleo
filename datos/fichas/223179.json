@@ -1,0 +1,61 @@
+{
+ "ref": 223179,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223179?selectorServicio=bolsa_empleo&selectorget=223179",
+ "titulo": "INGENIERO SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Título de Ingeniero Industrial",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Sanidad"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA.html",
+   "enlaces": [
+    "https://ingesa.sanidad.gob.es/ingesa/RRHH-y-Empleo-INGESA.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 11/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://administracion.gob.es/PAG/ips",
+   "enlaces": [
+    "http://administracion.gob.es/PAG/ips"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-10",
+   "titulo": "Resolución de 30 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Ingeniero/a Superior.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23545.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-11",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

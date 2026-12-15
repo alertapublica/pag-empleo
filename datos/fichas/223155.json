@@ -1,0 +1,70 @@
+{
+ "ref": 223155,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223155?selectorServicio=bolsa_empleo&selectorget=223155",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "LA RIOJA",
+  "Titulación": "Licenciatura¿o¿Grado¿en¿Ciencias¿Químicas,¿Biología¿o¿Farmacia¿u otras¿titulaciones¿homologadas¿o¿equivalentes.¿",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Logroño"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "(Aguas)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 04/12/2026. veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.logrono.es/",
+   "enlaces": [
+    "https://www.logrono.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-07",
+   "titulo": "Resolución de 30 de octubre de 2026, del Ayuntamiento de Logroño (La Rioja), referente a la convocatoria para proveer una plaza",
+   "enlaces": [
+    "https://boe.es/boe/dias/2026/11/07/pdfs/BOE-A-2026-23360.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2025-12-09",
+   "titulo": "TÉCNICO/A SUPERIOR (Aguas): bases de la convocatoria para la provisión en propiedad de una plaza (turno libre",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=37862562-1-PDF-573638"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "17",
+  "idsProvincia": "26"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

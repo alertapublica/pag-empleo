@@ -1,0 +1,69 @@
+{
+ "ref": 222865,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222865?selectorServicio=bolsa_empleo&selectorget=222865",
+ "titulo": "INVESTIGADOR/LICENCIADO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Licenciatura. Ingeniería, Arquitectura. Grado o Máster.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "LÍNEA DE INVESTIGACIÓN: Fotocatálisis sostenible - LICT-2023-42",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 21/10/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-10-20",
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE UNA PLAZA DE INVESTIGADOR/A LICENCIADO/A.",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/166723.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-10-20",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1329/2026 de 14 de octubre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5095/pdf?id=845777"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-21",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

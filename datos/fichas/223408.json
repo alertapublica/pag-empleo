@@ -1,0 +1,79 @@
+{
+ "ref": 223408,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223408?selectorServicio=bolsa_empleo&selectorget=223408",
+ "titulo": "INFORMACIÓN Y ASISTENCIA (GRUPO PROFESIONAL I1)",
+ "plazas": [
+  "Convocadas: 181",
+  "Libres: 0",
+  "Internas: 147",
+  "Discapacidad general: 34",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Bachillerato o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat/promocion-interna-grupo-i1-oep-2026.html?faqId=bcdd07a244802a10VgnVCM100000dc381e0aRCRD",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat/promocion-interna-grupo-i1-oep-2026.html?faqId=bcdd07a244802a10VgnVCM100000dc381e0aRCRD"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 23/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/gestiones-trabajar-aeat.html",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/gestiones-trabajar-aeat.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para el ingreso, por promoción interna en el grupo profesional I1 sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria.",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Agencia_tributaria/Trabajar_AEAT/NoIx/PLaboral_conveniocolectivo/PI_Grupo_I1_OEP2026/Info_convocatoria/Bases_PLAB_PI_I1_f2.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 18 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para el ingreso, por promoción interna, como personal laboral fijo en el grupo profesional I1, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24530.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-23",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-23"
+  }
+ ]
+}

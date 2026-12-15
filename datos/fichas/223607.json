@@ -1,0 +1,68 @@
+{
+ "ref": 223607,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223607?selectorServicio=bolsa_empleo&selectorget=223607",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "PALENCIA",
+  "Titulación": "Diplomatura en Graduado Social, Diplomatura en Relaciones Laborales o Grado en Relaciones Laborales y Recursos Humanos, Licenciatura en Ciencias del Trabajo o aquel que habilite para el ejercicio de esta profesión regulada.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Palencia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a de Relaciones Laborales",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.aytopalencia.es/ayuntamiento/empleo-y-oposiciones/oposiciones-ayuntamiento",
+   "enlaces": [
+    "https://www.aytopalencia.es/ayuntamiento/empleo-y-oposiciones/oposiciones-ayuntamiento"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 08/01/2027.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25608.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "Acuerdo de la Junta de Gobierno Local, de 20 de noviembre de 2026, por el que se aprueban las bases y convocatoria del proceso selectivo de una plaza de Técnico/a de Relaciones Laborales, mediante oposición libre.",
+   "enlaces": [
+    "https://www.diputaciondepalencia.es/system/files/bop/2026/20261130-bop-143-Ordinario.pdf#page=20&zoom=100,0,0"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2027-01-08",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

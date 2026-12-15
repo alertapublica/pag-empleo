@@ -1,0 +1,68 @@
+{
+ "ref": 223614,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223614?selectorServicio=bolsa_empleo&selectorget=223614",
+ "titulo": "TECNICO",
+ "plazas": [
+  "Convocadas: 7",
+  "Libres: 6",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ASTURIAS",
+  "Titulación": "Título Universitario de Grado o de Doctor/a, Licenciatura, Ingeniería, Arquitectura o equivalentes.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Oviedo"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a de Administración General",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.oviedo.es/oferta-de-empleo-publico",
+   "enlaces": [
+    "https://sede.oviedo.es/oferta-de-empleo-publico"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Oviedo (Asturias), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25861.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": null,
+   "titulo": "Edicto. Convocatoria y bases para la provisión de siete plazas de Técnico/a de Administración General, una de ellas reservada al turno de discapacidad, incluidas en las ofertas de empleo público de 2025 y 2026.",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-09531&p_r_p_dispositionReference=2026-09531&p_r_p_dispositionDate=27%2F11%2F2026"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

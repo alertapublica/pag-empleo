@@ -1,0 +1,79 @@
+{
+ "ref": 223315,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223315?selectorServicio=bolsa_empleo&selectorget=223315",
+ "titulo": "INFORMACIÓN Y ASISTENCIA (GRUPO PROFESIONAL I2)",
+ "plazas": [
+  "Convocadas: 40",
+  "Libres: 0",
+  "Internas: 35",
+  "Discapacidad general: 5",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Grupo I2 para personal laboral grupos T4 y T5",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat/promocion-interna-grupo-i2-personal-2026.html?faqId=9c3391b4e01f0a10VgnVCM100000dc381e0aRCRD",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat/promocion-interna-grupo-i2-personal-2026.html?faqId=9c3391b4e01f0a10VgnVCM100000dc381e0aRCRD"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/10/2026 Hasta el 29/10/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.agenciatributaria.gob.es/Sede/procedimientoini/B201.shtml",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/Sede/procedimientoini/B201.shtml"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "17/11/2026: TRIBUNAL Curriculum vitae de los miembros del Tribunal calificador http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561303.pdf 17/11/2026: OTROS CALENDARIO PREVISTO. http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561300.pdf 07/11/2026: ADMITIDOS Y/O EXCLUIDOS PROVISIONAL Resolución de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se aprueban las relaciones provisionales de personas aspirantes admitidas y excluidas y se anuncia el lugar, fecha y hora de celebración del ejercicio único del proceso selectivo convocado por Resolución de 24 de septiembre de 2026(«Boletín Oficial del Estado» del 30), de la Presidencia de la Agencia Estatal de Administración Tributaria, para el ingreso, por promoción interna, en el grupo I2, para el personal laboral de los grupos profesionales T4 y T5, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561302.pdf 07/11/2026: ADMITIDOS Y/O EXCLUIDOS PROVISIONAL Resolución de 3 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se aprueba la relación provisional de personas admitidas y excluidas y se anuncia fecha, hora y lugar de celebración del ejercicio único del proceso selectivo para ingreso, por promoción interna, en el grupo I2, para el personal laboral de los grupos profesionales T4 y T5, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria, convocado por Resolución de 24 de septiembre de 2026. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23352",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561303.pdf",
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561300.pdf",
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_561302.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23352"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 24 de septiembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por promoción interna, en el grupo I2, para el personal laboral de los grupos profesionales T4 y T5, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/09/30/pdfs/BOE-A-2026-20318.pdf"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": null,
+   "titulo": "Resolución de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para el ingreso, por el sistema de promoción interna en el grupo I2 para el personal laboral de los grupos profesionales T4 y T5, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria.",
+   "enlaces": []
+  }
+ ],
+ "plazo_inicio": "2026-10-01",
+ "plazo_fin": "2026-10-29",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-11-18T02:07:27+00:00"
+}

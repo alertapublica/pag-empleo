@@ -1,0 +1,74 @@
+{
+ "ref": 223464,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223464?selectorServicio=bolsa_empleo&selectorget=223464",
+ "titulo": "TÉCNICOS SUPERIORES DE ADMINISTRACIÓN GENERAL",
+ "plazas": [
+  "Convocadas: 62",
+  "Libres: 56",
+  "Internas: 0",
+  "Discapacidad general: 6",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Grado, Licenciatura, Ingeniería o Arquitectura, o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Economía, Hacienda y Empleo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "http://www.comunidad.madrid/servicios/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 31/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-30",
+   "titulo": "ORDEN 2523/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos Superiores de Administración General, Grupo A, Subgrupo A1, de la Comunidad de Madrid.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/30/BOCM-20261130-2.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-31",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-31"
+  }
+ ]
+}

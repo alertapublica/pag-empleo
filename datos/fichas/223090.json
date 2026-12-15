@@ -1,0 +1,67 @@
+{
+ "ref": 223090,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223090?selectorServicio=bolsa_empleo&selectorget=223090",
+ "titulo": "TÉCNICOS SUPERIORES DE SALUD PÚBLICA",
+ "plazas": [
+  "Convocadas: 50",
+  "Libres: 47",
+  "Internas: 0",
+  "Discapacidad general: 3",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Licenciado en Psicología o Grado en Psicología o equivelente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Economía, Hacienda y Empleo"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidad Psicología",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid/",
+   "enlaces": [
+    "https://www.comunidad.madrid/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 05/11/2026 Hasta el 02/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-04",
+   "titulo": "ORDEN 2319/2026, de 16 de octubre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos Superiores de Salud Pública, Especialidad de Psicología, de Administración Especial, Grupo A, Subgrupo A1, de la Comunidad de Madrid.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/04/BOCM-20261104-3.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-05",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

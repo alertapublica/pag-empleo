@@ -1,0 +1,76 @@
+{
+ "ref": 223474,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223474?selectorServicio=bolsa_empleo&selectorget=223474",
+ "titulo": "AUXILIAR DE ARCHIVOS",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Bachillerato o técnico en formación profesional o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Palma"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://palma.sedipualba.es/carpetaciudadana/tramite.aspx?idtramite=13810",
+   "enlaces": [
+    "https://palma.sedipualba.es/carpetaciudadana/tramite.aspx?idtramite=13810"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-30",
+   "titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Palma (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-A-2026-25152.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-11-19",
+   "titulo": "ASES ESPECÍFICAS PARA CUBRIR DOS VACANTES DE AUXILIAR DE ARCHIVO POR EL SISTEMA DE CONCURSO OPOSICIÓN POR EL TURNO LIBRE, DE LA OFERTA PÚBLICA DE OCUPACIÓN DEL AÑO 2023",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/es/2026/12362/722382/departamento-de-seleccion-y-provision-de-recursos-"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-29"
+  }
+ ]
+}

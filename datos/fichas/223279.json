@@ -1,0 +1,56 @@
+{
+ "ref": 223279,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223279?selectorServicio=bolsa_empleo&selectorget=223279",
+ "titulo": "EDUCADOR/A DE PERSONAS CON DISCAPACIDAD",
+ "plazas": [
+  "Convocadas: 13",
+  "Libres: 11",
+  "Internas: 0",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Grado Universitario de Maestro en Educación Primaria con mención de Pedagogía Terapéutica, Grado en Educación Social, Grado en Pedagogía y Grado en Psicología",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Administración Autonómica"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleados-publicos.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleados-publicos.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 10 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Educador-a de Personas con Discapacidad de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/16/pdf/BOCYL-D-16112026-221-6.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

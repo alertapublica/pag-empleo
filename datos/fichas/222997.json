@@ -1,0 +1,61 @@
+{
+ "ref": 222997,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222997?selectorServicio=bolsa_empleo&selectorget=222997",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CATALUÑA",
+  "Titulación": "Grado oficial universitario en Física, Geografía o Ciencias Ambientales.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Departamento de Territorio, Vivienda y Transición Ecológica"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a medio/na de Audiovisual",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/10/2026 Hasta el 19/11/2026. Quince días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/",
+   "enlaces": [
+    "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA GENERALITAT DE CATALUNYA",
+   "fecha": "2026-10-29",
+   "titulo": "Resolución TER/3868/2026, de 26 de octubre, por la que se aprueba y se hace pública la convocatoria de los procesos de selección, mediante concurso-oposición, para la provisión, en régimen de contrato laboral indefinido fijo, de las plazas incluidas en la oferta pública de empleo del Servicio Meteorológico de Cataluña del año 20",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/PDF/9783/2177499.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-30",
+ "plazo_fin": "2026-11-19",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "9"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

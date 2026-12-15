@@ -1,0 +1,60 @@
+{
+ "id": 22541622,
+ "url": "https://cido.diba.cat/oposicions/22541622/1-plaaa-de-programador-informatic-area-dadministracia-i-informatica-generalitat-de-catalunya-institut-nacional-deducacia-fasica-de-catalunya-inefc",
+ "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+ "titulo": "1 plaça de Programador informàtic - Àrea d'administració i informàtica",
+ "campos": {
+  "Identificador": "20260326O240",
+  "Expedient": "ES/L003/26",
+  "Finalització de presentació de sol·licituds": "14/12/2026",
+  "Sistema de selecció": "Concurs oposició o valoració de mèrits i prova",
+  "Tipus de personal": "Laboral",
+  "Grup de titulació o assimilat": "A2 - Grau universitari (correspondència amb diplomatures)",
+  "Titulació requerida": "Títol universitari de grau mitjà o equivalent",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Anàlisi / Programació, Informàtica",
+  "Web de l'ens convocant": "https://web.gencat.cat/ca/generalitat/treballar-generalitat",
+  "Accés al tràmit": "https://tramits.gencat.cat/ca/tramits/"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://web.gencat.cat/ca/generalitat/treballar-generalitat"
+  ],
+  "Accés al tràmit": [
+   "https://tramits.gencat.cat/ca/tramits/"
+  ]
+ },
+ "plazo_fin": "2026-12-14",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-03-26",
+   "butlleti": "DOGC",
+   "numero": "9633",
+   "descripcion": "Oferta pública",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1040427&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427"
+   ]
+  },
+  {
+   "fecha": "2026-11-27",
+   "butlleti": "DOGC",
+   "numero": "9804",
+   "descripcion": "Bases específiques. Convocatòria. Temari",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060289&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060289"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22541622,
+  "url": "https://cido.diba.cat/oposicions/22541622/1-plaaa-de-programador-informatic-area-dadministracia-i-informatica-generalitat-de-catalunya-institut-nacional-deducacia-fasica-de-catalunya-inefc",
+  "titulo": "1 plaça de Programador informàtic - Àrea d'administració i informàtica",
+  "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+  "referencia": "20260326O240",
+  "publicada": "2026-11-27"
+ },
+ "leida": "2026-12-05T02:47:48+00:00"
+}

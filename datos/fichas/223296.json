@@ -1,0 +1,80 @@
+{
+ "ref": 223296,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223296?selectorServicio=bolsa_empleo&selectorget=223296",
+ "titulo": "ADMINISTRATIVO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "JAÉN",
+  "Titulación": "Bachiller o Técnico o titulación equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Jaén"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.aytojaen.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO",
+   "enlaces": [
+    "https://sede.aytojaen.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 11 de noviembre de 2026, del Ayuntamiento de Jaén, Gerencia Municipal de Urbanismo, referente a la convocatoria para proveer una plaza",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24078.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": null,
+   "titulo": "Anuncio de 18 de mayo de 2026, de la Gerencia Municipal de Urbanismo de Jaén, relativo a la convocatoria para la provisión en propiedad de 1 plaza de Administrativo, escala Administración General, subescala Administrativa, vacante en la plantilla de funcionarios de carrera de la Gerencia Municipal de Urbanismo, mediante el sistema de acceso de turno libre y procedimiento de selección de oposición. (PP. 1048/2026).",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/117/BOJA26-117-00001-6758-01_00337994.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "Rectificación de errores de las Bases que rigen la Convocatoria para la provisión en propiedad de 1 plaza de Administrativo, Escala Administración General, Subescala Administrativa, vacante en la plantilla de funcionarios de carrera de la Gerencia Municipal de Urbanismo, mediante el sistema de acceso de turno libre y procedimiento de selección de oposición.",
+   "enlaces": [
+    "https://bop.dipujaen.es/edicto/115568/N"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "Convocatoria para la provisión en propiedad de 1 plaza de Administrativo, Escala Administración General, Subescala Administrativa, vacante en la plantilla de funcionarios de carrera de la Gerencia Municipal de Urbanismo, mediante el sistema de acceso de turno libre y procedimiento de selección de oposición.",
+   "enlaces": [
+    "https://bop.dipujaen.es/descargarws.dip?fechaBoletin=2025-03-27&numeroEdicto=1051&boletinSuplemento=0&ejercicioBop=2025&tipo=bop&anioExpedienteEdicto=2025"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

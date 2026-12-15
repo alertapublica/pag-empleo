@@ -1,0 +1,93 @@
+{
+ "ref": 223394,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223394?selectorServicio=bolsa_empleo&selectorget=223394",
+ "titulo": "TITULADO DE GRADO MEDIO DE APOYO A LA DOCENCIA E INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Grado, Arquitectura Técnica, Ingeniería Técnica, Diplomatura Universitaria o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Cádiz"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico Observatorio Migraciones y Derechos Humanos SEA-EU NEXT",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://personal.uca.es/convocatoria-pas/",
+   "enlaces": [
+    "https://personal.uca.es/convocatoria-pas/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 11/12/2026. Ampliación de plazo",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uca.es/opencms/system/modules/sede/index",
+   "enlaces": [
+    "https://sede.uca.es/opencms/system/modules/sede/index"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "27/11/2026: MODIFICACIÓN Resolución de 23 de noviembre de 2026, de la Universidad de Cádiz, por la que se modifica la Resolución de 16 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para la contratación de Personal Técnico, de Gestión y de Administración y Servicios, mediante contrato de duración determinada vinculado a programas financiados con fondos europeos (BOJA núm. 226, de 23 de noviembre de 2026). https://www.juntadeandalucia.es/eboja/2026/230/BOJA26-230-00004-15642-01_00346869.pdf",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/230/BOJA26-230-00004-15642-01_00346869.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para la contratación de Personal Técnico, de Gestión y de Administración y Servicios, mediante contrato de duración determinada vinculados a programas financiados con fondos europeos.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/226/BOJA26-226-00014-15245-01_00346500.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "11"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  },
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "secciones",
+    "plazo_inicio",
+    "plazo_fin"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  }
+ ]
+}

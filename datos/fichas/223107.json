@@ -1,0 +1,67 @@
+{
+ "ref": 223107,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223107?selectorServicio=bolsa_empleo&selectorget=223107",
+ "titulo": "SUPERIOR FACULTATIVO",
+ "plazas": [
+  "Convocadas: 39",
+  "Libres: 36",
+  "Internas: 0",
+  "Discapacidad general: 3",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ANDALUCÍA",
+  "Titulación": "Título universitario oficial que habilite para el ejercicio de esta profesión regulada.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "ESPECIALIDAD VETERINARIA",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ws045.juntadeandalucia.es/empleadopublico/emp-cat-.html?p=/Categorias_Principales/&s=/Categorias_Principales/Procesos_Selectivos/",
+   "enlaces": [
+    "https://ws045.juntadeandalucia.es/empleadopublico/emp-cat-.html?p=/Categorias_Principales/&s=/Categorias_Principales/Procesos_Selectivos/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/11/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ws045.juntadeandalucia.es/empleadopublico/login?p=%2FCategorias_Principales%2F&resource=%2Fempleadopublico%2Femp-teaf-.html%3Fp%3D%2FCategorias_Principales%2F%26s%3D%2FCategorias_Principales%2FTramitacion_Electronica%2FProcesos_Selectivos_Priv%2FAcceso_Funcionario%2FAcceso_Libre_Fun_Priv%2F&s=%2FCategorias_Principales%2FTramitacion_Electronica%2FProcesos_Selectivos_Priv%2FAcceso_Funcionario%2FAcceso_Libre_Fun_Priv%2F",
+   "enlaces": [
+    "https://ws045.juntadeandalucia.es/empleadopublico/login?p=%2FCategorias_Principales%2F&resource=%2Fempleadopublico%2Femp-teaf-.html%3Fp%3D%2FCategorias_Principales%2F%26s%3D%2FCategorias_Principales%2FTramitacion_Electronica%2FProcesos_Selectivos_Priv%2FAcceso_Funcionario%2FAcceso_Libre_Fun_Priv%2F&s=%2FCategorias_Principales%2FTramitacion_Electronica%2FProcesos_Selectivos_Priv%2FAcceso_Funcionario%2FAcceso_Libre_Fun_Priv%2F"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-03",
+   "titulo": "Resolución de 27 de octubre de 2026, de la Dirección General de Recursos Humanos y Función Pública, por la que se convocan procesos selectivos de acceso libre para ingreso en diferentes especialidades del Cuerpo Superior Facultativo, en el ámbito de la Administración General de la Junta de Andalucía, correspondientes a las Ofertas de Empleo Público 2024 y 2025.",
+   "enlaces": [
+    "https://juntadeandalucia.es/boja/2026/212/BOJA26-212-00139-14306-01_00345536.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-04",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

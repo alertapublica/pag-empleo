@@ -1,0 +1,59 @@
+{
+ "ref": 223096,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223096?selectorServicio=bolsa_empleo&selectorget=223096",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Graduado en Educación Secundaria, Educación General Básica o Formación Profesional de Técnico o Técnico Auxiliar, o equivalentes",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General. (cocina/comedor)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://administracion.gob.es/empleopublico/ips",
+   "enlaces": [
+    "https://administracion.gob.es/empleopublico/ips"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-05",
+   "titulo": "Resolución de 28 de octubre de 2026, de la Dirección de la Agencia Estatal Boletín Oficial del Estado, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de Oficial/Oficiala Tercera de Oficios Auxiliares en la Secretaría General.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/05/pdfs/BOE-A-2026-23196.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-06",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

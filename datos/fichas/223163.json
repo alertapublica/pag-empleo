@@ -1,0 +1,72 @@
+{
+ "ref": 223163,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223163?selectorServicio=bolsa_empleo&selectorget=223163",
+ "titulo": "TECNÓLOGO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Estar en posesión de la titulación universitaria oficial de grado en Ingeniería en Tecnologías Industriales o grado en Ingeniería Mecánica o grado en Ingeniería Civil.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Tecnólogo o gestor superior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyecto de investigación «26I393 Desafíos y soluciones para la interoperabilidad ferroviaria en puentes de alta velocidad en el marco de la red transeuropea». Departamento de Ingeniería Mecánica y Construcción. Grupo de investigación: Cálculo de Estructuras y Mecánica Computacional.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-09",
+   "titulo": "RESOLUCIÓN de 30 de octubre de 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal tecnólogo o gestor superior para colaborar en el proyecto de investigación «26I393 Desafíos y soluciones para la interoperabilidad ferroviaria en puentes de alta velocidad en el marco de la red transeuropea». Departamento de Ingeniería Mecánica y Construcción. Grupo de investigación: Cálculo de Estructuras y Mecánica Computacional",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/09/pdf/2026_34388_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-06T02:07:30+00:00"
+}

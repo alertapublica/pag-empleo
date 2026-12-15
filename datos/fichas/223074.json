@@ -1,0 +1,68 @@
+{
+ "ref": 223074,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223074?selectorServicio=bolsa_empleo&selectorget=223074",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "Grado, Diplomado, Ingeniero Técnico, Arquitecto Técnico, o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Granada"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala de Gestión de Comunicación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://serviciopas.ugr.es/",
+   "enlaces": [
+    "http://serviciopas.ugr.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/11/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ugr.es/procs/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/",
+   "enlaces": [
+    "https://sede.ugr.es/procs/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-03",
+   "titulo": "Resolución de 27 de octubre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Gestión de Comunicación.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/03/pdfs/BOE-A-2026-23062.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-04",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "18"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-01T02:07:29+00:00"
+}

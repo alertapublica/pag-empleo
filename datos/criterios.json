@@ -1,0 +1,38 @@
+{
+ "incluir_organos": [],
+ "excluir_organos": [],
+ "revisados": {
+  "_nota": "Órganos del PAG ya revisados como posible fuente (nombre completo, sin distinguir mayúsculas ni tildes): no salen en el issue de candidatos (candidatos.py). El valor es la decisión y su motivo.",
+  "Empresa Pública para la Gestión del Turismo y del Deporte de Andalucía, S.A.": "fuera (2026-11-15): solo publica en el BOJA y el PAG; su listado propio es el portal de entidades de la Junta, sin estas convocatorias",
+  "Fundación Instituto de Investigación Sanitaria de las Illes Balears": "fuente: idisba",
+  "Corporació Catalana de Mitjans Audiovisuals": "fuente: ccma (la convocatoria del PAG con este órgano es de À Punt, atribuida por error)",
+  "Agencia Tributaria Canaria": "fuera: solo personal funcionario (oposiciones)",
+  "Departamento de Deportes": "fuera: departamento de la Generalitat de Catalunya (mismo criterio que en el CIDO)",
+  "Departamento de Territorio, Vivienda y Transición Ecológica": "fuera: departamento de la Generalitat de Catalunya (mismo criterio que en el CIDO)"
+ },
+ "cido": {
+  "_nota": "Entes y títulos del RSS del CIDO que no interesan (cido.py). Regex sin distinguir mayúsculas. incluir_entes (nombre exacto) prevalece sobre excluir_entes, pero no sobre excluir_titulos. En excluir_titulos, «ens» limita la regla a esos entes.",
+  "incluir_entes": [],
+  "excluir_entes": [
+   "^(?:Ajuntament|Consell Comarcal|Consell Insular|Diputació|Entitat Municipal Descentralitzada|Mancomunitat)\\b(?:(?! - ).)*$",
+   "^Àrea Metropolitana de Barcelona \\(AMB\\)$",
+   "^Generalitat de Catalunya - Departament\\b",
+   "^Ministerio\\b(?:(?! - ).)*$",
+   "^Universitat Internacional de Catalunya\\b",
+   "^Institut Químic de Sarrià\\b",
+   "^Universitat de Vic\\b",
+   "^Universitat de Manresa\\b"
+  ],
+  "excluir_titulos": [
+   {
+    "motivo": "profesorado",
+    "ens": "^Universitat\\b",
+    "titulo": "\\b(?:professor(?:a|at|s|es)?|profesor(?:a|es)?|personal\\s+docent|personal\\s+docente|docent(?:s)?|docente?s?|PDI|catedr[aá]tic[oa]s?|lecturer(?:s)?|teaching\\s+fellow(?:s)?)\\b"
+   },
+   {
+    "motivo": "bolsa",
+    "titulo": "\\b(?:bors(?:a|es)\\s+de\\s+(?:treball|places)|bols(?:a|as)\\s+de\\s+(?:trabajo|empleo|plazas)|llistes?\\s+d['’]espera|listas?\\s+de\\s+espera|talent\\s+pool)\\b"
+   }
+  ]
+ }
+}

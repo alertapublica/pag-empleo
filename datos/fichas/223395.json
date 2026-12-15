@@ -1,0 +1,76 @@
+{
+ "ref": 223395,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223395?selectorServicio=bolsa_empleo&selectorget=223395",
+ "titulo": "TÉCNICO TITULADO DE GRADO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ZARAGOZA",
+  "Titulación": "Grado o Diplomatura en Ingeniería Biomédica, Bioinformática, Ingeniería, Ingeniería Técnica Industrial o el título de Grado que habilite para el ejercicio de esta profesión regulada según establece la normativa vigente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Departamento de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a de Organización y Procesos (Unidad de Calidad)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "La plaza se oferta tanto por promoción interna como por turno libre.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones",
+   "enlaces": [
+    "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, de la Gerencia de Sector de Zaragoza II, por la que se convoca procedimiento selectivo para la provisión, con carácter temporal, de una plaza vacante de Personal Técnico Titulado de Grado Medio - Técnico/a de Organización y Procesos (Unidad de Calidad) en el Hospital Universitario “Miguel Servet” de Zaragoza.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476014910707"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "2",
+  "idsProvincia": "50"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-16"
+  }
+ ]
+}

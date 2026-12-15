@@ -1,0 +1,70 @@
+{
+ "ref": 223300,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223300?selectorServicio=bolsa_empleo&selectorget=223300",
+ "titulo": "ESCALA SUPERIOR DE ADMINISTRACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Grado, licenciatura, ingeniería, arquitectura.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/seleccionptgas/oposiciones/actual/",
+   "enlaces": [
+    "https://ssp.ua.es/es/seleccionptgas/oposiciones/actual/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 6 de noviembre de 2026, de la Universidad de Alicante, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Básica de Laboratorios de Ciencias y Tecnológicos y en la Escala Superior de Administración.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24093.pdf"
+   ]
+  },
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 30 de octubre de 2026, por la que se convoca un proceso selectivo para el ingreso en la escala superior de administración (grupo A, subgrupo A1) por el sistema de concurso-oposición. Referencia A02/26",
+   "enlaces": [
+    "https://dogv.gva.es/es/resultat-dogv?signatura=2026/34246"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

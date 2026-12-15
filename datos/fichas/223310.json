@@ -1,0 +1,94 @@
+{
+ "ref": 223310,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223310?selectorServicio=bolsa_empleo&selectorget=223310",
+ "titulo": "AUXILIAR ADMINISTRATIVO",
+ "plazas": [
+  "Convocadas: 40",
+  "Libres: 38",
+  "Internas: 0",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Complutense de Madrid"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "(concurso-oposición)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ucm.es/escala-auxiliar-administrativa-c2-libre-26-co",
+   "enlaces": [
+    "https://www.ucm.es/escala-auxiliar-administrativa-c2-libre-26-co"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ucm.es/opencms/system/modules/sede/index",
+   "enlaces": [
+    "https://sede.ucm.es/opencms/system/modules/sede/index"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución de 18 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se publica la convocatoria de procesos selectivos de acceso, por el sistema general de acceso libre, a Escalas de los Subgrupos A2, C1 y C2.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-17",
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se convocan procesos selectivos para ingreso, por el sistema general de acceso libre, en Escalas del Subgrupo A2, del Subgrupo C1 y del Subgrupo C2.",
+   "enlaces": [
+    "https://www.bocm.es/bocm-20261117-32"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-17",
+   "titulo": "Resolución de 29 de octubre de 2026, de la Universidad Complutense de Madrid, por la que se convoca Concurso-Oposición para ingreso por el sistema general de acceso libre, en la Escala Auxiliar Administrativa de la Universidad Complutense de Madrid.",
+   "enlaces": [
+    "https://bouc.ucm.es/pdf/6304.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  }
+ ]
+}

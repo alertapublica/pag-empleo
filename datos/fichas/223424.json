@@ -1,0 +1,71 @@
+{
+ "ref": 223424,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223424?selectorServicio=bolsa_empleo&selectorget=223424",
+ "titulo": "MAESTROS DE ARSENALES DE LA ARMADA",
+ "plazas": [
+  "Convocadas: 24",
+  "Libres: 0",
+  "Internas: 22",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Bachiller o Técnico",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://defensa.gob.es/portalservicios",
+   "enlaces": [
+    "http://defensa.gob.es/portalservicios"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 28/12/2026. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-25",
+   "titulo": "Resolución 430/38458/2026, de 17 de noviembre, de la Subsecretaría, por la que se convoca proceso selectivo para acceso, por el sistema de promoción interna, al Cuerpo de Maestros de Arsenales de la Armada.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24733.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-28",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-26T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-29T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-28"
+  }
+ ]
+}

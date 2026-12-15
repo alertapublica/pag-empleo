@@ -1,0 +1,85 @@
+{
+ "ref": 223510,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223510?selectorServicio=bolsa_empleo&selectorget=223510",
+ "titulo": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD",
+ "plazas": [
+  "Convocadas: 90",
+  "Libres: 90",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Facultativo/a Especialista o equivalente, de la especialidad a la que se presente en la categoría de Titulado/a Especialista en Ciencias de la Salud",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidad: ANATOMIA PATOLOGICA. 3 ANESTESIOLOGIA Y REANIMACION. 1 APARATO DIGESTIVO. 4 CARDIOLOGIA. 4 CIRUGIA GENERAL Y DEL APARATO DIGESTIVO. 5 CIRUGIA ORAL Y MAXILOFACIAL. 1 CIRUGIA ORTOPEDICA Y TRAUMATOLOGIA. 3 DERMATOLOGIA MEDICO QUIRURGICA Y VENEREOLOGIA. 1 ENDOCRINOLOGIA Y NUTRICION. 4 FARMACIA HOSPITALARIA. 2 FARMACOLOGIA CLINICA. 2 GERIATRIA. 1 HEMATOLOGIA Y HEMOTERAPIA. 2 MEDICINA DE URGENCIAS Y EMERGENCIAS. 4 MEDICINA FAMILIAR Y COMUNITARIA. 2 MEDICINA FISICA Y REHABILITACION. 3 MEDICINA INTENSIVA. 3 MEDICINA INTERNA. 8 MEDICINA NUCLEAR. 1 MEDICINA PREVENTIVA Y SALUD PÚBLICA. 1 MICROBIOLOGIA Y PARASITOLOGIA. 2 NEFROLOGIA. 1 NEUMOLOGIA. 3 NEUROCIRUGIA. 2 NEUROFISIOLOGIA CLINICA. 1 NEUROLOGIA. 2 OBSTETRICIA Y GINECOLOGIA. 3 OFTALMOLOGIA. 2 ONCOLOGIA MEDICA. 2 ONCOLOGIA RADIOTERAPICA. 3 OTORRINOLARINGOLOGIA. 3 PEDIATRIA Y SUS AREAS ESPECIFICAS. 1 PSICOLOGIA CLINICA. 2 PSIQUIATRIA. 2 RADIODIAGNOSTICO. 3 RADIOFISICA HOSPITALARIA. 1 UROLOGIA. 2",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "43 de las plazas son para Reserva militar (RM) y 4 para Reserva militar 10 años (RM 10 años)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/portalservicios/",
+   "enlaces": [
+    "https://www.defensa.gob.es/portalservicios/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "01/12/2026: OTROS GUIA SOLICITUDES IPS PERSONAL ESTATUTARIO OEP 2026 http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562867.pdf",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562867.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-01",
+   "titulo": "Resolución 430/38468/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Titulado/a Especialista en Ciencias de la Salud, Técnico/a Salud Pública, Titulado/a Sanitario, Enfermero/a, Enfermero/a especialista en Enfermería Obstétrico-Ginecológica (Matrona), Dietista-Nutricionista, Fisioterapeuta, Logopeda, Podólogo/a y Terapeuta Ocupacional en la Red Sanitaria Militar.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25207.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-02",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

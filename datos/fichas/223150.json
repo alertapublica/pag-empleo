@@ -1,0 +1,62 @@
+{
+ "ref": 223150,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223150?selectorServicio=bolsa_empleo&selectorget=223150",
+ "titulo": "PROFESOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "SALAMANCA",
+  "Titulación": "Doctor",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Salamanca"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Profesor Permanente Laboral vinculado Departamento Medicina",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 27/11/2026. quince días hábiles,",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.usal.es/procedimientos?param1=PROPDI",
+   "enlaces": [
+    "https://sede.usal.es/procedimientos?param1=PROPDI"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-06",
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, del Rectorado de la Universidad de Salamanca, por la que se convoca concurso público de acceso para la contratación de Profesor Ayudante Doctor en el marco de los procedimientos de creación de plazas en función de las reducciones docentes reconocidas en el plan de organización de la actividad académica, en áreas con elevadas necesidades docentes y más afectadas por jubilaciones, y de transformación de plazas de Profesor Asociado en plazas de Profesor Ayudante Doctor, aprobados por el Consejo de Gobierno de la Universidad de Salamanca.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/06/pdf/BOCYL-D-06112026-215-19.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7",
+  "idsProvincia": "37"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

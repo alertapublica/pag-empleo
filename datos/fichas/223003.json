@@ -1,0 +1,65 @@
+{
+ "ref": 223003,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223003?selectorServicio=bolsa_empleo&selectorget=223003",
+ "titulo": "LAVANDERA",
+ "plazas": [
+  "Convocadas: 6",
+  "Libres: 6",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Certificado de Escolaridad o equivalente",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Lavandero/a - Planchador/a.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Ceuta. 1",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.sanidad.gob.es/",
+   "enlaces": [
+    "http://www.sanidad.gob.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/11/2026 Hasta el 30/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://administracion.gob.es/PAG/ips",
+   "enlaces": [
+    "http://administracion.gob.es/PAG/ips"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-30",
+   "titulo": "Resolución de 16 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso-oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Lavandero/a Planchador/a",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/30/pdfs/BOE-A-2026-22742.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-03",
+ "plazo_fin": "2026-11-30",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

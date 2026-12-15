@@ -1,0 +1,50 @@
+{
+ "id": 22580743,
+ "url": "https://cido.diba.cat/oposicions/22580743/1-placa-de-director-museu-de-ciencies-naturals-de-barcelona",
+ "ens": "Museu de Ciències Naturals de Barcelona",
+ "titulo": "1 plaça de Director",
+ "campos": {
+  "Identificador": "20261130O8",
+  "Expedient": "N260000070",
+  "Finalització de presentació de sol·licituds": "15/01/2027",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Alta direcció",
+  "Grup de titulació o assimilat": "A1 - Grau universitari (correspondència amb llicenciatures)",
+  "Titulació requerida": "Vegeu les bases",
+  "Matèries": "Museus / Conservació"
+ },
+ "enlaces": {},
+ "plazo_fin": "2027-01-15",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-30",
+   "butlleti": "DOGC",
+   "numero": "9805",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060430&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060430"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "butlleti": "BOPB",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "http://bop.diba.cat/anunci/4019434",
+    "http://bop.diba.cat/anunci/4019434"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22580743,
+  "url": "https://cido.diba.cat/oposicions/22580743/1-placa-de-director-museu-de-ciencies-naturals-de-barcelona",
+  "titulo": "1 plaça de Director",
+  "ens": "Museu de Ciències Naturals de Barcelona",
+  "referencia": "20261130O8",
+  "publicada": "2026-11-30"
+ },
+ "leida": "2026-12-06T02:45:45+00:00"
+}

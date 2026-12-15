@@ -1,0 +1,71 @@
+{
+ "ref": 223573,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223573?selectorServicio=bolsa_empleo&selectorget=223573",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Oficiala de orquesta",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/12/2026 Hasta el 05/01/2027. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://lesarts.convoca.online/",
+   "enlaces": [
+    "https://lesarts.convoca.online/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-12-02",
+   "titulo": "RESOLUCIÓN de 25 de noviembre de 2026, de la Dirección General, por la que se convoca el proceso de selección para cubrir como personal laboral fijo el puesto de trabajo número 4008, oficial u oficiala de orquesta, correspondiente a la oferta de empleo público de 2024, por turno libre y mediante el sistema de concurso-oposición. Convocatoria 09/2026.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/12/02/pdf/2026_37502_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-03",
+ "plazo_fin": "2027-01-05",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-12-03T02:07:35+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-07T02:07:34+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-05"
+  }
+ ]
+}

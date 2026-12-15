@@ -1,0 +1,76 @@
+{
+ "ref": 223490,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223490?selectorServicio=bolsa_empleo&selectorget=223490",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "SEVILLA",
+  "Titulación": "Ver titulación en las bases",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a en el Departamento de Ingeniería y Soluciones.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Las solicitudes se presentarán a través del correo electrónico: seleccion.externa.sandetel@juntadeandalucia.es",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/administracion-general/ofertas-empleo-publico.html",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/administracion-general/ofertas-empleo-publico.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-30",
+   "titulo": "Acuerdo de 24 de noviembre de 2026, de la Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A., Medio Propio (SANDETEL), por el que se anuncia convocatoria pública del puesto con carácter indefinido, de un/a Técnico/a en el Departamento de Ingeniería y Soluciones.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/231/BOJA26-231-00011-15653-01_00346879.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "41"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

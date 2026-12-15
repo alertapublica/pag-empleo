@@ -1,0 +1,87 @@
+{
+ "ref": 223363,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223363?selectorServicio=bolsa_empleo&selectorget=223363",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Doctor",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Personal investigador júnior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "línea de investigación financiada «Literatura, cultura y discurso de género en lengua inglesa». Referencia: I-PI 78-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 04/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "20/05/2026: CORRECCIÓN DE ERRORES CORRECCIÓN DE ERRORES de la Resolución de 5 de mayo de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal investigador colaborador para colaborar con la línea de investigación financiada «Derivados de bases púricas y pirimidínicas inhibidoras del SARS-COV-2». Referencia: I-PI 36-26 https://dogv.gva.es/datos/2026/05/20/pdf/2026_16364_es.pdf",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/05/20/pdf/2026_16364_es.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN de 13 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal investigador júnior para colaborar con la línea de investigación financiada «Literatura, cultura y discurso de género en lengua inglesa». Referencia: I-PI 78-26",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/20/pdf/2026_32224_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-04"
+  }
+ ]
+}

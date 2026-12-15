@@ -1,0 +1,80 @@
+{
+ "ref": 223370,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223370?selectorServicio=bolsa_empleo&selectorget=223370",
+ "titulo": "PINCHE",
+ "plazas": [
+  "Convocadas: 35",
+  "Libres: 17",
+  "Internas: 15",
+  "Discapacidad general: 3",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Certificado de escolaridad o certificado equivalente,",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Riojano de Salud"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en las bases de la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 21/11/2026 Hasta el 21/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas",
+   "enlaces": [
+    "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "24/11/2026: CORRECCIÓN DE ERRORES PINCHE: corrección de error en la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo, OEP 2025 y 2026 https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498414-1-PDF-581113-X",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43498414-1-PDF-581113-X"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-20",
+   "titulo": "Resolución de 18 de noviembre de la Dirección de Recursos Humanos de la Gerencia del Servicio Riojano de Salud por la que se aprueba la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Pinche en el Servicio Riojano de Salud, correspondiente a la Oferta de Empleo Público de los años 2025 y 2026.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43432045-1-PDF-581043-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-21",
+ "plazo_fin": "2026-12-21",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  },
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "secciones"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  }
+ ]
+}

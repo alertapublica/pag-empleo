@@ -1,0 +1,89 @@
+{
+ "ref": 223308,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223308?selectorServicio=bolsa_empleo&selectorget=223308",
+ "titulo": "AUXILIAR DE BIBLIOTECA",
+ "plazas": [
+  "Convocadas: 27",
+  "Libres: 26",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Título de Bachiller o Técnico o equivalente de conformidad con las normas que resulten de aplicación.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Complutense de Madrid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala Técnica Auxiliar de Biblioteca.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-c1-2026",
+   "enlaces": [
+    "https://www.ucm.es/escala-tecnica-auxiliar-de-biblioteca-c1-2026"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ucm.es/opencms/system/modules/sede/index",
+   "enlaces": [
+    "https://sede.ucm.es/opencms/system/modules/sede/index"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución de 18 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se publica la convocatoria de procesos selectivos de acceso, por el sistema general de acceso libre, a Escalas de los Subgrupos A2, C1 y C2.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-17",
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se convocan procesos selectivos para ingreso, por el siste ma general de acceso libre, en Escalas del Subgrupo A2, del Subgrupo C1 y del Subgrupo C2.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/17/BOCM-20261117-32.PDF"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-17",
+   "titulo": "Resolución de 29 de octubre de 2026, de la Universidad Complutense de Madrid, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica Auxiliar de Biblioteca de la Universidad Complutense de Madrid.",
+   "enlaces": [
+    "https://bouc.ucm.es/pdf/6302.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  }
+ ]
+}

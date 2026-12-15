@@ -1,0 +1,72 @@
+{
+ "ref": 222919,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222919?selectorServicio=bolsa_empleo&selectorget=222919",
+ "titulo": "VIOLÍN TUTTI",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "Título Superior de Música, o el Título de Profesor Superior.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ayuntamiento de Granada"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.orquestaciudadgranada.es/",
+   "enlaces": [
+    "https://www.orquestaciudadgranada.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 24/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.muvac.com/es/browse/vacancies",
+   "enlaces": [
+    "https://www.muvac.com/es/browse/vacancies"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-26",
+   "titulo": "Resolución de 20 de octubre de 2026, del Ayuntamiento de Granada, Consorcio Granada para la Música, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/26/pdfs/BOE-A-2026-22362.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-10-19",
+   "titulo": "BASES PARA LA SELECCIÓN Y CONTRATACIÓN DE PERSONAL MÚSICO DE LA ORQUESTA “CIUDAD DE GRANADA” (VIOLÍN TUTTI)",
+   "enlaces": [
+    "https://bop.dipgra.es/publica/buscador-anuncios/anuncio/Bases-para-la-seleccion-y-contratacion-de-personal-musico-de-la-Orquesta-Ciudad-de-Granada-Violin-Tutti-00001/"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-24",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "18"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

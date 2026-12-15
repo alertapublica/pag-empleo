@@ -1,0 +1,69 @@
+{
+ "ref": 222819,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222819?selectorServicio=bolsa_empleo&selectorget=222819",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalentes",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Logroño"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "OFICIAL ALBAÑIL",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/10/2026 Hasta el 16/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sedeelectronica.logrono.es/wps/portal/web/inicio/sedeElectronica/",
+   "enlaces": [
+    "https://sedeelectronica.logrono.es/wps/portal/web/inicio/sedeElectronica/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-19",
+   "titulo": "Resolución de 14 de octubre de 2026, del Ayuntamiento de Logroño (La Rioja), referente a la convocatoria para proveer una plaza.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/19/pdfs/BOE-A-2026-21714.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2025-11-21",
+   "titulo": "OFICIAL ALBAÑIL: bases de la convocatoria de personal funcionario de carrera de una plaza, turno libre. OEP 2024",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=37590831-1-PDF-573267"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-20",
+ "plazo_fin": "2026-11-16",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-11-30T02:07:26+00:00"
+}

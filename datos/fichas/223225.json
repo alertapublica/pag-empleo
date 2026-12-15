@@ -1,0 +1,58 @@
+{
+ "ref": 223225,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223225?selectorServicio=bolsa_empleo&selectorget=223225",
+ "titulo": "OFICIAL PECUARIO",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Formación profesional de grado medio de la familia profesional agraria en cualquiera de las especialidades de producción agropecuaria y producción agroecológica.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de la Presidencia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/empleo-temporal.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/empleo-temporal.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 16/11/2026 Hasta el . La bolsa estará abierta de forma permanente",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/empleo-temporal.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/empleo-temporal.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": null,
+   "titulo": "ORDEN PRE/1212/2026, de 30 de octubre, por la que se convoca la constitución de la bolsa de empleo temporal de la categoría profesional de Oficial Pecuario de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/13/pdf/BOCYL-D-13112026-220-8.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-16",
+ "plazo_fin": null,
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-14T21:13:02+00:00",
+ "comprobada": "2026-12-12T02:07:29+00:00"
+}

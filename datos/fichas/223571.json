@@ -1,0 +1,78 @@
+{
+ "ref": 223571,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223571?selectorServicio=bolsa_empleo&selectorget=223571",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado universitario, diplomatura universitaria, ingeniería técnica, arquitectura técnica, o titulación equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a Medio/a de Conservación de Estructuras Anatómicas Humanas.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/sede-electronica/es/incidencies-comunicacions/incidencies comunicacions.html",
+   "enlaces": [
+    "https://www.uv.es/sede-electronica/es/incidencies-comunicacions/incidencies%20comunicacions.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/12/2026 Hasta el 18/12/2026. diez días hábiles,",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/pas/ nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf",
+   "enlaces": [
+    "https://www.uv.es/pas/%20nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-12-02",
+   "titulo": "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plaza de personal personal laboral fijo de la categoría de Técnico/a Medio/a de Conservación de Estructuras Anatómicas Humanas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25330.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-03",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-12-03T02:07:35+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-07T02:07:34+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  }
+ ]
+}

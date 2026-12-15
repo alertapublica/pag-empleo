@@ -1,0 +1,97 @@
+{
+ "ref": 223130,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223130?selectorServicio=bolsa_empleo&selectorget=223130",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Estar en posesión o en condiciones de obtener el título de licenciatura, ingeniería, arquitectura, grado o equivalente. En el caso de titulaciones obtenidas en el extranjero, deberá estar en posesión de la credencial que acredite su homologación o equivalencia.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "TECNÓLOGO SUPERIOR.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Línea de investigación financiada «Diseño de espacios de datos y gestión de datos abiertos». Referencia: I-PTGAI 55-26",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 20/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "18/11/2026: CORRECCIÓN DE ERRORES CORRECCIÓN DE ERRORES de la Resolución de 29 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal tecnólogo superior para colaborar con la línea de investigación financiada «Diseño de espacios de datos y gestión de datos abiertos». Referencia: I-PTGAI 55-26 https://dogv.gva.es/datos/2026/11/18/pdf/2026_35636_es.pdf",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/18/pdf/2026_35636_es.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-06",
+   "titulo": "RESOLUCIÓN de 29 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal tecnólogo superior para colaborar con la línea de investigación financiada «Diseño de espacios de datos y gestión de datos abiertos». Referencia: I-PTGAI 55-26.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/06/pdf/2026_34248_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-20",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-20T02:07:33+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-11-20"
+  },
+  {
+   "fecha": "2026-11-22T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-11-20"
+  }
+ ]
+}

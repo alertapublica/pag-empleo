@@ -1,0 +1,82 @@
+{
+ "ref": 223455,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223455?selectorServicio=bolsa_empleo&selectorget=223455",
+ "titulo": "TECNÓLOGO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Estar en posesión de la titulación universitaria oficial grado en Bioquímica i Biología Molecular u otras titulaciones equivalentes de la rama del conocimiento de la Bioquímica, la Biomedicina, la Biología o las Ciencias de la Salud.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Tecnólogo o gestor superior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "El proyecto de investigación «26I186 Evaluación del impacto en salud neurocognitiva de la exposición a contaminación atmosférica durante el climaterio (Namaste)», de la Unidad Predepartamental de Medicina. Grupo de investigación: Epidemiología Perinatal, Salud Ambiental e Investigación Clínica.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 14/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-26",
+   "titulo": "RESOLUCIÓN de 18 de noviembre de 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal tecnólogo o gestor superior para colaborar en el proyecto de investigación «26I186 Evaluación del impacto en salud neurocognitiva de la exposición a contaminación atmosférica durante el climaterio (Namaste)», de la Unidad Predepartamental de Medicina. Grupo de investigación: Epidemiología Perinatal, Salud Ambiental e Investigación Clínica.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/26/pdf/2026_36690_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-28T02:07:24+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-01T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-14"
+  }
+ ]
+}

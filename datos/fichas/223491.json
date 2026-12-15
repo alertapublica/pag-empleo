@@ -1,0 +1,85 @@
+{
+ "ref": 223491,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223491?selectorServicio=bolsa_empleo&selectorget=223491",
+ "titulo": "PROFESOR",
+ "plazas": [
+  "Convocadas: 6",
+  "Libres: 6",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MURCIA",
+  "Titulación": "Estar en posesión de la titulación de doctor y de la titulación previa indicada ene l perfil de cada plaza a la que concurse (ver Anexo l).",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Profesor Permanente Laboral",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/#elf_l1_Q29udm9jYXRvcmlhcyAyMDI1L0NQRF8wNV8yMDI1X1JfMTM1XzI1",
+   "enlaces": [
+    "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/#elf_l1_Q29udm9jYXRvcmlhcyAyMDI1L0NQRF8wNV8yMDI1X1JfMTM1XzI1"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "27/11/2026: OTROS MODELO CURRÍCULUM https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/#elf_l1_Q29uY3Vyc29zIGRlIFByb2Zlc29yYWRvIGVuIHZpZ29yL0NQRF8wNF8yMDI2 27/11/2026: OTROS INFORMACIÓN ADICIONAL SOBRE PROTECCIÓN DE DATOS EN MATERIA DE PROCESOS SELECTIVOS DE PERSONAL DEL CUD-AGA http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562191.pdf",
+   "enlaces": [
+    "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/#elf_l1_Q29uY3Vyc29zIGRlIFByb2Zlc29yYWRvIGVuIHZpZ29yL0NQRF8wNF8yMDI2",
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562191.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN R-152/26 DE 13 DE NOVIEMBRE DE 2026, DEL DIRECTOR DEL CENTRO UNIVERSITARIO DE LA DEFENSA UBICADO EN LA ACADEMIA GENERAL DEL AIRE Y DEL ESPACIO, POR LA QUE SE CONVOCA CONCURSO DE CONTRATACIÓN DE PERSONAL DOCENTE E INVESTIGADOR EN LA MODALIDAD DE PROFESOR PERMANENTE LABORAL (CUPO GENERAL) (CPD_03/2026).",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_777265.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-11-27",
+   "titulo": "Resolución R-152/26 de 13 de noviembre de 2026, del Director del Centro Universitario de la Defensa ubicado en la Academia General del Aire y del Espacio, por la que se convoca concurso de contratación de personal docente e investigador en la modalidad de Profesor Permanente Laboral (CPD_03/2026).",
+   "enlaces": []
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "14",
+  "idsProvincia": "30"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

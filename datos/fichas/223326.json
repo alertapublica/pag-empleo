@@ -1,0 +1,66 @@
+{
+ "ref": 223326,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223326?selectorServicio=bolsa_empleo&selectorget=223326",
+ "titulo": "CATEDRÁTICOS DE MÚSICA Y ARTES ESCÉNICAS",
+ "plazas": [
+  "Convocadas: 34",
+  "Libres: 30",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente, título superior de enseñanzas artísticas equivalente a Licenciatura o Grado o aquella titulación equivalente a efectos de docencia.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Educación, Ciencia y Universidades"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Varias especialidades en la convocatoria.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid/educacion/docentes",
+   "enlaces": [
+    "https://www.comunidad.madrid/educacion/docentes"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 18/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, de la Dirección General de Recursos Humanos, por la que se convoca procedimiento de ingreso al Cuerpo de Catedráticos de Música y Artes Escénicas.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/18/BOCM-20261118-12.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-19T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

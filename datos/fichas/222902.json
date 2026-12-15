@@ -1,0 +1,57 @@
+{
+ "ref": 222902,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222902?selectorServicio=bolsa_empleo&selectorget=222902",
+ "titulo": "GESTIÓN DE EMPLEO",
+ "plazas": [
+  "Convocadas: 84",
+  "Libres: 79",
+  "Internas: 0",
+  "Discapacidad general: 5",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Grado, Diplomado, Ingeniero Técnico, Arquitecto Técnico o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Economía, Hacienda y Empleo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/10/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-10-23",
+   "titulo": "ORDEN 2244/2026, de 7 de octubre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos y Diplomados Especialistas, Escala de Gestión de Empleo, de Administración Especial, Grupo A, Subgrupo A2, de la Comunidad de Madrid.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/23/BOCM-20261023-2.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-26",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

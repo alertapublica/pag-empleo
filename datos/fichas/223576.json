@@ -1,0 +1,77 @@
+{
+ "ref": 223576,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223576?selectorServicio=bolsa_empleo&selectorget=223576",
+ "titulo": "TÉCNICO DE ÁREA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ARAGÓN",
+  "Titulación": "Grado Universitario/Licenciatura.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Departamento de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Área de Transferencia del Conocimiento, Unidad de Formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Formación específica: Postgrado o formación mínima de 300 horas en Competencias y Desarrollo de Recursos Humanos.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/",
+   "enlaces": [
+    "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/12/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1",
+   "enlaces": [
+    "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-12-02",
+   "titulo": "RESOLUCIÓN de 18 de noviembre de 2026, de la Dirección Gerencia del Instituto Aragonés de Ciencias de la Salud (IACS), por la que se convoca un proceso selectivo para cubrir, con carácter fijo, una plaza vacante de Técnico/ a de Área, Área de Transferencia del Conocimiento, Unidad de Formación, en la plantilla del Instituto Aragonés de Ciencias de la Salud incluida en la Oferta de Empleo Público para el año 2024 en el ámbito de la Administración General de la Comunidad Autónoma de Aragón.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477486010808"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-03",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "2"
+ },
+ "leida": "2026-12-03T02:07:35+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-07T02:07:34+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

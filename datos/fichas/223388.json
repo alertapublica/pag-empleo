@@ -1,0 +1,82 @@
+{
+ "ref": 223388,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223388?selectorServicio=bolsa_empleo&selectorget=223388",
+ "titulo": "AUXILIAR DE ARCHIVOS, BIBLIOTECAS Y MUSEOS",
+ "plazas": [
+  "Convocadas: 0",
+  "Libres: 0",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Bachiller o Técnico",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Cultura"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cambio de régimen jurídico",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.cultura.gob.es/portada.html",
+   "enlaces": [
+    "https://www.cultura.gob.es/portada.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "30/09/2026: APROBADO Resolución de 23 de septiembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han superado el proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, convocado por Resolución de 13 de noviembre de 2025. https://www.boe.es/boe/dias/2026/09/30/pdfs/BOE-A-2026-20320.pdf 05/12/2025: MODIFICACIÓN Resolución de 1 de diciembre de 2025, de la Subsecretaría, por la que se modifica la composición del órgano de selección del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, convocado por Resolución de 13 de noviembre de 2025. https://www.boe.es/boe/dias/2025/12/05/pdfs/BOE-A-2025-24752.pdf",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/09/30/pdfs/BOE-A-2026-20320.pdf",
+    "https://www.boe.es/boe/dias/2025/12/05/pdfs/BOE-A-2025-24752.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24535.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

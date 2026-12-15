@@ -1,0 +1,66 @@
+{
+ "ref": 223204,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223204?selectorServicio=bolsa_empleo&selectorget=223204",
+ "titulo": "TÉCNICA MEDIA DE GESTIÓN CULTURAL Y PATRIMONIO",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado universitario, diplomatura universitaria, ingeniería técnica, arquitectura técnica, o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Poseer el certificado acreditativo de conocimientos de valenciano del nivel C1. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "1 puesto mediante el sistema de oposición y 1 mediante el sistema de concurso–oposición. (ver convocatoria).",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es",
+   "enlaces": [
+    "https://www.uv.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 26/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+   "enlaces": [
+    "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 28 de octubre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Media de Gestión Cultural y Patrimonio.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/12/pdfs/BOE-A-2026-23722.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

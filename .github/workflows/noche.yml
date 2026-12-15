@@ -1,0 +1,106 @@
+name: Lectura nocturna
+on:
+  # La lanza el Worker empleo-cron del portal a las 2:07, 3:07 y 5:07 UTC (dentro del horario del robots.txt del PAG,
+  # 01:00-06:45 GMT) con si_falta. El cron de GitHub se saltaba ejecuciones (15/11 y 16/11) o llegaba tarde (09:27).
+  workflow_dispatch:
+    inputs:
+      max:
+        description: Peticiones como máximo
+        default: "200"
+      si_falta:
+        description: Solo si hoy no hay lectura y dentro del horario del robots.txt (lo usa el Worker)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: noche
+  cancel-in-progress: false
+jobs:
+  hoy:
+    runs-on: ubuntu-latest
+    outputs:
+      saltar: ${{ steps.mirar.outputs.saltar }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 50
+      - id: mirar
+        # Los intentos del Worker (si_falta) no hacen nada si ya está la lectura del día o llegan fuera de horario;
+        # a mano siempre se lee. Se mira origin/main por si otra lectura terminó mientras esta esperaba en la cola.
+        run: |
+          if [ "${{ inputs.si_falta }}" = "true" ]; then
+            git fetch -q --depth=50 origin main
+            if git log origin/main --format=%s | grep -qx "datos: lectura nocturna $(date -u +%F)"; then
+              echo "Ya hay lectura de hoy."
+              echo "saltar=true" >> "$GITHUB_OUTPUT"
+            elif [ "$(date -u +%H)" -lt 1 ] || [ "$(date -u +%H)" -ge 6 ]; then
+              echo "Fuera del horario del robots.txt del PAG (01:00-06:45 GMT)."
+              echo "saltar=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+  leer:
+    needs: hoy
+    if: needs.hoy.outputs.saltar != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest
+      - name: Leer fichas
+        env:
+          MAX: ${{ inputs.max || '200' }}
+        run: python pag.py --max "$MAX"
+      - name: Explorar webs originales de interés
+        if: success() || failure()
+        run: python originales.py --max 20 --pausa 15
+      - name: CIDO (Cataluña)
+        if: success() || failure()
+        run: python cido.py --max 120 --pausa 6
+      - name: Informe
+        if: success() || failure()
+        run: python informe.py
+      - name: Guardar
+        if: success() || failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos
+          if [ -f informe.md ]; then git add informe.md; fi
+          git diff --cached --quiet || git commit -m "datos: lectura nocturna $(date -u +%F)"
+          # Si main avanzó durante la lectura (un PR fusionado), el push fallaría y se perdería la lectura del día.
+          git pull --rebase
+          git push
+      # Órganos de interés que aún no están en `revisados` de datos/criterios.json: un único issue que se crea, se
+      # actualiza y se cierra solo, como el del clasificador del portal. Editar el cuerpo no notifica: los órganos
+      # vistos hoy por primera vez van además en un comentario.
+      - name: Avisar de candidatos sin revisar
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITULO: "Candidatos a fuente sin revisar"
+        run: |
+          python candidatos.py
+          NUM=$(gh issue list --state open --label candidatos --json number,title \
+            --jq "map(select(.title == env.TITULO)) | .[0].number // empty")
+          if [ ! -s candidatos.md ]; then
+            if [ -n "$NUM" ]; then
+              gh issue close "$NUM" --comment "Ya no queda ningún candidato por revisar."
+            fi
+          elif [ -z "$NUM" ]; then
+            gh label create candidatos --color 0E8A16 --description "Candidatos a fuente del portal" 2>/dev/null || true
+            gh issue create --title "$TITULO" --label candidatos --body-file candidatos.md
+          else
+            if [ "$(gh issue view "$NUM" --json body --jq .body)" != "$(cat candidatos.md)" ]; then
+              gh issue edit "$NUM" --body-file candidatos.md
+            fi
+            if [ -s candidatos-nuevos.md ]; then
+              gh issue comment "$NUM" --body-file candidatos-nuevos.md
+            fi
+          fi

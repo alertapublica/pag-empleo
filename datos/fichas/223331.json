@@ -1,0 +1,72 @@
+{
+ "ref": 223331,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223331?selectorServicio=bolsa_empleo&selectorget=223331",
+ "titulo": "TÉCNICA BÁSICA DE LABORATORIOS",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Bachiller o técnico o técnica de formación profesional o equivalente,",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver rerquisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "(Departamento de Ingeniería Mecánica y Construcción)",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 02/12/2026. diez días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-18",
+   "titulo": "Resolución de 11 de noviembre de 2026, de la Universidad Jaume I, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica Básica de Laboratorios.",
+   "enlaces": [
+    "https://www.boe.es/legislacion/otros_diarios_oficiales.php#boletines_provinciales"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-02"
+  }
+ ]
+}

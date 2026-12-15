@@ -1,0 +1,68 @@
+{
+ "ref": 223132,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223132?selectorServicio=bolsa_empleo&selectorget=223132",
+ "titulo": "INVESTIGADOR EN FORMACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado/Licenciatura en Física",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Nuclear applications for care: medical physics, dosimetry and personalize treatment. (NACARE). CPI-26-621. (CIPROM/2026/032)», Programa Prometeo para grupos de investigación de Excelencia de la Conselleria de Educación, Cultura, Universidades y Empleo (actualmente Conselleria de Educación, Cultura y Universidades), ayudas convocadas, para el ejercicio 2026, mediante la Resolución de 27 de junio de 2025.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 20/11/2026.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "27/10/2026: CORRECCIÓN DE ERRORES CORRECCIÓN DE ERRORES de la Resolución de 16 de octubre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varios proyectos de investigación https://dogv.gva.es/datos/2026/10/27/pdf/2026_33606_es.pdf",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/10/27/pdf/2026_33606_es.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN de 23 de octubre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varios proyectos de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/10/30/pdf/2026_33533_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-20",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

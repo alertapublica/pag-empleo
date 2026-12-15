@@ -1,0 +1,56 @@
+{
+ "ref": 223611,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223611?selectorServicio=bolsa_empleo&selectorget=223611",
+ "titulo": "INGENIERO TÉCNICO AGRÍCOLA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CANARIAS",
+  "Titulación": "Ingeniero Técnico Agrícola (plan 1992), el cual deberá corresponder al nivel 2 (grado) del Marco Español de Cualificaciones para la Educación Superior (MECES) y el nivel 6, del Marco Europeo de Cualificaciones (EQF); o grado en ingeniería agrícola y del medio rural.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 23/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites",
+   "enlaces": [
+    "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANARIAS",
+   "fecha": null,
+   "titulo": "Instituto Canario de Investigaciones Agrarias.- Resolución de 23 de octubre de 2026, de la Presidenta, por la que se aprueba la convocatoria para la selección y urgente contratación, mediante contrato de actividades científico-técnicas, de un Ingeniero Técnico Agrícola (ITA), Grupo II, conforme al artículo 23 bis de la Ley 14/2011, de 11 de junio, de la Ciencia, la Tecnología y la Innovación, y para la constitución de una lista de reserva de la categoría convocada.",
+   "enlaces": [
+    "https://sede.gobiernodecanarias.org/boc/boc-a-2026-246-4292.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2026-12-23",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "5"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

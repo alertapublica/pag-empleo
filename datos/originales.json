@@ -1,0 +1,1458 @@
+{
+ "https://juntadeandalucia.es/organismos/epgtd.html": {
+  "url": "https://juntadeandalucia.es/organismos/epgtd.html",
+  "organos": [
+   "Empresa Pública para la Gestión del Turismo y del Deporte de Andalucía, S.A."
+  ],
+  "referencias": [
+   223159,
+   223161,
+   223162
+  ],
+  "dominio_coincide": true,
+  "estado": "revision_manual",
+  "error": "robots.txt no disponible: HTTP 307",
+  "consultada": "2026-11-15T09:05:58+00:00"
+ },
+ "http://reg.redsara.es/": {
+  "url": "http://reg.redsara.es/",
+  "organos": [
+   "Gestión de Emergencias de las Illes Balears"
+  ],
+  "referencias": [
+   223234
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "robots.txt no disponible: HTTP 302",
+  "consultada": "2026-12-01T02:46:18+00:00"
+ },
+ "https://www.caib.es/webgoib/es/w/gestion-emergencias-islas-baleares": {
+  "url": "https://www.caib.es/webgoib/es/w/gestion-emergencias-islas-baleares",
+  "organos": [
+   "Gestión de Emergencias de las Illes Balears"
+  ],
+  "referencias": [
+   223234
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.caib.es/webgoib/es/w/gestion-emergencias-islas-baleares",
+  "titulo": "Gestión de Emergencias de las Illes Balears (GEIB) - Web GOIB",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Sala de prensa",
+    "url": "https://www.caib.es/pidip2front/jsp/ca/convocatories/?lang=es"
+   },
+   {
+    "titulo": "Sala de prensa",
+    "url": "https://www.caib.es/pidip2front/jsp/ca/convocatories/?lang=ca"
+   },
+   {
+    "titulo": "Sala de prensa",
+    "url": "https://www.caib.es/pidip2front/jsp/es/convocatorias/?lang=es"
+   }
+  ],
+  "consultada": "2026-12-01T02:46:18+00:00"
+ },
+ "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/": {
+  "url": "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/",
+  "organos": [
+   "Departamento de Territorio, Vivienda y Transición Ecológica"
+  ],
+  "referencias": [
+   222996,
+   222997
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/",
+  "titulo": "Convocatòries de personal | Meteocat",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Saltar al contingut principal",
+    "url": "https://www.meteo.cat/wpweb/transparencia-i-bon-govern/contractacio/convocatories-de-personal/"
+   },
+   {
+    "titulo": "A l’Acord s’estableixen els criteris i procediment per a la creació i funcionament de la borsa de treball del SMC.",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2023/05/17065628/Bases-borsa-SMC-Signatures_signed.pdf"
+   },
+   {
+    "titulo": "Resolució de 26 d’octubre de 2026",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/10/29111135/BASES-OPO-2024-definitiu-signat.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC11/TRAM/26",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/31064943/SMC11-26-Convocatooria-Tecnic-de-RAM.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC07/TDT01/26",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/30104936/Tecnics_TDT_2026_convocatoria_externa.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC08/EOM02/26",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/30104937/Oferta_Tecnic_EOM_convocatoria_externa.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC10/CQD01R/26",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/31064942/Oferta_Tecnic_CQD-Reforc.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC09/SC01R/26",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/31064944/Oferta_Tecnic_SC-Reforc.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC03/TECSIS/26.",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/05/19101427/Tecnic-Sistemes-Definitiu.pdf"
+   },
+   {
+    "titulo": "Resolució de 26 de novembre",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2025/12/02111459/BASES_OPO_2022_TIC_2025-3a_convocatoria.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC06/SELRH/26.",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/07/22121842/SMC06_26_Convocatoria_Tecnic_seleccio.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatòria SMC04-26/EPV",
+    "url": "https://static-m.meteo.cat/wordpressweb/wp-content/uploads/2026/06/04064653/SMC04-26-Convocatoria-EPV-26-Tecnic-Prediccio-Estiu-26-.pdf"
+   }
+  ],
+  "consultada": "2026-11-17T02:49:22+00:00"
+ },
+ "https://www.muvac.com/es": {
+  "url": "https://www.muvac.com/es",
+  "organos": [
+   "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+  ],
+  "referencias": [
+   222949
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "robots.txt no legible",
+  "consultada": "2026-11-17T02:49:22+00:00"
+ },
+ "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo": {
+  "url": "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo",
+  "organos": [
+   "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+  ],
+  "referencias": [
+   223588,
+   223606
+  ],
+  "dominio_coincide": true,
+  "estado": "leida",
+  "url_final": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/",
+  "titulo": "Ofertas de trabajo | Home",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Menú principal",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/"
+   },
+   {
+    "titulo": "Trabajo",
+    "url": "http://www.idisba.es/es/trabajo/"
+   },
+   {
+    "titulo": "ES",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/"
+   },
+   {
+    "titulo": "EN",
+    "url": "https://www.idisba.es/en/jobs/employment/"
+   },
+   {
+    "titulo": "Trabajo",
+    "url": "http://www.idisba.es/es/trabajo"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Red de Investigación en Cronicidad, Atención Primaria y Prevención y Promoción de la Salud» (RICAPPS)",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/5117/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-red-de-"
+   },
+   {
+    "titulo": "2026-62-NAGAP Bases (PDF 463,03 Kb)",
+    "url": "http://www.idisba.es/media/upload/pdf/boib-2026-62-nagap-es-bases_1796798028.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado superior de apoyo a la investigación, del grupo profesional A, para el proyecto «Vesículas extracelulares derivadas de células madre educadas en sustratos biomimét",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/5116/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-a-pa"
+   },
+   {
+    "titulo": "2026-61-NAIDISBA Bases (PDF 314,88 Kb)",
+    "url": "http://www.idisba.es/media/upload/pdf/boib-2026-61-naidisba-es-bases_1796112278.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Entender las interacciones entre vesículas extracelulares y matriz extracelular mediante hidrogeles biom",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende"
+   },
+   {
+    "titulo": "2026-55-NAHUSE Bases (PDF 246,19 Kb)",
+    "url": "http://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-bases_1795764930.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir dos plazas de técnico o técnica de grado superior de apoyo a la investigación, del grupo profesional C, para el proyecto «Empowering healthy lifestyle behaviour through personalised intervention portfoli",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/5114/convocatoria-del-proceso-selectivo-para-cubrir-dos-plazas-de-tecnico-o-tecnica-de-grado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-c-p"
+   },
+   {
+    "titulo": "2026-59-INIDISBA Bases (PDF 396,87 Kb)",
+    "url": "http://www.idisba.es/media/upload/pdf/boib-2026-59-inidisba-es-bases_1795419451.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado medio de apoyo a la investigación, del grupo profesional B, para el proyecto «Empowering healthy lifestyle behaviour through personalised intervention portfolios t",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/5113/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-medio-de-apoyo-a-la-investigacion-del-grupo-profesional-b-para-"
+   },
+   {
+    "titulo": "2026-58-INIDISBA Bases (PDF 404,52 Kb)",
+    "url": "http://www.idisba.es/media/upload/pdf/boib-2026-58-inidisba-es-bases_1795418586.pdf"
+   },
+   {
+    "titulo": "",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/2"
+   },
+   {
+    "titulo": "",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/23"
+   },
+   {
+    "titulo": "1",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/1"
+   },
+   {
+    "titulo": "3",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/3"
+   },
+   {
+    "titulo": "4",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/4"
+   },
+   {
+    "titulo": "5",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/5"
+   },
+   {
+    "titulo": "6",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/6"
+   },
+   {
+    "titulo": "7",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/7"
+   },
+   {
+    "titulo": "8",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/8"
+   },
+   {
+    "titulo": "9",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/9"
+   },
+   {
+    "titulo": "10",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/10"
+   },
+   {
+    "titulo": "Ofertas de trabajo",
+    "url": "http://www.idisba.es/es/trabajo/ofertas-de-trabajo"
+   },
+   {
+    "titulo": "Convocatorias OPE de estabilización",
+    "url": "http://www.idisba.es/es/trabajo/convocatorias-ope-estabilizacion/"
+   }
+  ],
+  "consultada": "2026-12-15T02:46:00+00:00",
+  "fallos_consecutivos": 0,
+  "seguimiento_pendiente": "Presupuesto total o límite de cuatro peticiones por host alcanzado"
+ },
+ "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/": {
+  "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/",
+  "organos": [
+   "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+  ],
+  "referencias": [
+   222912
+  ],
+  "dominio_coincide": true,
+  "estado": "leida",
+  "url_final": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/",
+  "titulo": "Ofertas de trabajo | Home",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Menú principal",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/"
+   },
+   {
+    "titulo": "EN",
+    "url": "https://www.idisba.es/en/jobs/employment/"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Entender las interacciones entre vesículas extracelulares y matriz extracelular mediante hidrogeles biom",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende"
+   },
+   {
+    "titulo": "2026-55-NAHUSE Bases (PDF 246,19 Kb)",
+    "url": "https://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-bases_1795764930.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir dos plazas de técnico o técnica de grado superior de apoyo a la investigación, del grupo profesional C, para el proyecto «Empowering healthy lifestyle behaviour through personalised intervention portfoli",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5114/convocatoria-del-proceso-selectivo-para-cubrir-dos-plazas-de-tecnico-o-tecnica-de-grado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-c-p"
+   },
+   {
+    "titulo": "2026-59-INIDISBA Bases (PDF 396,87 Kb)",
+    "url": "https://www.idisba.es/media/upload/pdf/boib-2026-59-inidisba-es-bases_1795419451.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado medio de apoyo a la investigación, del grupo profesional B, para el proyecto «Empowering healthy lifestyle behaviour through personalised intervention portfolios t",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5113/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-medio-de-apoyo-a-la-investigacion-del-grupo-profesional-b-para-"
+   },
+   {
+    "titulo": "2026-58-INIDISBA Bases (PDF 404,52 Kb)",
+    "url": "https://www.idisba.es/media/upload/pdf/boib-2026-58-inidisba-es-bases_1795418586.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «PRD25_132: ANGIOMOD. Modulació molecular de l’angiogènesi per afavorir la recuperació funcional de l’ict",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5112/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-prd25-1"
+   },
+   {
+    "titulo": "2026-56-NAHUSE Bases (PDF 405,46 Kb)",
+    "url": "https://www.idisba.es/media/upload/pdf/boib-2026-56-nahuse-es-bases_1795080659.pdf"
+   },
+   {
+    "titulo": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado superior de apoyo a la investigación, del grupo profesional A, para el proyecto «EXPOSOMICS as strategy to explore determinants and develop personalized lifestyle ",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5111/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-a-pa"
+   },
+   {
+    "titulo": "2026-57-NAHUSE Bases (PDF 489,42 Kb)",
+    "url": "https://www.idisba.es/media/upload/pdf/boib-2026-57-nahuse-es-bases_1794809692.pdf"
+   },
+   {
+    "titulo": "",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/2"
+   },
+   {
+    "titulo": "",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/23"
+   },
+   {
+    "titulo": "1",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/1"
+   },
+   {
+    "titulo": "3",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/3"
+   },
+   {
+    "titulo": "4",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/4"
+   },
+   {
+    "titulo": "5",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/5"
+   },
+   {
+    "titulo": "6",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/6"
+   },
+   {
+    "titulo": "7",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/7"
+   },
+   {
+    "titulo": "8",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/8"
+   },
+   {
+    "titulo": "9",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/9"
+   },
+   {
+    "titulo": "10",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/page/10"
+   },
+   {
+    "titulo": "Ofertas de trabajo",
+    "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo"
+   },
+   {
+    "titulo": "Convocatorias OPE de estabilización",
+    "url": "https://www.idisba.es/es/trabajo/convocatorias-ope-estabilizacion/"
+   }
+  ],
+  "consultada": "2026-12-02T02:46:31+00:00",
+  "seccion_empleo": {
+   "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende",
+   "titulo": "Ofertas de trabajo | Home",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "Menú principal",
+     "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende"
+    },
+    {
+     "titulo": "CA",
+     "url": "https://www.idisba.es/ca/treball/ofertes-de-treball/5115/convocatoria-del-proces-selectiu-per-cobrir-una-placa-d-investigador-o-investigadora-postdoctoral-del-grup-professional-a-per-al-projecte-entender-las"
+    },
+    {
+     "titulo": "EN",
+     "url": "https://www.idisba.es/en/jobs/employment/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende"
+    },
+    {
+     "titulo": "Ofertas de trabajo",
+     "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo"
+    },
+    {
+     "titulo": "2026-55-NAHUSE Bases (PDF 246,19 Kb)",
+     "url": "https://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-bases_1795764930.pdf"
+    },
+    {
+     "titulo": "idisba.protecciondatos@idisba.es",
+     "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/\\\"mailto:idisba.protecciondatos@idisba.es\\\""
+    },
+    {
+     "titulo": "Agencia Española de Protección de Datos",
+     "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/\\\"https:/www.aepd.es/\\\""
+    },
+    {
+     "titulo": "Convocatorias OPE de estabilización",
+     "url": "https://www.idisba.es/es/trabajo/convocatorias-ope-estabilizacion/"
+    }
+   ]
+  }
+ },
+ "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965": {
+  "url": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965",
+  "organos": [
+   "Agencia Tributaria Canaria"
+  ],
+  "referencias": [
+   223360
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965",
+  "titulo": "Sede electrónica de la Agencia Tributaria Canaria",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Resolución nº 19/2024 de 23/04/2024 de la Presidenta de la ATC por la que se amplía el plazo de presentación de solicitudes, vía telemática, para la participación en las pruebas selectivas convocadas en el BOC nº 64 de 01/04/2024",
+    "url": "https://agenciatributariacanaria.convoca.online/processDetail.html?id=343919c6-0092-401f-9761-08dc36a2ab2d&type=0"
+   },
+   {
+    "titulo": "Decreto 450/2023, de 27 de diciembre, por el que se aprueba la Oferta de Empleo Público de la Agencia Tributaria Canaria para el año 2023.",
+    "url": "http://www.gobiernodecanarias.org/boc/2023/253/020.html"
+   },
+   {
+    "titulo": "Resolución de 12 de enero de 2022, de la Directora de la Agencia Tributaria Canaria, por la que dispone la publicación del Acuerdo del Consejo Rector de 17 de diciembre de 2021, que aprueba los criterios generales que regirán los procesos selectivos ",
+    "url": "https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=78996"
+   },
+   {
+    "titulo": "Decreto 8/2011, de 27 de enero por el que se regula el acceso de las personas con discapacidad al empleo público, a la provisión de puestos de trabajo y a la formación en la Administración Pública de la Comunidad Autónoma de Canarias",
+    "url": "https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=64835"
+   },
+   {
+    "titulo": "Modelo 700: Concepto 411 abono de tasas por la inscripción en la convocatoria",
+    "url": "https://sede.gobiernodecanarias.org/tributos/jsf/publico/presentacion/formularios/mod700/formulario.jsp"
+   }
+  ],
+  "consultada": "2026-12-12T02:45:50+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8969": {
+  "url": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8969",
+  "organos": [
+   "Agencia Tributaria Canaria"
+  ],
+  "referencias": [
+   223361
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8969",
+  "titulo": "Sede electrónica de la Agencia Tributaria Canaria",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Resolución de la Presidenta de la Agencia Tributaria Canario por la que se amplía el plazo de presentación de solicitudes para la participación en las pruebas selectivas convocadas en Boletín Oficial de Canarias número 254, de 29 de diciembre de 2023",
+    "url": "https://agenciatributariacanaria.convoca.online/processDetail.html?id=1b3baf92-2cc1-435c-e4d3-08dc1690cf8c&type=0"
+   },
+   {
+    "titulo": "Decreto 219/2024, de 26 de diciembre, por el que se aprueba la Oferta de Empleo Público de la Agencia Tributaria Canaria para el año 2024.",
+    "url": "http://www.gobiernodecanarias.org/boc/2024/260/4450.html"
+   },
+   {
+    "titulo": "Resolución de 12 de enero de 2022, de la Directora de la Agencia Tributaria Canaria, por la que dispone la publicación del Acuerdo del Consejo Rector de 17 de diciembre de 2021, que aprueba los criterios generales que regirán los procesos selectivos ",
+    "url": "https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=78996"
+   },
+   {
+    "titulo": "Decreto 8/2011, 27 enero, por el que se regula el acceso de las personas con discapacidad al empleo público, a la provisión de puestos de trabajo y a la formación en la Administración pública de la Comunidad Autónoma de Canarias",
+    "url": "https://www.gobiernodecanarias.org/juriscan/ficha.jsp?id=64835"
+   },
+   {
+    "titulo": "Modelo 700: Concepto 411 abono tasas para inscripción pruebas selectivas del personal",
+    "url": "https://sede.gobiernodecanarias.org/tributos/jsf/publico/presentacion/formularios/mod700/formulario.jsp"
+   }
+  ],
+  "consultada": "2026-12-12T02:45:50+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www3.gobiernodecanarias.org/tributos/atc/jsf/publico/administracion/procesosSelectivos/inicio.jsp": {
+  "url": "https://www3.gobiernodecanarias.org/tributos/atc/jsf/publico/administracion/procesosSelectivos/inicio.jsp",
+  "organos": [
+   "Agencia Tributaria Canaria"
+  ],
+  "referencias": [
+   223361
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "Enlace no disponible: HTTP 404; revisar manualmente",
+  "consultada": "2026-12-15T02:46:00+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://selecciocacvsa.iformalia.es/": {
+  "url": "https://selecciocacvsa.iformalia.es/",
+  "organos": [
+   "Corporació Catalana de Mitjans Audiovisuals",
+   "Corporación Audiovisual de la Comunitat Valenciana, SA (CACVSA)"
+  ],
+  "referencias": [
+   223400,
+   223401
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://selecciocacvsa.iformalia.es/",
+  "titulo": "Adecco",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "BASES CONVOCATORIA",
+    "url": "https://selecciocacvsa.iformalia.es/"
+   },
+   {
+    "titulo": "Bolsas de empleo",
+    "url": "https://selecciocacvsa.iformalia.es/bolsas-empleo"
+   }
+  ],
+  "consultada": "2026-12-08T02:46:30+00:00",
+  "fallos_consecutivos": 0,
+  "seccion_empleo": {
+   "url": "https://selecciocacvsa.iformalia.es/bolsas-empleo/",
+   "titulo": "Adecco",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "BASES CONVOCATORIA",
+     "url": "https://selecciocacvsa.iformalia.es/"
+    },
+    {
+     "titulo": "Bolsas de empleo",
+     "url": "https://selecciocacvsa.iformalia.es/bolsas-empleo"
+    },
+    {
+     "titulo": "DESCARGAR",
+     "url": "https://selecciocacvsa.iformalia.es/bolsas-empleo/"
+    }
+   ]
+  }
+ },
+ "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones": {
+  "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones",
+  "organos": [
+   "Departamento de Sanidad"
+  ],
+  "referencias": [
+   223395
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones",
+  "titulo": "Oposiciones. Gobierno de Aragón",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Salto a contenido",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones"
+   },
+   {
+    "titulo": "Participar en una oposición",
+    "url": "https://www.aragon.es/-/empleo-publico-en-aragon-convocatorias"
+   },
+   {
+    "titulo": "Empleo, empresa y otras entidades",
+    "url": "https://www.aragon.es/temas/empleo-empresa-entidades"
+   },
+   {
+    "titulo": "Empleo en el Sistema Aragonés de Salud",
+    "url": "https://www.aragon.es/temas/salud/empleo-sistema-salud"
+   },
+   {
+    "titulo": "Normativa de selección y provisión",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/informacion-general/normativa-de-seleccion-y-provision"
+   },
+   {
+    "titulo": "Ir a Acceso al empleo",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo"
+   },
+   {
+    "titulo": "Procesos de estabilización (Ley 20/2021)",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/procesos-de-estabilizaci%C3%B3n-ley-20/2021-"
+   },
+   {
+    "titulo": "Plazas de dificil cobertura",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/plazas-de-dificil-cobertura"
+   },
+   {
+    "titulo": "Empleo temporal",
+    "url": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/empleo-temporal"
+   },
+   {
+    "titulo": "Inscripción online",
+    "url": "https://empleo.salud.aragon.es/saludmeritos/"
+   },
+   {
+    "titulo": "Conductores",
+    "url": "https://www.aragon.es/-/conductores.-oposiciones.-todas-las-convocatorias"
+   },
+   {
+    "titulo": "Facultativos Especialistas de Área por Convocatorias",
+    "url": "https://www.aragon.es/-/facultativos-especialistas-de-area-por-convocatorias"
+   },
+   {
+    "titulo": "Ingenieros Superiores",
+    "url": "https://www.aragon.es/-/ingenieros-superiores.-oposiciones.-todas-las-convocatorias"
+   },
+   {
+    "titulo": "Ingenieros Técnicos",
+    "url": "https://www.aragon.es/-/ingenieros-tecnicos.-oposiciones.-todas-las-convocatorias"
+   },
+   {
+    "titulo": "Peluquero",
+    "url": "https://www.aragon.es/-/convocatorias-de-peluquero"
+   }
+  ],
+  "consultada": "2026-12-15T02:46:00+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www.muvac.com/es/": {
+  "url": "https://www.muvac.com/es/",
+  "organos": [
+   "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+  ],
+  "referencias": [
+   223402
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "robots.txt no legible",
+  "consultada": "2026-12-15T02:46:00+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://ivia.gva.es/es/convocatorias-personal-temporal": {
+  "url": "https://ivia.gva.es/es/convocatorias-personal-temporal",
+  "organos": [
+   "Instituto Valenciano de Investigaciones Agrarias (IVIA)"
+  ],
+  "referencias": [
+   223492,
+   223493,
+   223494,
+   223495,
+   223496,
+   223497,
+   223498
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://ivia.gva.es/es/convocatorias-personal-temporal",
+  "titulo": "Convocatorias personal temporal - IVIA - Generalitat Valenciana",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Saltar al contenido",
+    "url": "https://ivia.gva.es/es/convocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Empleo",
+    "url": "https://ivia.gva.es/es/contrataciones"
+   },
+   {
+    "titulo": "Convocatorias oposiciones",
+    "url": "https://ivia.gva.es/es/convocatorias-oposiciones"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 30/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-30/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 29/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-29/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 28/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-28/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 10/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-10/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 09/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-09/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 04/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-04/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 03/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-03/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 31/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-31/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 22/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-22/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 19/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-19/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 17/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-17/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 12/2026 y 13/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-12/2026-y-13/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 32/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-32/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 27/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-27/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 26/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-26/2026-1?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 25/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-25/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 24/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-24/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 23/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-23/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 11/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-11/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   },
+   {
+    "titulo": "Convocatoria contratación laboral temporal número 08/2026",
+    "url": "https://ivia.gva.es/es/-/convocatoria-contrataci%C3%B3n-laboral-temporal-n%C3%BAmero-08/2026?redirect=%2Fes%2Fconvocatorias-personal-temporal"
+   }
+  ],
+  "consultada": "2026-12-09T02:45:42+00:00",
+  "fallos_consecutivos": 0,
+  "seccion_empleo": {
+   "url": "https://ivia.gva.es/es/contrataciones",
+   "titulo": "Empleo - IVIA - Generalitat Valenciana",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "Empleo",
+     "url": "https://ivia.gva.es/es/contrataciones"
+    },
+    {
+     "titulo": "Convocatorias oposiciones",
+     "url": "https://ivia.gva.es/es/convocatorias-oposiciones"
+    },
+    {
+     "titulo": "Convocatorias personal temporal",
+     "url": "https://ivia.gva.es/es/convocatorias-personal-temporal"
+    }
+   ]
+  }
+ },
+ "https://tramits.gencat.cat/ca/tramits/": {
+  "url": "https://tramits.gencat.cat/ca/tramits/",
+  "organos": [
+   "Departamento de Deportes"
+  ],
+  "referencias": [
+   223503,
+   223504,
+   223505,
+   223506,
+   223507,
+   223508
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "robots.txt no legible",
+  "consultada": "2026-12-09T02:45:42+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://lesarts.convoca.online/": {
+  "url": "https://lesarts.convoca.online/",
+  "organos": [
+   "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+  ],
+  "referencias": [
+   223573
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://lesarts.convoca.online/",
+  "titulo": "Este navegador no es soportado por Convoca.",
+  "ofertas_estructuradas": [],
+  "enlaces": [],
+  "consultada": "2026-12-10T02:14:31+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1": {
+  "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1",
+  "organos": [
+   "Departamento de Sanidad"
+  ],
+  "referencias": [
+   223576
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1",
+  "titulo": "Procesos selectivos convocados por el Instituto Aragonés de Ciencias de la Salud (IACS). Gobierno de Aragón",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Participar en una oposición",
+    "url": "https://www.aragon.es/-/empleo-publico-en-aragon-convocatorias"
+   },
+   {
+    "titulo": "Empleo, empresa y otras entidades",
+    "url": "https://www.aragon.es/temas/empleo-empresa-entidades"
+   },
+   {
+    "titulo": "Bolsa de empleo y temporal",
+    "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico/bolsa-empleo-temporal"
+   },
+   {
+    "titulo": "Trámites de Empleo, empresa y otras entidades",
+    "url": "https://www.aragon.es/tramites/empleo-empresa-entidades"
+   },
+   {
+    "titulo": "Empleo público",
+    "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico"
+   },
+   {
+    "titulo": "Documentalistas",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-documentalistas-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Técnicos/as superiores de apoyo a la investigación",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-tecnicos-as-superiores-de-apoyo-a-la-investigacion-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Titulado superior de apoyo a la investigación clínica (Grupo C)",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-titulado-superior-de-apoyo-a-la-investigacion-clinica-grupo-c-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Técnicos/as de Formación Profesional de apoyo a la investigación",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-tecnicos-as-de-fp-de-apoyo-a-la-investigacion-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Técnicos de gestión de proyectos",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-tecnicos-de-gestion-de-proyectos-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Administrativos",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-administrativos-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Técnicos/as de área",
+    "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1/proceso-de-seleccion-de-la-categoria-de-tecnicos-as-de-area-para-el-instituto-aragones-de-ciencias-de-la-salud-iacs"
+   },
+   {
+    "titulo": "Decreto 122/1986, de 19 de diciembre, de la Diputación General de Aragón, regulador del Instituto Aragonés de Administración Pública y de la selección, formación y perfeccionamiento del personal de la Comunidad Autónoma de Aragón.",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=492847502725"
+   },
+   {
+    "titulo": "Decreto 176/2001, de 15 de diciembre, del Gobierno de Aragón, por el que se aprueba la Oferta de Empleo Público para 2021 en el ámbito de Administración General de la Comunidad Autónoma de Aragón.",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1199379765151"
+   },
+   {
+    "titulo": "Decreto 297/2023, de 27 de diciembre, del Gobierno de Aragón, por el que se aprueba la oferta de empleo público para 2023 en el ámbito de Administración General de la Comunidad Autónoma de Aragón",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1310277440303"
+   },
+   {
+    "titulo": "Decreto 158/2022, de 2 de noviembre, del Gobierno de Aragón, por el que se aprueba la Oferta de Empleo Público para 2022 en el ámbito de Administración General de la Comunidad Autónoma de Aragón",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1245757664444&type=pdf"
+   },
+   {
+    "titulo": "CORRECCIÓN de errores de 2 de noviembre de 2022 del Gobierno de Aragón, por el que se aprueba la Oferta de Empleo Público para 2022 en el ámbito de Administración General de la Comunidad Autónoma de Aragón.",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1260721420303"
+   },
+   {
+    "titulo": "Resolución de 8 de abril de 2026 de la Directora del Instituto Aragonés de Administración Pública, por la que se hace público el resultado del sorteo previsto en el artículo 17 del Decreto 122/1986, de 19 de diciembre, de la Diputación General de Ara",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1444627690404"
+   },
+   {
+    "titulo": "Decreto 201/2024, de 29 de noviembre, del Gobierno de Aragón, por el que se aprueba la Oferta de Empleo Público para 2024 en el ámbito de Administración General de la Comunidad Autónoma de Aragón.",
+    "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1365243700707"
+   },
+   {
+    "titulo": "Página web del IACS. Trabaja con nosotros",
+    "url": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/"
+   }
+  ],
+  "consultada": "2026-12-10T02:14:31+00:00",
+  "fallos_consecutivos": 0,
+  "seccion_empleo": {
+   "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico",
+   "titulo": "Empleo público. Trámites Gobierno de Aragón.",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "Salto a contenido",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico"
+    },
+    {
+     "titulo": "Participar en una oposición",
+     "url": "https://www.aragon.es/-/empleo-publico-en-aragon-convocatorias"
+    },
+    {
+     "titulo": "Empleo, empresa y otras entidades",
+     "url": "https://www.aragon.es/temas/empleo-empresa-entidades"
+    },
+    {
+     "titulo": "Empleo, empresa y otras entidades",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades"
+    },
+    {
+     "titulo": "Trámites de Asociaciones, fundaciones y colegios profesionales",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/asociaciones-fundaciones-colegios-profesionales"
+    },
+    {
+     "titulo": "Trámites de Ayudas y subvenciones en empleo, empresa y otras entidades",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/ayudas-subvenciones-empleo-empresa-entidades"
+    },
+    {
+     "titulo": "Trámites de Cooperativas y sociedades laborales",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/cooperativas-sociedades-laborales"
+    },
+    {
+     "titulo": "Trámites de Economía",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/economia"
+    },
+    {
+     "titulo": "Trámites de Empleo y formación para el empleo",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/formacion-empleo"
+    },
+    {
+     "titulo": "Trámites de Empresa",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empresa"
+    },
+    {
+     "titulo": "Trámites de Estadísticas de empleo, empresa y otras entidades",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/estadisticas-empleo-empresa-entidades"
+    },
+    {
+     "titulo": "Trámites de Inserción laboral y discapacidad",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/insercion-laboral-discapacidad"
+    },
+    {
+     "titulo": "Trámites de Mediación de seguros",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/mediacion-seguros"
+    },
+    {
+     "titulo": "Trámites de Personas emprendedoras y autónomas",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/personas-emprendedoras-autonomas"
+    },
+    {
+     "titulo": "Trámites de Prevención de riesgos laborales",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/prevencion-riesgos-laborales"
+    },
+    {
+     "titulo": "Trámites de Relaciones laborales y regulación de empleo",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/relaciones-laborales-regulacion-empleo"
+    },
+    {
+     "titulo": "Bolsa de empleo y temporal (79)",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico/bolsa-empleo-temporal"
+    },
+    {
+     "titulo": "Oposiciones (47)",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico/oposiciones"
+    },
+    {
+     "titulo": "Personal interino (10)",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico/personal-interino"
+    },
+    {
+     "titulo": "Traslados y concursos (2)",
+     "url": "https://www.aragon.es/tramites/empleo-empresa-entidades/empleo-publico/traslados-concursos"
+    },
+    {
+     "titulo": "Procesos selectivos convocados por el Instituto Aragonés de Ciencias de la Salud (IACS)",
+     "url": "https://www.aragon.es/tramitador/-/tramite/procesos-selectivos-convocados-por-el-instituto-aragones-de-ciencias-de-la-salud-iacs-1"
+    },
+    {
+     "titulo": "Demanda de empleo en el Instituto Aragonés de Empleo (INAEM)",
+     "url": "https://www.aragon.es/tramitador/-/tramite/demanda-de-empleo-en-el-instituto-aragones-de-empleo-inaem"
+    },
+    {
+     "titulo": "Gestión o modificación de la demanda de empleo",
+     "url": "https://www.aragon.es/tramitador/-/tramite/demanda-de-empleo-en-el-instituto-aragones-de-empleo-inaem/gestion-o-modificacion-de-la-demanda-de-empleo"
+    },
+    {
+     "titulo": "Inscripción como demandante de empleo",
+     "url": "https://www.aragon.es/tramitador/-/tramite/demanda-de-empleo-en-el-instituto-aragones-de-empleo-inaem/inscripcion-como-demandante-de-empleo"
+    },
+    {
+     "titulo": "Renovación de la demanda",
+     "url": "https://www.aragon.es/tramitador/-/tramite/demanda-de-empleo-en-el-instituto-aragones-de-empleo-inaem/renovacion-de-la-demanda"
+    },
+    {
+     "titulo": "Presentación de ofertas de empleo en el Instituto Aragonés de Empleo (INAEM)",
+     "url": "https://www.aragon.es/tramitador/-/tramite/presentacion-de-ofertas-de-empleo-en-el-instituto-aragones-de-empleo-inaem"
+    }
+   ]
+  }
+ },
+ "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/": {
+  "url": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/",
+  "organos": [
+   "Departamento de Sanidad"
+  ],
+  "referencias": [
+   223576
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/",
+  "titulo": "Trabaja con nosotros | IACS",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Trabaja con nosotros",
+    "url": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/"
+   },
+   {
+    "titulo": "Ver histórico de ofertas de empleo recientes",
+    "url": "https://www.iacs.es/category/iacs/oferta-de-empleo/"
+   },
+   {
+    "titulo": "Procesos selectivos derivados de oferta pública de empleo finalizados",
+    "url": "https://www.iacs.es/category/iacs/procesos-selectivos-derivados-de-ope-finalizados/"
+   },
+   {
+    "titulo": "Procesos de estabilización finalizados",
+    "url": "https://www.iacs.es/category/iacs/procesos-de-estabilizacion-de-empleo-finalizados/"
+   },
+   {
+    "titulo": "Convocatorias",
+    "url": "https://www.iacs.es/investigacion/convocatorias/"
+   }
+  ],
+  "consultada": "2026-12-10T02:14:31+00:00",
+  "fallos_consecutivos": 0,
+  "seccion_empleo": {
+   "url": "https://www.iacs.es/category/iacs/oferta-de-empleo/",
+   "titulo": "Oferta de empleo archivos | IACS",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "Trabaja con nosotros",
+     "url": "https://www.iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/"
+    },
+    {
+     "titulo": "Oferta de empleo",
+     "url": "https://www.iacs.es/category/iacs/oferta-de-empleo/"
+    },
+    {
+     "titulo": "« Entradas más antiguas",
+     "url": "https://www.iacs.es/category/iacs/oferta-de-empleo/page/2/"
+    },
+    {
+     "titulo": "Convocatorias",
+     "url": "https://www.iacs.es/investigacion/convocatorias/"
+    }
+   ]
+  }
+ },
+ "https://simfonicadebalears.com/es/recursos-humanos/": {
+  "url": "https://simfonicadebalears.com/es/recursos-humanos/",
+  "organos": [
+   "Fundación Orquesta Sinfónica Illes Balears"
+  ],
+  "referencias": [
+   223587
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://simfonicadebalears.com/es/recursos-humanos/",
+  "titulo": "Recursos Humanos - Orquestra Simfònica de les Balears",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Convocatoria pruebas internas concertino asociado",
+    "url": "https://simfonicadebalears.com/es/recursos-humanos/"
+   },
+   {
+    "titulo": "ResolucióN APROBACIÓN CONVOCATORIA PROMOCIÓN interna CONCERTINO ASOCIADO (PDF)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2026/11/Resolucio-aprovacio-convocatoria-promocio-interna-concerti-1-1.pdf"
+   },
+   {
+    "titulo": "3.Resolución de la gerenta declara desierto el proceso de selección",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2026/10/3.Resolucio-de-la-gerenta-declara-desert-el-proces-de-seleccio.pdf"
+   },
+   {
+    "titulo": "Convocatoria técnica/a jurídico/a (PDF)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2026/06/BOIB-NUM.53-DE-25-Dabril-2026.pdf"
+   },
+   {
+    "titulo": "Bases corregidas definitivas oposiciones violín 2026",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2026/03/Bases-oposiciones-violin-2026-publicades-a-la-web.pdf"
+   },
+   {
+    "titulo": "bases montador",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2026/03/bases-montador.pdf"
+   },
+   {
+    "titulo": "Resolución aprobación bolsa de trabajo 2024-2025",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2025/03/Resolucio-aprovacio-borsa-2024-2025.pdf"
+   },
+   {
+    "titulo": "convocatoria y bases bolsa de trabajo 2024 (PDF)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2024/10/10428.pdf"
+   },
+   {
+    "titulo": "Bases JEFE DE AdministracióN FOSIB (PDF)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2023/12/Of.-6086-Bases-Cap-Administracio-FOSIB.pdf"
+   },
+   {
+    "titulo": "Bases oposicions 2022 (PDF)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2022/10/Bases-oposicions-2022-CAT-.pdf"
+   },
+   {
+    "titulo": "BOIB modificación segunda de las bases 23-10-21",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2021/10/BOIB-modificación-segunda-de-las-bases-23-10-21-1.pdf"
+   },
+   {
+    "titulo": "Resolución Modificación Bases Bolsines 2021 BOIB",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2021/10/Resolución-Modificación-Bases-Bolsines-2021-BOIB-1.pdf"
+   },
+   {
+    "titulo": "Convocatòria i bases borses reforços i interinatges 2021 CAT",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2021/09/Convocatòria-i-bases-borses-reforços-i-interinatges-2021-CAT.pdf"
+   },
+   {
+    "titulo": "Convocatoria y bases bolsas refuerzos e interinajes 2021 ESP",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2021/09/Convocatoria-y-bases-bolsas-refuerzos-e-interinajes-2021-ESP.pdf"
+   },
+   {
+    "titulo": "PDF (ARCHIVO)",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2020/12/Bases-rectificat-error-material-punt-B2-1.pdf"
+   },
+   {
+    "titulo": "bases tecnico juridico FOSIB",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2020/12/bases-tecnic-juridic-FOSIB.pdf"
+   },
+   {
+    "titulo": "LISTA PERSONaS PRESELECCIONADaS por el SOIB",
+    "url": "https://simfonicadebalears.com/wp-content/uploads/2020/12/LLISTA-PERSONES-PRESELECCIONADES-PEL-SOIB.pdf"
+   }
+  ],
+  "consultada": "2026-12-11T02:45:42+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www.caib.es/seucaib/es/200/personas/": {
+  "url": "https://www.caib.es/seucaib/es/200/personas/",
+  "organos": [
+   "Fundación Orquesta Sinfónica Illes Balears"
+  ],
+  "referencias": [
+   223587
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.caib.es/seucaib/es/200/personas/",
+  "titulo": "Sede Electrónica - Personas",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Convocatoria para la provisión de puestos de trabajo por el procedimiento de libre designación (Diciembre 2026)",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6578271"
+   },
+   {
+    "titulo": "Convocatoria de pruebas selectivas al lo CFS Medicina, por el turno libre de la CAIB en la isla de Mallorca",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6588973"
+   },
+   {
+    "titulo": "Convocatoria de pruebas selectivas al lo CFS Veterinaria, por el turno libre de la CAIB en la isla de Ibiza",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6589106"
+   },
+   {
+    "titulo": "Convocatoria de pruebas selectivas al CAF Ayudando de laboratorio por el turno libre de la CAIB en la isla de Mallorca",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6590398"
+   },
+   {
+    "titulo": "Convocatoria de pruebas selectivas al lo CFS Publicidad, por el turno libre de la CAIB en la isla de Mallorca",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6590090"
+   },
+   {
+    "titulo": "Convocatoria de pruebas selectivas CFS Arquitectura Mallorca por el turno de reserva para personas con discapacidad",
+    "url": "https://www.caib.es/seucaib/es/200/personas/tramites/tramite/6587481"
+   }
+  ],
+  "consultada": "2026-12-11T02:45:42+00:00",
+  "fallos_consecutivos": 0
+ },
+ "http://www.airef.es/": {
+  "url": "http://www.airef.es/",
+  "organos": [
+   "Ministerio de Hacienda"
+  ],
+  "referencias": [
+   223201
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "robots.txt no disponible: HTTP 301",
+  "consultada": "2026-12-05T02:46:03+00:00"
+ },
+ "https://sede.airef.es/": {
+  "url": "https://sede.airef.es/",
+  "organos": [
+   "Ministerio de Hacienda"
+  ],
+  "referencias": [
+   223201
+  ],
+  "dominio_coincide": false,
+  "estado": "revision_manual",
+  "error": "Certificado no verificable (unable to get local issuer certificate); revisar en el navegador",
+  "consultada": "2026-12-07T02:46:20+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/": {
+  "url": "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/",
+  "organos": [
+   "Ministerio de Defensa"
+  ],
+  "referencias": [
+   223491
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/",
+  "titulo": "Convocatorias Contratación Profesorado – Centro Universitario de la Defensa",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Saltar al contenido",
+    "url": "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-contratacion-profesorado/"
+   },
+   {
+    "titulo": "Plan Apoyo a la Investigación",
+    "url": "https://www.cud.upct.es/organizacion/gestion-academica/convocatorias-plan-propio-investigacion-cud/"
+   }
+  ],
+  "consultada": "2026-12-12T02:45:50+00:00",
+  "fallos_consecutivos": 0
+ },
+ "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/": {
+  "url": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/",
+  "organos": [
+   "Ministerio de Hacienda"
+  ],
+  "referencias": [
+   223285
+  ],
+  "dominio_coincide": false,
+  "estado": "leida",
+  "url_final": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/",
+  "titulo": "Convocatoria empleo público - Zona Franca Cádiz",
+  "ofertas_estructuradas": [],
+  "enlaces": [
+   {
+    "titulo": "Saltar al contenido",
+    "url": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/"
+   },
+   {
+    "titulo": "CONVOCATORIAS EMPLEO",
+    "url": "https://www.zonafrancacadiz.com/convocatorias-empleo/"
+   },
+   {
+    "titulo": "SOLICITUD DE TARJETAS",
+    "url": "https://solicitudtarjetas.zonafrancacadiz.com/wp-login.php"
+   },
+   {
+    "titulo": "",
+    "url": "https://www.zonafrancacadiz.com/en/convocatoria-empleo-publico/"
+   },
+   {
+    "titulo": "Ofertas Públicas",
+    "url": "https://www.zonafrancacadiz.com/licitaciones/"
+   },
+   {
+    "titulo": "ABIERTO EL PLAZO DE CONVOCATORIA",
+    "url": "https://iberobio.eu/wp-content/uploads/2024/11/BASES-Seleccion-proyectos-IberoBio_VIII-aprobadas-CE-19-nov-24.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria,",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/12/report_BASES-OFICIAL-1a-OFICIOS_PUBLICO.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/12/ANEXO-III-Solicitud-Mod-Prot.Datos_.pdf"
+   },
+   {
+    "titulo": "Fe de Erratas de las Bases del proceso de selección",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/11/report_FE-DE-ERRATAS-BASES_PUBLICO.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I y Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/11/report_Bases-Anexo-IAnexo-II_Ingenier@Tecnic@_PUBLICO.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/11/Anexo-III_PUBLICO.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/10/report_Bases-anexos-1-y-2_-ADMINISTRATIV@-OBRA_PUBLICO.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2026/10/Anexo-3-Administrativ@-de-obra_PUBLICO-1.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/report_251210-Bases-def-relevo-Periodista.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/251018-ANEXO-III.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I y Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/report_251222-Bases-y-anexos-I-II-_-Delineante-mod.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/Anexo-3-Solicitud-delineante.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/report_OEP-25_BASES-TEC_INFORMATICA.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/ANEXO-III-Solicitud-1.pdf"
+   },
+   {
+    "titulo": "Fe de erratas de las bases",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/report_251218-Fe-Errata-Bases-.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/BASES-Y-ANEXOS-FONTANERIA.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/Anexo-3-Fontaneria.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II, Anexo V",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/report_Bases-Anexo-I-II-V-P.Disc_.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/ANEXO-III-Solicitud.pdf"
+   },
+   {
+    "titulo": "Fe de erratas de las bases",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/report_251030-Fe-Errata-Bases-Adm.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/report_Bases-Anexo-I-II-Contrato-Relevo.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/ANEXO-III-Solicitud-1.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/report_Bases-Oficial-Albanileria-Anexo-I-y-II.pdf"
+   },
+   {
+    "titulo": "Anexo III – Solicitud de participación",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/12/Anexo-III-Albanileria.pdf"
+   },
+   {
+    "titulo": "Bases de la convocatoria, Anexo I, Anexo II, Anexo V",
+    "url": "https://www.zonafrancacadiz.com/wp-content/uploads/2025/10/Bases-Anexo-I-Anexo-II-y-Anexo-V.pdf"
+   }
+  ],
+  "consultada": "2026-12-12T02:45:50+00:00",
+  "fallos_consecutivos": 0,
+  "seccion_empleo": {
+   "url": "https://www.zonafrancacadiz.com/convocatorias-empleo/",
+   "titulo": "Convocatorias empleo - Zona Franca Cádiz",
+   "ofertas_estructuradas": [],
+   "enlaces": [
+    {
+     "titulo": "Saltar al contenido",
+     "url": "https://www.zonafrancacadiz.com/convocatorias-empleo/"
+    },
+    {
+     "titulo": "SOLICITUD DE TARJETAS",
+     "url": "https://solicitudtarjetas.zonafrancacadiz.com/wp-login.php"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.zonafrancacadiz.com/en/convocatorias-empleo/"
+    },
+    {
+     "titulo": "Ofertas Públicas",
+     "url": "https://www.zonafrancacadiz.com/licitaciones/"
+    },
+    {
+     "titulo": "ABIERTO EL PLAZO DE CONVOCATORIA",
+     "url": "https://iberobio.eu/wp-content/uploads/2024/11/BASES-Seleccion-proyectos-IberoBio_VIII-aprobadas-CE-19-nov-24.pdf"
+    },
+    {
+     "titulo": "Ir a ofertas de empleo público del Consorcio de la Zona Franca de Cádiz",
+     "url": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/"
+    },
+    {
+     "titulo": "Ir a ofertas de empleo de Desarrollos Empresariales Zona Franca",
+     "url": "https://www.zonafrancacadiz.com/convocatoria-empleo-desarrollos-empresariales-zona-franca/"
+    },
+    {
+     "titulo": "Ir a ofertas de empleo de Aparcamientos Zona Franca",
+     "url": "https://www.zonafrancacadiz.com/convocatoria-empleo-aparcamientos-zona-franca/"
+    },
+    {
+     "titulo": "Ir a ofertas de empleo de Servicios Documentales de Andalucía",
+     "url": "https://www.serviciosdocumentales.com/convocatoria/"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "ref": 223282,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223282?selectorServicio=bolsa_empleo&selectorget=223282",
+ "titulo": "TÉCNICO SUPERIOR DE INFORMÁTICA",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Título universitario de Grado (ver ámbitos de conocimiento en convocatoria)",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Administración Autonómica"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleados-publicos.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleados-publicos.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 10 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Técnico-a Superior en Informática de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/16/pdf/BOCYL-D-16112026-221-9.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

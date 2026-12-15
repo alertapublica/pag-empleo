@@ -1,0 +1,61 @@
+{
+ "ref": 223075,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223075?selectorServicio=bolsa_empleo&selectorget=223075",
+ "titulo": "DIPLOMADO SANITARIO",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "Diplomatura o de grado en nutrición humana y dietética, expedida por el Ministerio de Educación y Ciencia",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Osakidetza-Servicio Vasco de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "diplomado/a en nutrición humana y dietética",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.osakidetza.euskadi.eus/oferta-de-empleo-publico/webosk00-procon/es/",
+   "enlaces": [
+    "https://www.osakidetza.euskadi.eus/oferta-de-empleo-publico/webosk00-procon/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026. Hasta las 14.00 horas.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN 1689/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir los procesos selectivos para la adquisición del vínculo estatutario fijo en la categoría de diplomado/a en nutrición humana y dietética del grupo profesional de diplomados/as sanitarios/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604587a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

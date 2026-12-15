@@ -1,0 +1,85 @@
+{
+ "ref": 223323,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223323?selectorServicio=bolsa_empleo&selectorget=223323",
+ "titulo": "INGENIEROS TÉCNICOS EN TOPOGRAFÍA",
+ "plazas": [
+  "Convocadas: 15",
+  "Libres: 14",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Ingeniero Técnico en Topografía o aquel que habilite para el ejercicio de esta profesión regulada,",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.transportes.gob.es/",
+   "enlaces": [
+    "https://www.transportes.gob.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 18/12/2026. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "04/12/2026: OTROS “Desarrollo del Proceso - Cronograma orientativo” http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_563089.pdf 04/12/2026: TRIBUNAL “Currículum profesional de los miembros del Órgano de Selección http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_563088.pdf",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_563089.pdf",
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_563088.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-18",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Ingenieros Técnicos en Topografía",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24137.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-19T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "secciones"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  },
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  }
+ ]
+}

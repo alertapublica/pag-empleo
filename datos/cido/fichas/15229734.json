@@ -1,0 +1,87 @@
+{
+ "id": 15229734,
+ "url": "https://cido.diba.cat/oposicions/15229734/1-placa-de-tecnic-mitja-de-gestio-local-ajuntament-de-tarragona-institut-municipal-de-serveis-socials",
+ "ens": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+ "titulo": "1 plaça de Tècnic mitjà de gestió local",
+ "campos": {
+  "Identificador": "20230412O12",
+  "Expedient": "2026/3-IG510",
+  "Finalització de presentació de sol·licituds": "23/12/2026",
+  "Sistema de selecció": "Concurs oposició o valoració de mèrits i prova",
+  "Tipus de personal": "Funcionari",
+  "Grup de titulació o assimilat": "A2 - Grau universitari (correspondència amb diplomatures)",
+  "Titulació requerida": "Diplomatura, enginyeria tècnica, arquitectura tècnica o grau",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Administració especial sense especificar, Administració general",
+  "Observacions": "Plaça: 203",
+  "Accés al tràmit": "https://seu.tarragona.cat/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO"
+ },
+ "enlaces": {
+  "Accés al tràmit": [
+   "https://seu.tarragona.cat/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO"
+  ]
+ },
+ "plazo_fin": "2026-12-23",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2023-04-12",
+   "butlleti": "DOGC",
+   "numero": "8893",
+   "descripcion": "Oferta pública",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=957229&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=957229"
+   ]
+  },
+  {
+   "fecha": "2024-03-08",
+   "butlleti": "DOGC",
+   "numero": "9118",
+   "descripcion": "Modificació",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=980351&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=980351"
+   ]
+  },
+  {
+   "fecha": "2026-11-11",
+   "butlleti": "BOPT",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria. Temari",
+   "enlaces": [
+    "https://www.dipta.cat/bopt/web/anunci/366037",
+    "https://www.dipta.cat/bopt/web/anunci/366037"
+   ]
+  },
+  {
+   "fecha": "2026-11-18",
+   "butlleti": "DOGC",
+   "numero": "9797",
+   "descripcion": "Convocatòria",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059519&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1059519"
+   ]
+  },
+  {
+   "fecha": "2026-11-24",
+   "butlleti": "BOE",
+   "numero": "292",
+   "descripcion": "Convocatòria",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24670.pdf",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24670"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 15229734,
+  "url": "https://cido.diba.cat/oposicions/15229734/1-placa-de-tecnic-mitja-de-gestio-local-ajuntament-de-tarragona-institut-municipal-de-serveis-socials",
+  "titulo": "1 plaça de Tècnic mitjà de gestió local",
+  "ens": "Ajuntament de Tarragona - Institut Municipal de Serveis Socials",
+  "referencia": "20230412O12",
+  "publicada": "2026-11-24"
+ },
+ "leida": "2026-12-05T02:47:48+00:00"
+}

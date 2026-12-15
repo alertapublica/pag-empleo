@@ -1,0 +1,82 @@
+{
+ "ref": 223391,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223391?selectorServicio=bolsa_empleo&selectorget=223391",
+ "titulo": "TITULADO UNIVERSITARIO",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CANTABRIA",
+  "Titulación": "Grado, Diplomatura, Ingeniería Técnica, Arquitectura Técnica o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Cantabria"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a de Captación de Proyectos",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://web.unican.es/unidades/serviciopas/convocatorias/pas-laboral-oposiciones",
+   "enlaces": [
+    "https://web.unican.es/unidades/serviciopas/convocatorias/pas-laboral-oposiciones"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 13/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unican.es/Tramites-y-procedimientos/detalle?t=5",
+   "enlaces": [
+    "https://sede.unican.es/Tramites-y-procedimientos/detalle?t=5"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANTABRIA",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución Rectoral (R.R.1440/26), por la que se convoca concurso oposición libre para cubrir tres (3) plazas de Personal Técnico, de Gestión y de Administración y Servicios, laboral de la Escala A, Grupo Profesional Titulado/a Universitario, Técnico/a de Captación de Proyectos, en la Oficina de Captación de Proyectos Internacionales (OCAPI).",
+   "enlaces": [
+    "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443547"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad de Cantabria, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24560.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-13",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "6",
+  "idsProvincia": "39"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-13"
+  }
+ ]
+}

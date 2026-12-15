@@ -1,0 +1,72 @@
+{
+ "ref": 223160,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223160?selectorServicio=bolsa_empleo&selectorget=223160",
+ "titulo": "INGENIERO TÉCNICO INDUSTRIAL",
+ "plazas": [
+  "Convocadas: 6",
+  "Libres: 6",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Graduado en ingeniería de la rama industrial o ingeniero técnico industrial o título que habilite para el ejercicio de la profesión regulada de ingeniero técnico industrial de acuerdo con lo que establecen las directivas comunitarias específicas.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Palma"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://seuelectronica.palma.cat/es/oferta-p%C3%BAblica-de-empleo",
+   "enlaces": [
+    "https://seuelectronica.palma.cat/es/oferta-p%C3%BAblica-de-empleo"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 07/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://oposicions.palma.cat",
+   "enlaces": [
+    "https://oposicions.palma.cat"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-09",
+   "titulo": "Resolución de 3 de noviembre de 2026, del Ayuntamiento de Palma (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/09/pdfs/BOE-A-2026-23452.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-10-29",
+   "titulo": "Departamento de Selección y Provisión de Recursos Humanos. Servicio de selección. Convocatoria y bases específicas del concurso oposición, por turno libre, para cubrir 6 plazas de ingeniero/a técnico/a industrial (Ope 2023 y 2026)",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/es/2026/12352/721422/departamento-de-seleccion-y-provision-de-recursos-"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-12-07",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

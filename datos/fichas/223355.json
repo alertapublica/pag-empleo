@@ -1,0 +1,79 @@
+{
+ "ref": 223355,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223355?selectorServicio=bolsa_empleo&selectorget=223355",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 4",
+  "Libres: 4",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Título de Formación Profesional de grado superior en Informática o Telecomunicación o equivalente.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a Especialista de Sistemas y Tecnología de la Información.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "El ejercicio de la fase de oposición se realizará en las ciudades de Ceuta y Melilla",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.sanidad.gob.es/",
+   "enlaces": [
+    "http://www.sanidad.gob.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 21/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://administracion.gob.es/PAG/ips",
+   "enlaces": [
+    "http://administracion.gob.es/PAG/ips"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-20",
+   "titulo": "Resolución de 11 de noviembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso-oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Especialista de Sistemas y Tecnología de la Información.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24335.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-21",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  }
+ ]
+}

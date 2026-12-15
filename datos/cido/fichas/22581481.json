@@ -1,0 +1,48 @@
+{
+ "id": 22581481,
+ "url": "https://cido.diba.cat/oposicions/22581481/1-placa-de-tecnic-a-linstitut-dinformatica-i-aplicacions-universitat-de-girona-udg",
+ "ens": "Universitat de Girona (UdG)",
+ "titulo": "1 plaça de Tècnic a l'Institut d'Informàtica i Aplicacions",
+ "campos": {
+  "Identificador": "20261127O81",
+  "Expedient": "PAS-PR-134/26",
+  "Finalització de presentació de sol·licituds": "04/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral temporal",
+  "Grup de titulació o assimilat": "A2 - Grau universitari (correspondència amb diplomatures)",
+  "Titulació requerida": "Titulació universitària de grau mitjà (Graduats universitaris, diplomats universitaris, enginyers tècnics i arquitectes tècnics)",
+  "Matèries": "Informàtica, Recerca / Laboratori",
+  "Web de l'ens convocant": "https://seu.udg.edu/publicacions-oficials/tauler-danuncis-electronic",
+  "Accés al tràmit": "https://apps.udg.edu/Registre/?formulari=PlacaRecerca"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://seu.udg.edu/publicacions-oficials/tauler-danuncis-electronic"
+  ],
+  "Accés al tràmit": [
+   "https://apps.udg.edu/Registre/?formulari=PlacaRecerca"
+  ]
+ },
+ "plazo_fin": "2026-12-04",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-27",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://seu.udg.edu/DesktopModules/UdGTaulell/getdoc.aspx?portalid=3&guid=44f98bdc-af29-4564-bd6f-1563bf272e7a&doc=pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22581481,
+  "url": "https://cido.diba.cat/oposicions/22581481/1-placa-de-tecnic-a-linstitut-dinformatica-i-aplicacions-universitat-de-girona-udg",
+  "titulo": "1 plaça de Tècnic a l'Institut d'Informàtica i Aplicacions",
+  "ens": "Universitat de Girona (UdG)",
+  "referencia": "20261127O81",
+  "publicada": "2026-11-27"
+ },
+ "leida": "2026-12-06T02:45:45+00:00"
+}

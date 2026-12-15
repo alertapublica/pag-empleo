@@ -1,0 +1,72 @@
+{
+ "ref": 223173,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223173?selectorServicio=bolsa_empleo&selectorget=223173",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Ingeniería Técnica Agrícola o Grado enIngeniería Agrícola.Titulado Grado Medio. (1)",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "En el marco de proyectos específicos de I+D+F",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "PROYECTO I+D+F: Producción Agrícola y Ganadera",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/11/2026 Hasta el 19/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/contratosIDF",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/contratosIDF"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-05",
+   "titulo": "Resolución de 29 de octubre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/214/BOJA26-214-00010-14516-01_00345746.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-06",
+ "plazo_fin": "2026-11-19",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "11"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-01T02:07:29+00:00"
+}

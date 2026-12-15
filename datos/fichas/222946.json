@@ -1,0 +1,61 @@
+{
+ "ref": 222946,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222946?selectorServicio=bolsa_empleo&selectorget=222946",
+ "titulo": "ESCALA SUPERIOR DEL CUERPO DE SEGURIDAD NUCLEAR Y PROTECCIÓN RADIOLÓGICA",
+ "plazas": [
+  "Convocadas: 17",
+  "Libres: 16",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Doctor/a, Licenciado/a, Ingeniero/a, Arquitecto/a o Graduado/a",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejo de Seguridad Nuclear"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.csn.es/trabaja-con-nosotros",
+   "enlaces": [
+    "https://www.csn.es/trabaja-con-nosotros"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 28/10/2026 Hasta el 24/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-27",
+   "titulo": "Resolución de 21 de octubre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca proceso selectivo para el ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Superior del Cuerpo de Seguridad Nuclear y Protección Radiológica.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/27/pdfs/BOE-A-2026-22478.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-28",
+ "plazo_fin": "2026-11-24",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "5",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

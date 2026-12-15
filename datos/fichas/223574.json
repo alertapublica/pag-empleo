@@ -1,0 +1,77 @@
+{
+ "ref": 223574,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223574?selectorServicio=bolsa_empleo&selectorget=223574",
+ "titulo": "TÉCNICOS SUPERIORES DE SALUD PÚBLICA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Título de Licenciatura o Grado en Bioinformática o Biotecnología, o el título de Licenciatura o Grado en Biología, Bioquímica, Farmacia, Medicina, Informática, Ingeniería Informática, Matemáticas, Ciencias Ambientales u otras titulaciones equivalentes, siempre que se completen con formación de posgrado en Bioinformática o Biología Computacional, o de un título legalmente declarado equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Consejería de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidad Bioinformática.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/12/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-12-02",
+   "titulo": "ORDEN 1892/2026, de 23 de noviembre, de la Consejería de Sanidad, por la que se convoca, para su cobertura interina, un puesto de trabajo vacante en dicha Consejería y se prevé la constitución de lista de espera.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-7.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-03",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-12-03T02:07:35+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-07T02:07:34+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "ref": 223427,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223427?selectorServicio=bolsa_empleo&selectorget=223427",
+ "titulo": "AUXILIAR TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "SALAMANCA",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria, Graduado Escolar, Formación Profesional de Primer Grado, o título equivalente,",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Salamanca"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "AUXILIAR TÉCNICO DE IMAGEN Y SONIDO",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 15/12/2026. veinte días naturales",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CO",
+   "enlaces": [
+    "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CO"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-25",
+   "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Salamanca, referente a la convocatoria para proveer una plaza",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24750.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-11-16",
+   "titulo": "CONVOCATORIA Y BASES PARA LA COBERTURA EN PROPIEDAD, MEDIANTE OPOSI CIÓN LIBRE, DE UNA PLAZA DE AUXILIAR TÉCNICO DE IMAGEN Y SONIDO EN EL AYUN TAMIENTO DE SALAMANCA",
+   "enlaces": [
+    "https://sede.diputaciondesalamanca.gob.es/documentacion/bop/2026/20261116/BOP-SA-20261116-001.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7",
+  "idsProvincia": "37"
+ },
+ "leida": "2026-11-26T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-29T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-15"
+  }
+ ]
+}

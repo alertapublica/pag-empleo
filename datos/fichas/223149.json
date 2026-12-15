@@ -1,0 +1,64 @@
+{
+ "ref": 223149,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223149?selectorServicio=bolsa_empleo&selectorget=223149",
+ "titulo": "AUXILIAR-TRADUCTOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "INTERNACIONAL",
+  "Titulación": "Estar en posesión del título de Graduado en Educación Secundaria Obligatoria o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Hasta la pérdida del derecho a la reserva del puesto del titular.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.exteriores.gob.es/Embajadas/praga/es/Embajada/Paginas/Ofertas-de-empleo.aspx",
+   "enlaces": [
+    "https://www.exteriores.gob.es/Embajadas/praga/es/Embajada/Paginas/Ofertas-de-empleo.aspx"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 22/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://reg.redsara.es",
+   "enlaces": [
+    "https://reg.redsara.es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": null,
+   "titulo": "CONVOCATORIA DE PROCESO SELECTIVO PARA LA ELABORACIÓN DE UNA RELACIÓN DE CANDIDATOS PARA LA CONTRATACIÓN COMO PERSONAL LABORAL TEMPORAL EN RÉGIMEN DE INTERINIDAD POR SUSTITUCIÓN, EN LA EMBAJADA DE ESPAÑA EN PRAGA, REPÚBLICA CHECA, CON LA CATEGORIA DE AUXILIAR TRADUCTOR.",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/Bases%20convocatoria%20plaza%20personal%20temporal%20por%20sustitución%20categoría%20AUXILIAR-TRADUCTOR%20en%20Praga.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-22",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "1"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-06T02:07:30+00:00"
+}

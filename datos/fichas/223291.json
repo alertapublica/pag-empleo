@@ -1,0 +1,68 @@
+{
+ "ref": 223291,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223291?selectorServicio=bolsa_empleo&selectorget=223291",
+ "titulo": "INVESTIGADOR/LICENCIADO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Licenciatura. Ingeniería, Arquitectura. Grado o Máster.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "LÍNEA DE INVESTIGACIÓN: Cambio climático, contaminación atmosférica y su mitigación a través del uso de energías renovables - LICT-2023-49",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE UNA PLAZA DE INVESTIGADOR/A LICENCIADO/A.",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/168602.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": null,
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1451/2026 de 5 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5674/pdf?id=846356"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

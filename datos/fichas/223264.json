@@ -1,0 +1,76 @@
+{
+ "ref": 223264,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223264?selectorServicio=bolsa_empleo&selectorget=223264",
+ "titulo": "POLICÍA LOCAL",
+ "plazas": [
+  "Convocadas: 14",
+  "Libres: 14",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "HUELVA",
+  "Titulación": "Título de Bachiller, Técnico o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Huelva"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Estar en posesión de los permisos de conducción de las clases A2 y B. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.huelva.es/portal/",
+   "enlaces": [
+    "https://www.huelva.es/portal/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 16/11/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://oposicioneshuelva.convoca.online/",
+   "enlaces": [
+    "https://oposicioneshuelva.convoca.online/"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "30/09/2026: CORRECCIÓN DE ERRORES ANUNCIO: CORRECCIÓN DE BASES PARA LA PROVISIÓN COMO FUNCIONARIO DE CARRERA DE 14 PLAZAS DE POLICÍA LOCAL POR TURNO LIBRE POR OPOSICIÓN Y 3 PLAZAS DE POLICÍA LOCAL POR MOVILIDAD SIN ASCENSO Y POR CONCURSO DE MÉRITOS. OPE 2025 https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_379136_BOP-188_2026.pdf",
+   "enlaces": [
+    "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_379136_BOP-188_2026.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 27 de octubre de 2026, del Ayuntamiento de Huelva, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/13/pdfs/BOE-A-2026-23797.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": null,
+   "titulo": "BASES PARA LA SELECCIÓN DE 14 PLAZAS DE POLICÍA LOCAL POR TURNO LIBRE POR OPOSICIÓN Y 3 PLAZAS POR MOVILIDAD SIN ASCENSO Y POR CONCURSO DE MÉRITOS DE LA POLICÍA LOCAL DEL EXCMO. AYUNTAMIENTO DE HUELVA.",
+   "enlaces": [
+    "https://s2.diphuelva.es/portalweb/bope/anuncios/Anuncio_356555_BOP-90_2026.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-16",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

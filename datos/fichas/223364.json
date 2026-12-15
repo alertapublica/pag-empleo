@@ -1,0 +1,77 @@
+{
+ "ref": 223364,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223364?selectorServicio=bolsa_empleo&selectorget=223364",
+ "titulo": "FACULTATIVO SUPERIOR DE ADMINISTRACIÓN ESPECIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de Licenciatura, Ingeniería, Arquitectura o Grado que, de acuerdo con los planes de estudio vigentes, habilite para ejercer las actividades de carácter profesional relacionadas con las funciones asignadas al cuerpo y formación para el desempeño de las funciones preventivas de nivel superior correspondientes a las tres especialidades y disciplinas preventivas.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico Superior de Prevención",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Estar en posesión del permiso de conducción B. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.larioja.org/empleo-publico/es",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-20",
+   "titulo": "Resolución 2867/2026, de 18 de noviembre,, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo Facultativo Superior de Administración Especial (Técnico Superior de Prevención) por el turno libre, y por el sistema de promoción interna vertical(F.05/26).",
+   "enlaces": [
+    "Resolución%202867/2026,%20de%2018%20de%20noviembre,,%20de%20la%20Consejería%20de%20Hacienda,%20Gobernanza%20Pública,%20Sociedad%20Digital%20y%20Portavocía%20del%20Gobierno,%20por%20la%20que%20se%20convocan%20pruebas%20selectivas%20para%20la%20provisión%20de%20plazas%20vacantes%20del%20Cuerpo%20Facultativo%20Superior%20de%20Administración%20Especial%20(Técnico%20Superior%20de%20Prevención)%20por%20el%20turno%20libre,%20y%20por%20el%20sistema%20de%20promoción%20interna%20vertical(F.05/26)."
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

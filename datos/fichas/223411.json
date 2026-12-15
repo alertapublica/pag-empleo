@@ -1,0 +1,76 @@
+{
+ "ref": 223411,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223411?selectorServicio=bolsa_empleo&selectorget=223411",
+ "titulo": "ASESOR JURÍDICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Diplomatura, ingeniería técnica, arquitectura técnica o grado,",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Media de asesoramiento lingüístico",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver rerquisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Departamento de Ingeniería Mecánica y Construcción, perfil: Construcciones Arquitectónicas.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 09/12/2026. diez días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN de 11 de noviembre de 2026, de la Gerencia, por la que se convoca un proceso selectivo para el ingreso, por el sistema general de acceso libre, en la escala media de asesoramiento lingüístico.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36054_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "ref": 223194,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223194?selectorServicio=bolsa_empleo&selectorget=223194",
+ "titulo": "TÉCNICO MEDIO SANITARIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Técnico/a en Cuidados Auxiliares de Enfermería (ciclo formativo de Grado Medio, rama Sanitaria) o equivalente",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuidados Auxiliares de Enfermería",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-tecnico-medio-sanitario",
+   "enlaces": [
+    "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-tecnico-medio-sanitario"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.defensa.gob.es/acceda/index",
+   "enlaces": [
+    "https://sede.defensa.gob.es/acceda/index"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "30/11/2026: ADMITIDOS Y/O EXCLUIDOS PROVISIONAL Resolución de 27 de noviembre de 2026, del General Director del Hospital Central de la Defensa “Gómez Ulla”, por la que se aprueba la relación de personas admitidas al proceso selectivo para la selección y nombramiento de personal estatutario temporal en las categorías C2 Sanitarios TCAE en la Red Sanitaria Militar del Ministerio de Defensa, para el Hospital Central de la Defensa. http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562129.pdf",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562129.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-06",
+   "titulo": "AUTOBAREMO MERITOS PROCESO SELECT PERS TEMPORAL HCD MADRID SUBGRUPO C2",
+   "enlaces": [
+    "https://www.defensa.gob.es/documents/1824007/4753238/AUTOBAREMO.xlsx/7228bc5a-bb7b-4673-37f0-8970a2b708e7?t=1793994011945"
+   ]
+  },
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-06",
+   "titulo": "BASES CONVOCATORIA PROCESO SELECT PERS TEMPORAL HCD MADRID SUBGRUPO C2 TCAE",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_776164.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-05T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-02T02:07:31+00:00",
+   "campos": [
+    "secciones"
+   ],
+   "plazo_fin_anterior": "2026-11-23"
+  }
+ ]
+}

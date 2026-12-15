@@ -1,0 +1,73 @@
+{
+ "ref": 222923,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222923?selectorServicio=bolsa_empleo&selectorget=222923",
+ "titulo": "FACULTATIVO ESPECIALISTA DE ÁREA",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 1",
+  "Internas: 1",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de especialista en Psicología Clínica o titulación equivalente.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Riojano de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Psicología Clínica.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Permiso de conducir tipo B, salvo para personas con discapacidad con un grado igual o superior al treinta y tres por ciento con informe de no apto/a para la conducción. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.riojasalud.es",
+   "enlaces": [
+    "https://www.riojasalud.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 26/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas",
+   "enlaces": [
+    "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "30/10/2026: CORRECCIÓN DE ERRORES ÁREA DE PSICOLOGÍA CLÍNICA: corrección de errores en la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo en plazas de la categoría de Facultativo Especialista, OEP 2026 https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42998193-1-PDF-580551-X",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42998193-1-PDF-580551-X"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-26",
+   "titulo": "Resolución de 22 de octubre de 2026 de la Dirección de Recursos Humanos de la Gerencia del Servicio Riojano de Salud por la que se aprueba la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Facultativo Especialista de Área de Psicología Clínica en el Servicio Riojano de Salud, correspondiente a la Oferta de Empleo Público del año 2026.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42883667-1-PDF-580418-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

@@ -1,0 +1,62 @@
+{
+ "ref": 223290,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223290?selectorServicio=bolsa_empleo&selectorget=223290",
+ "titulo": "TÉCNICO ESPECIALISTA DE LABORATORIO",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Bachiller o técnico o técnica de formación profesional",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat Politècnica de València"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialista técnico de laboratorio",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Área de Producción Vegetal, Invernaderos (código 2026/P/FI/ACON/5).",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.upv.es/entidades/SRH/",
+   "enlaces": [
+    "http://www.upv.es/entidades/SRH/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.upv.es/entidades/SRH/",
+   "enlaces": [
+    "http://www.upv.es/entidades/SRH/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 27 de octubre de 2026, del Rectorado, por la que se convoca la constitución de una bolsa de trabajo de especialista técnico de laboratorio (C1) en el Área de Producción Vegetal, Invernaderos (código 2026/P/FI/ACON/5).",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/17/pdf/2026_33806_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

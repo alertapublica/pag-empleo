@@ -1,0 +1,85 @@
+{
+ "ref": 223396,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223396?selectorServicio=bolsa_empleo&selectorget=223396",
+ "titulo": "TÉCNICO ESPECIALISTA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Bachiller o Formación Profesional de Grado Medio o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "LÍNEA DE INVESTIGACIÓN: Fitohormonas, desarrollo vegetal y fitogénicos en productos agroalimentarios - LICT-2022-50",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/",
+   "enlaces": [
+    "https://convocum.um.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=1167",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=1167"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE UNA PLAZA DE TÉCNICO/A ESPECIALISTA",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/169102.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-11-23",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1504/2026 de 17 de noviembre, referente a la convocatoria para proveer una plaza de Técnico/a Especialista de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5783/pdf?id=846465"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

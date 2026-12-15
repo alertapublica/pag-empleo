@@ -1,0 +1,68 @@
+{
+ "ref": 223226,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223226?selectorServicio=bolsa_empleo&selectorget=223226",
+ "titulo": "PERSONAL DE OFICIOS",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CIUDAD REAL",
+  "Titulación": "No se requiere estar en posesión de titulación académica alguna.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Ciudad Real"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Servicios Múltiples Escala de Administración Especial, Subescala Servicios Especiales, Clase Personal de Oficios,",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 16/11/2026 Hasta el 15/12/2026. veinte días hábiles a",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.ciudadreal.es/sede electronica.html",
+   "enlaces": [
+    "https://www.ciudadreal.es/sede%20electronica.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 10 de noviembre de 2026, del Ayuntamiento de Ciudad Real, referente a la convocatoria para proveer una plaza.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/14/pdfs/BOE-A-2026-23865.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "BASES PARA CUBRIR EN PROPIEDAD UNA PLAZA DE OPERARIO/A DE SERVICIOS MÚLTIPLES, GRUPO OAP, MEDIANTE EL SISTEMA DE CONCURSO-OPOSICIÓN EN TURNO LIBRE",
+   "enlaces": [
+    "https://se1.dipucr.es:4443/SIGEM_BuscadorDocsWeb/getDocument.do?entidad=005&doc=7871431"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-16",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "8"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

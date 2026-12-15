@@ -1,0 +1,65 @@
+{
+ "ref": 222922,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222922?selectorServicio=bolsa_empleo&selectorget=222922",
+ "titulo": "TECNICO ECONOMISTA",
+ "plazas": [
+  "Convocadas: 4",
+  "Libres: 4",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CIUDAD DE MELILLA",
+  "Titulación": "Licenciado o Grado en Economía, Ciencias Empresariales, Administración y Dirección de empresas o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Melilla"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=distribuidor_menus_texto.jsp&language=es&codResi=1&codMenuPN=601&codMenuSN=4&codMenu=139&layout=contenedor.jsp",
+   "enlaces": [
+    "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=distribuidor_menus_texto.jsp&language=es&codResi=1&codMenuPN=601&codMenuSN=4&codMenu=139&layout=contenedor.jsp"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-26",
+   "titulo": "Resolución de 20 de octubre de 2026, del Ayuntamiento de Melilla, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/26/pdfs/BOE-A-2026-22367.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA CIUDAD DE MELILLA",
+   "fecha": "2026-10-16",
+   "titulo": "ORDEN Nº 4665, DE FECHA 13 DE OCTUBRE DE 2026, RELATIVA A CONVOCATORIA PARA LA PROVISIÓN EN PROPIEDAD DE CUATRO PLAZAS DE TÉCNICO ECONOMISTA, PERTENECIENTES A LA ESCALA DE ADMINISTRACIÓN ESPECIAL, SUBESCALA TÉCNICA, POR EL PROCEDIMIENTO DE OPOSICIÓN LIBRE",
+   "enlaces": [
+    "https://bomemelilla.es/bome/descargar/BOME-A-2026-1164.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "52"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-05T02:07:30+00:00"
+}

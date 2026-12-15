@@ -1,0 +1,59 @@
+{
+ "id": 22617695,
+ "url": "https://cido.diba.cat/oposicions/22617695/1-placa-de-tecnic-superior-en-enginyeria-de-la-direccio-de-gestio-consorci-mar-parc-de-salut-de-barcelona",
+ "ens": "Consorci Mar Parc de Salut de Barcelona",
+ "titulo": "1 plaça de Tècnic superior en enginyeria de la Direcció de Gestió",
+ "campos": {
+  "Identificador": "20261204O19",
+  "Expedient": "1010/50010-CGESTIO",
+  "Finalització de presentació de sol·licituds": "07/01/2027",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral",
+  "Grup de titulació o assimilat": "A1 - Grau universitari (correspondència amb llicenciatures)",
+  "Titulació requerida": "Llicenciatura/Grau universitari nivell Màster (MECES 3), en Enginyeria de Telecomunicacions, Industrial o similar",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Enginyeria de telecomunicacions, Enginyeria industrial",
+  "Web de l'ens convocant": "https://www.hospitaldelmar.cat/ca/professionals/oferta-publica/",
+  "Accés al tràmit": "convocatories@hmar.cat"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://www.hospitaldelmar.cat/ca/professionals/oferta-publica/"
+  ],
+  "Accés al tràmit": [
+   "mailto:convocatories@hmar.cat"
+  ]
+ },
+ "plazo_fin": "2027-01-07",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-04",
+   "butlleti": "DOGC",
+   "numero": "9809",
+   "descripcion": "Convocatòria",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060954&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060954"
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://www.hospitaldelmar.cat/media/upload/pdf/1010-50010-base-tsa-control-gestio-definitiva_179637239623.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22617695,
+  "url": "https://cido.diba.cat/oposicions/22617695/1-placa-de-tecnic-superior-en-enginyeria-de-la-direccio-de-gestio-consorci-mar-parc-de-salut-de-barcelona",
+  "titulo": "1 plaça de Tècnic superior en enginyeria de la Direcció de Gestió",
+  "ens": "Consorci Mar Parc de Salut de Barcelona",
+  "referencia": "20261204O19",
+  "publicada": "2026-12-04"
+ },
+ "leida": "2026-12-08T02:48:44+00:00"
+}

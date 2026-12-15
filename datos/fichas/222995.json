@@ -1,0 +1,70 @@
+{
+ "ref": 222995,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222995?selectorServicio=bolsa_empleo&selectorget=222995",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "HUESCA",
+  "Titulación": "Graduado en Educación Secundaria, Formación profesional de primer grado FPI o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Huesca"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Oficial/a jardinero/a",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "permiso de conducir tipo B en vigor.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/10/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.huesca.es/",
+   "enlaces": [
+    "http://www.huesca.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-29",
+   "titulo": "Resolución de 26 de octubre de 2026, del Ayuntamiento de Huesca, referente a la convocatoria para proveer una plaza.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/29/pdfs/BOE-A-2026-22659.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-10-23",
+   "titulo": "RESOLUCIÓN de 8 de octubre de 2026, del Ayuntamiento de Huesca, relativa a la convocatoria para la cobertura en propiedad, por el sistema de concurso-oposición, turno libre, de una plaza de Oficial Jardinero, vacante en la plantilla del personal funcionario del Ayuntamiento de Huesca.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1471652790505"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-30",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "2",
+  "idsProvincia": "22"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

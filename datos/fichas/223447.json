@@ -1,0 +1,72 @@
+{
+ "ref": 223447,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223447?selectorServicio=bolsa_empleo&selectorget=223447",
+ "titulo": "TÉCNICO MEDIO DE APOYO A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado en Biología, o en Biotecnología, o en Bioquímica o en Ciencias Biomédicas",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Creación de la unidad científica de innovación empresarial de BIOTECMED (UCIE-BTM). CPI-26-707». Cofinanciado por la Unión Europea mediante el Programa Operativo del Fondo Europeo de Desarrollo Regional (FEDER) de la Comunitat Valenciana 2021-2027, por la Agencia Valenciana de la Innovación –AVI–, por el Instituto Valenciano de Competitividad e Innovación - IVACE+i, a cargo de la línea de investigación: «Investigación avanzada en biotecnología y biomedicina».",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 11/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-25",
+   "titulo": "RESOLUCIÓN de 18 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varias líneas de investigación.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/25/pdf/2026_36445_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-11"
+  }
+ ]
+}

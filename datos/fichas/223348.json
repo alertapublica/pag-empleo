@@ -1,0 +1,85 @@
+{
+ "ref": 223348,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223348?selectorServicio=bolsa_empleo&selectorget=223348",
+ "titulo": "INVESTIGADOR DOCTOR",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Doctor/a",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "DENOMINACIÓN DE LA LÍNEA DE INVESTIGACIÓN: Ciberdefensa - LICT - 2023 - 11",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/home.seam",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/home.seam"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=817",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=817"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-11-19",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1490/2026 de 12 de noviembre, referente a la convocatoria para proveer dos plazas de Investigador/a Doctor/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5720/pdf?id=846402"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-19",
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE DOS PLAZAS DE INVESTIGADOR/A DOCTOR/A.",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/168890.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "ref": 223186,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223186?selectorServicio=bolsa_empleo&selectorget=223186",
+ "titulo": "TÉCNICO ESPECIALISTA DE OFICIOS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Bachiller, Técnico Superior o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de León"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidad Deportes",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.unileon.es/personal/ptgas",
+   "enlaces": [
+    "https://www.unileon.es/personal/ptgas"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 11/11/2026 Hasta el 24/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unileon.es/",
+   "enlaces": [
+    "https://sede.unileon.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-10",
+   "titulo": "RESOLUCIÓN de 6 de noviembre de 2026, del Rectorado de la Universidad de León, por la que se convoca la constitución de la bolsa de empleo temporal de la categoría profesional de Técnico Especialista de Oficio. Especialidad, Deportes, del personal técnico, de gestión y de administración y servicios laboral de la Universidad de León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/10/pdf/BOCYL-D-10112026-217-10.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-11",
+ "plazo_fin": "2026-11-24",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

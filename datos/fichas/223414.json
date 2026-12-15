@@ -1,0 +1,77 @@
+{
+ "ref": 223414,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223414?selectorServicio=bolsa_empleo&selectorget=223414",
+ "titulo": "MONITOR SOCIOSANITARIO",
+ "plazas": [
+  "Convocadas: 9",
+  "Libres: 7",
+  "Internas: 0",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ANDALUCÍA",
+  "Titulación": "Formación Profesional de Grado Superior o Bachiller o titulación equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Inclusión Social, Juventud, Familias e Igualdad"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Tipo de contratación: Fijo discontinuo. Ver distribución de plazas en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/index.php/m-la-agencia/seleccionpersonal",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/index.php/m-la-agencia/seleccionpersonal"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 10/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/seppafaces/pages/public/login/solicitud/login.xhtml",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agenciadeserviciossocialesydependencia/seppafaces/pages/public/login/solicitud/login.xhtml"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución de 18 de noviembre de 2026, de la Dirección Gerencia de la Agencia de Servicios Sociales y Dependencia de Andalucía, por la que se anuncia convocatoria externa definitiva para la cobertura de nueve puestos de Monitora o Monitor Sociosanitario fijos discontinuos para la Jefatura de Atención Social y Sanitaria de la Agencia de Servicios Sociales y Dependencia de Andalucía.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/227/BOJA26-227-00011-15364-01_00346592.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-10",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-10"
+  }
+ ]
+}

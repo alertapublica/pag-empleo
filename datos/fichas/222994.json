@@ -1,0 +1,65 @@
+{
+ "ref": 222994,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222994?selectorServicio=bolsa_empleo&selectorget=222994",
+ "titulo": "TRABAJADOR SOCIAL",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Grado en Trabajo Social, Diplomado en Trabajo Social o equivalente,",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Sanidad"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "El ejercicio de la fase de oposición se realizará en la ciudad de Melilla.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.sanidad.gob.es/home.htm",
+   "enlaces": [
+    "https://www.sanidad.gob.es/home.htm"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/10/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-29",
+   "titulo": "Resolución de 16 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo, por concurso-oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Trabajador/a Social",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/29/pdfs/BOE-A-2026-22649.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-30",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

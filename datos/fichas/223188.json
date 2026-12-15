@@ -1,0 +1,87 @@
+{
+ "ref": 223188,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223188?selectorServicio=bolsa_empleo&selectorget=223188",
+ "titulo": "TÉCNICO DE GESTIÓN",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CANTABRIA",
+  "Titulación": "Grado, Diplomatura Universitaria, Ingeniero Técnico, Arquitecto Técnico o título declarado equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Cantabria"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico, de Gestión y de Administración y Servicios Laboral de la Escala A",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 08/12/2026 Hasta el 27/12/2026. Ampliación de plazo",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unican.es/tramites-y-procedimientos",
+   "enlaces": [
+    "https://sede.unican.es/tramites-y-procedimientos"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "07/12/2026: CORRECCIÓN DE ERRORES Resolución de 27 de noviembre de 2026, de la Universidad de Cantabria, por la que se corrigen errores en la de 5 de noviembre de 2026, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A. https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25697.pdf",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25697.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANTABRIA",
+   "fecha": null,
+   "titulo": "Resolución Rectoral (R.R. 1406/26), por la que se convoca concurso oposición libre para cubrir dos plazas de Personal Técnico, de Gestión y de Administración y Servicios, laboral de la Escala A, Grupo Profesional Titulado/a Universitario/a. Técnico de Proyecto EUNICE, en el Vicerrectorado de Transformación Universitaria.",
+   "enlaces": [
+    "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=442867"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 5 de noviembre de 2026, de la Universidad de Cantabria, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/11/pdfs/BOE-A-2026-23650.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-08",
+ "plazo_fin": "2026-12-27",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "6"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-11T02:07:32+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "plazo_inicio",
+    "plazo_fin",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-01"
+  }
+ ]
+}

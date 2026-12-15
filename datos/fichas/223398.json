@@ -1,0 +1,73 @@
+{
+ "ref": 223398,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223398?selectorServicio=bolsa_empleo&selectorget=223398",
+ "titulo": "MAESTROS",
+ "plazas": [
+  "Convocadas: 1374",
+  "Libres: 1277",
+  "Internas: 0",
+  "Discapacidad general: 97",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "Alguno de los siguientes títulos o haber superado todos los estudios conducentes para su obtención y tener satisfechos los derechos de expedición: Título de Maestra o Maestro o el título de Grado que habilite para el ejercicio de la profesión de Maestro, en cualquiera de sus especialidades. – Título de Profesora o Profesor de Educación General Básica. – Título de Maestra o Maestro de Enseñanza Primaria.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Departamento de Educación"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Consultar los requisitos en las bases de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://hezigunea.euskadi.eus/eu/inicio",
+   "enlaces": [
+    "https://hezigunea.euskadi.eus/eu/inicio"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.euskadi.eus/web01-a2hlang/eu/contenidos/informacion/ope_docente_20260101/eu_def/fuera_e.html",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-a2hlang/eu/contenidos/informacion/ope_docente_20260101/eu_def/fuera_e.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-11-23",
+   "titulo": "ORDEN de 2 de noviembre de 2026, de la consejera de Educación, por la que se convoca procedimiento selectivo para el ingreso en el Cuerpo de Maestras y Maestros de la Comunidad Autónoma del País Vasco.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604993a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

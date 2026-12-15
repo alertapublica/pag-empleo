@@ -1,0 +1,89 @@
+{
+ "id": 22538301,
+ "url": "https://cido.diba.cat/oposicions/22538301/1-placa-de-tecnic-de-contractacio-museu-dart-contemporani-de-barcelona-macba",
+ "ens": "Museu d'Art Contemporani de Barcelona (MACBA)",
+ "titulo": "1 plaça de Tècnic de contractació",
+ "campos": {
+  "Identificador": "20261123O9",
+  "Expedient": "08/2026",
+  "Finalització de presentació de sol·licituds": "11/12/2026 13:00 h",
+  "Sistema de selecció": "Concurs oposició o valoració de mèrits i prova",
+  "Tipus de personal": "Laboral",
+  "Grup de titulació o assimilat": "A2 - Grau universitari (correspondència amb diplomatures)",
+  "Titulació requerida": "Grau o Llicenciatura en Dret",
+  "Altres requisits": "Nivell C1 de català / Nivell B2 d'anglès o superior",
+  "Matèries": "Dret",
+  "Web de l'ens convocant": "https://www.macba.cat/ca/treballa-al-macba/ofertes/",
+  "Accés al tràmit": "https://macba.eadministracio.cat/info.0"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://www.macba.cat/ca/treballa-al-macba/ofertes/"
+  ],
+  "Accés al tràmit": [
+   "https://macba.eadministracio.cat/info.0"
+  ]
+ },
+ "plazo_fin": "2026-12-11",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-23",
+   "butlleti": "BOPB",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "http://bop.diba.cat/anunci/4017976",
+    "http://bop.diba.cat/anunci/4017976"
+   ]
+  },
+  {
+   "fecha": "2026-11-23",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Modificació Bases: diverses modificacions",
+   "enlaces": [
+    "https://img.macba.cat/wp-content/uploads/2026/11/0.-SF2026-01-Bases-Concurs-obert-T.-Contractacio-Esmenes.pdf"
+   ]
+  },
+  {
+   "fecha": "2026-11-24",
+   "butlleti": "DOGC",
+   "numero": "9801",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059973&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1059973"
+   ]
+  },
+  {
+   "fecha": "2026-11-26",
+   "butlleti": "DOGC",
+   "numero": "9803",
+   "descripcion": "Modificació Clàusula Setena. Criteris de valoració",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060261&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060261"
+   ]
+  },
+  {
+   "fecha": "2026-11-27",
+   "butlleti": "BOPB",
+   "numero": "0",
+   "descripcion": "Modificació Clàusula Setena. Criteris de valoració",
+   "enlaces": [
+    "http://bop.diba.cat/anunci/4019771",
+    "http://bop.diba.cat/anunci/4019771"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22538301,
+  "url": "https://cido.diba.cat/oposicions/22538301/1-placa-de-tecnic-de-contractacio-museu-dart-contemporani-de-barcelona-macba",
+  "titulo": "1 plaça de Tècnic de contractació",
+  "ens": "Museu d'Art Contemporani de Barcelona (MACBA)",
+  "referencia": "20261123O9",
+  "publicada": "2026-11-27"
+ },
+ "leida": "2026-12-05T02:47:48+00:00"
+}

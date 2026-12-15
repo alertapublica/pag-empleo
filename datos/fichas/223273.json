@@ -1,0 +1,93 @@
+{
+ "ref": 223273,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223273?selectorServicio=bolsa_empleo&selectorget=223273",
+ "titulo": "TÉCNICO MEDIO DE INGENIERÍA Y ARQUITECTURA",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ZARAGOZA",
+  "Titulación": "Ingeniero Técnico o Graduado en títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Ingeniero Técnico.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Zaragoza"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "especialidad Ingeniería",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.unizar.es/",
+   "enlaces": [
+    "https://sede.unizar.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 06/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unizar.es/?app=solicita",
+   "enlaces": [
+    "https://sede.unizar.es/?app=solicita"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-11-24",
+   "titulo": "RESOLUCIÓN de 10 de noviembre de 2026, de la Universidad de Zaragoza, por la que se convoca proceso selectivo para el ingreso, por el turno de acceso libre, en la Escala de Técnicos Medios en Ingeniería y Arquitectura, especialidad Ingeniería de la Universidad de Zaragoza, mediante el sistema de concurso-oposición.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476235830606"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-16",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Universidad de Zaragoza, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos Medios en Ingeniería y Arquitectura.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23958.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-06",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "2",
+  "idsProvincia": "50"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-25T02:07:27+00:00",
+   "campos": [
+    "disposiciones"
+   ],
+   "plazo_fin_anterior": "2026-12-06"
+  },
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-06"
+  }
+ ]
+}

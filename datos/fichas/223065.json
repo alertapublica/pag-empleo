@@ -1,0 +1,61 @@
+{
+ "ref": 223065,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223065?selectorServicio=bolsa_empleo&selectorget=223065",
+ "titulo": "FARMACÉUTICO",
+ "plazas": [
+  "Convocadas: 22",
+  "Libres: 20",
+  "Internas: 0",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "titulación de licenciado/a en farmacia o titulación equivalente y de la especialidad de farmacia hospitalaria",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Osakidetza-Servicio Vasco de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "facultativo/a especialista técnico/a farmacia hospitalaria",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026. Hasta las 14.00 horas.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "www.osakidetza.euskadi.eus",
+   "enlaces": [
+    "www.osakidetza.euskadi.eus"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN 1688/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de farmacéutico/a (puesto funcional de facultativo/a especialista técnico/a farmacia hospitalaria) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604586a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-11T02:07:32+00:00"
+}

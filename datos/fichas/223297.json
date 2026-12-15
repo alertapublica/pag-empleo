@@ -1,0 +1,64 @@
+{
+ "ref": 223297,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223297?selectorServicio=bolsa_empleo&selectorget=223297",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado o bien licenciatura, ingeniería superior o arquitectura, o titulación equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Lingüística.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "1 plaza mediante el sistema de oposición y 1 plaza mediante el sistema de concurso-oposición",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html",
+   "enlaces": [
+    "https://www.uv.es/sede-electronica/es/sede-electronica-uv.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Superior de Lingüística.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24090.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

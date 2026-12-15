@@ -1,0 +1,62 @@
+{
+ "ref": 223177,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223177?selectorServicio=bolsa_empleo&selectorget=223177",
+ "titulo": "LETRADOS",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "NAVARRA",
+  "Titulación": "Licenciatura o Grado en Derecho",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Pública de Navarra"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "LETRADA/O ASESOR/A JURÍDICA/O",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 11/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?opcion=3",
+   "enlaces": [
+    "https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?opcion=3"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": "2026-11-10",
+   "titulo": "RESOLUCIÓN 2662/2026, de 26 de octubre de la gerente de la Universidad Pública de Navarra, por la que se aprueba la convocatoria para la provisión, mediante oposición, de una plaza del puesto de trabajo de letrada/o asesor/a jurídica/o, nivel A, al servicio de la Universidad Pública de Navarra.",
+   "enlaces": [
+    "https://bon.navarra.es/es/anuncio/-/texto/2026/224/0"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-11",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "15",
+  "idsProvincia": "31"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

@@ -1,0 +1,89 @@
+{
+ "ref": 222925,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222925?selectorServicio=bolsa_empleo&selectorget=222925",
+ "titulo": "SUBALTERNO",
+ "plazas": [
+  "Convocadas: 5",
+  "Libres: 5",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CIUDAD DE MELILLA",
+  "Titulación": "Certificado oficial de estudios obligatorios para personas que finalicen los estudios correspondientes a la educación básica sin obtener el título de Graduado en Educación Secundaria Obligatoria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Melilla"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=distribuidor_menus_texto.jsp&language=es&codResi=1&codMenuPN=601&codMenuSN=4&codMenu=139&layout=contenedor.jsp",
+   "enlaces": [
+    "https://www.melilla.es/melillaportal/contenedor.jsp?seccion=distribuidor_menus_texto.jsp&language=es&codResi=1&codMenuPN=601&codMenuSN=4&codMenu=139&layout=contenedor.jsp"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "17/11/2026: CORRECCIÓN DE ERRORES Acuerdo del Consejo de Gobierno, de fecha 6 de noviembre de 2026, relativo a rectificación de error en anuncio publicado en BOME nº 6423 de fecha 16 de octubre de 2026, referente a rectificación de errores en las “Bases de la convocatoria para la provisión en propiedad de cinco plazas de Subalterno, pertenecientes a la Escala de Administración General, Subescala Subalterna, por el procedimiento de oposición libre. https://bomemelilla.es/bome/BOME-B-2026-6432/articulo/1275",
+   "enlaces": [
+    "https://bomemelilla.es/bome/BOME-B-2026-6432/articulo/1275"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 20 de octubre de 2026, del Ayuntamiento de Melilla, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/26/pdfs/BOE-A-2026-22368.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA CIUDAD DE MELILLA",
+   "fecha": null,
+   "titulo": "ACUERDO DEL CONSEJO DE GOBIERNO, DE FECHA 2 DE OCTUBRE DE 2026, RELATIVO A RECTIFICACIÓN DE ERRORES EN ANUNCIO REFERENTE A LAS BASES DE LA CONVOCATORIA PARA LA PROVISIÓN EN PROPIEDAD DE CINCO PLAZAS DE SUBALTERNO, PERTENECIENTES A LA ESCALA DE ADMINISTRACIÓN GENERAL, SUBESCALA SUBALTERNA, POR OPOSICIÓN LIBRE, PUBLICADO EN BOME Nº6384, DE 2 DE JUNIO DE 2026.",
+   "enlaces": [
+    "https://bomemelilla.es/bome/descargar/BOME-A-2026-1160.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA CIUDAD DE MELILLA",
+   "fecha": null,
+   "titulo": "ORDEN Nº 2315, DE FECHA 21 DE MAYO DE 2026, RELATIVA A CONVOCATORIA PARA LA PROVISIÓN EN PROPIEDAD DE CINCO PLAZAS DE SUBALTERNO, PERTENECIENTES A LA ESCALA DE ADMINISTRACIÓN GENERAL, SUBESCALA SUBALTERNA, POR EL SISTEMA DE OPOSICIÓN LIBRE.",
+   "enlaces": [
+    "https://bomemelilla.es/bome/descargar/BOME-A-2026-614.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "52"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-05T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-19T02:07:31+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-11-23"
+  }
+ ]
+}

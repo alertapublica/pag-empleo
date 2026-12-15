@@ -1,0 +1,72 @@
+{
+ "ref": 223196,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223196?selectorServicio=bolsa_empleo&selectorget=223196",
+ "titulo": "TECNÓLOGO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Grado y Máster. - Grado en Farmacia o grado en Biotecnología o grado en Química o equivalentes. - Máster en Biotecnología Biomédica o cualquier otro en el ámbito de la Biomedicina.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Tecnólogo o gestor superior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "El proyecto de investigación «26I473 Terapias avanzadas en oncología». Grupo de investigación: Cirugía Oncológica.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-11",
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal tecnólogo o gestor superior para colaborar en el proyecto de investigación «26I473 Terapias avanzadas en oncología». Grupo de investigación: Cirugía Oncológica.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34709_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

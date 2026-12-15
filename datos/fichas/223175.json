@@ -1,0 +1,59 @@
+{
+ "ref": 223175,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223175?selectorServicio=bolsa_empleo&selectorget=223175",
+ "titulo": "TITULADO SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "GALICIA",
+  "Titulación": "Estar en posesión de una titulación de grado (o equivalente) en Administración y Di rección de Empresas.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Agencia Gallega para la Gestión del Conocimiento en Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Área de Desarrollo e Innovación Sanitaria, para la gestión del proyecto Integrasaúde.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "el proyecto Inte grasaúde, que se enmarca en el Programa de cooperación Interreg VI-A España-Portugal POCTEP 2021-2027, y aprobar las bases que regirán el proceso.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 30/11/2026. (15) días hábiles",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARIO OFICIAL DE GALICIA",
+   "fecha": "2026-11-09",
+   "titulo": "RESOLUCIÓN de 30 de octubre de 2026 por la que se convoca proceso selectivo para la provisión, mediante contrato laboral temporal, de una plaza de titulado/a superior para el Área de Desarrollo e Innovación Sanitaria, para la gestión del proyecto Integrasaúde.",
+   "enlaces": [
+    "https://www.xunta.gal/dog/Publicados/2026/20261109/AnuncioG0460-301026-0001_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-11-30",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

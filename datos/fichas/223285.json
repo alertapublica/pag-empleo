@@ -1,0 +1,68 @@
+{
+ "ref": 223285,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223285?selectorServicio=bolsa_empleo&selectorget=223285",
+ "titulo": "INGENIERO TÉCNICO INDUSTRIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Ingeniero/a Técnico/a Industrial o Grado de Ingeniería que habilite para el ejercicio de la profesión de Ingeniero/a Técnico/a Industrial.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Nivel 3C - Grupo Puestos de Especial Cualificación y Titulados",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/",
+   "enlaces": [
+    "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 11 de noviembre de 2026, de la Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz, por la que se convoca proceso selectivo, por el sistema general de acceso libre, para la provisión de plaza de personal laboral fijo, Ingeniero/a Técnico/a Industrial.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24024.pdf"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": null,
+   "titulo": "BASES CONVOCATORIA DEL PROCESO SELECTIVO PARA INGRESO POR ACCESO LIBRE COMO PERSONAL LABORAL FIJO DE UNA (1) PLAZA DE INGENIERO/A TÉCNICO/A INDUSTRIAL, GRUPO III NIVEL C, EN EL CONSORCIO DE LA ZONA FRANCA DE CÁDIZ, CON CARGO A LA OFERTA PÚBLICA DE EMPLEO 2026.",
+   "enlaces": [
+    "https://www.zonafrancacadiz.com/wp-content/uploads/2026/11/report_Bases-Anexo-IAnexo-II_Ingenier@Tecnic@_PUBLICO.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

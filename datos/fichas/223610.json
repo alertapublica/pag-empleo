@@ -1,0 +1,66 @@
+{
+ "ref": 223610,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223610?selectorServicio=bolsa_empleo&selectorget=223610",
+ "titulo": "ESCALA BÁSICA DE APOYO A LA DOCENCIA Y A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 0",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 1"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "Bachiller o Técnico o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Granada"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Para personas con discapacidad intelectual.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://serviciopas.ugr.es/",
+   "enlaces": [
+    "http://serviciopas.ugr.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ugr.es/procs/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/",
+   "enlaces": [
+    "https://sede.ugr.es/procs/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Básica de Apoyo a la Docencia y a la Investigación, para personas con discapacidad intelectual",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25804.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

@@ -1,0 +1,56 @@
+{
+ "ref": 223224,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223224?selectorServicio=bolsa_empleo&selectorget=223224",
+ "titulo": "CATEDRÁTICOS DE MÚSICA Y ARTES ESCÉNICAS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ANDALUCÍA",
+  "Titulación": "Poseer la titulación o titulaciones y demás requisitos establecidos para la especialidad del Cuerpo de Catedráticos de Música y Artes Escénicas a la que se pretende acceder.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Consejería de Desarrollo Educativo y Formación Profesional"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidades: Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 16/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.juntadeandalucia.es/educacion/portales/profesorado/bolsas-de-trabajo-e-interinidades",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/educacion/portales/profesorado/bolsas-de-trabajo-e-interinidades"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": null,
+   "titulo": "Resolución de 29 de octubre de 2026, de la Dirección General del Profesorado y Gestión de Recursos Humanos, por la que se realiza convocatoria para el acceso extraordinario a las bolsas de trabajo de determinadas especialidades del Cuerpo de Catedráticos de Música y Artes Escénicas.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/220/BOJA26-220-00022-14791-01_00346020.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-16",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-14T21:12:45+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

@@ -1,0 +1,77 @@
+{
+ "ref": 223418,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223418?selectorServicio=bolsa_empleo&selectorget=223418",
+ "titulo": "MÉDICO DE URGENCIAS HOSPITALARIAS",
+ "plazas": [
+  "Convocadas: 18",
+  "Libres: 18",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ARAGÓN",
+  "Titulación": "Cualquier título de Médico Especialista expedido por el Ministerio competente o la certificación prevista en el artículo 3 del Real Decreto 853/1993, de 4 junio, sobre el ejercicio de las funciones de Médico de Medicina General en el Sistema Nacional de Salud",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Departamento de Sanidad"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Una plaza se reserva para ser cubierta por personas transexuales",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones",
+   "enlaces": [
+    "https://www.aragon.es/trabajar-en-el-servicio-aragones-de-salud/acceso-al-empleo/oposiciones"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 24/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleo.salud.aragon.es/saludmeritos/",
+   "enlaces": [
+    "https://empleo.salud.aragon.es/saludmeritos/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-11-24",
+   "titulo": "RESOLUCIÓN de 10 de noviembre de 2026, de la Dirección Gerencia del Servicio Aragonés de Salud, por la que se convoca proceso selectivo para el acceso a la condición de personal estatutario fijo en plazas básicas de la categoría de Médico de Urgencia Hospitalaria en centros del Servicio Aragonés de Salud de la Comunidad Autónoma de Aragón, para su provisión por turno libre y de personas transexuales.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476233810505"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-24",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "2"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-24"
+  }
+ ]
+}

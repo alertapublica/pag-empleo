@@ -1,0 +1,64 @@
+{
+ "ref": 223606,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223606?selectorServicio=bolsa_empleo&selectorget=223606",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Título de doctor o doctora y de una licenciatura o grado universitario correspondiente a las ramas de Ciencias, Ciencias de la Salud o Ciencias Sociales.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Investigador/a postdoctoral, del grupo profesional A.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Acreditar el nivel B2 de catalán. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto - «Red de Investigación en Cronicidad, Atención Primaria y Prevención y Promoción de la Salud» (RICAPPS).",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo",
+   "enlaces": [
+    "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": null,
+   "titulo": "Resolución del director gerente de la Fundación Instituto de Investigación Sanitaria Illes Balears por la que se convoca un proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Red de Investigación en Cronicidad, Atención Primaria y Prevención y Promoción de la Salud» (RICAPPS) Código de expediente: 2026-62-NAGAP",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/157/1234792"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

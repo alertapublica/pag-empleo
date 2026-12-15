@@ -1,0 +1,64 @@
+{
+ "ref": 223318,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223318?selectorServicio=bolsa_empleo&selectorget=223318",
+ "titulo": "COORDINADOR GENERAL DE LA COOPERACIÓN ESPAÑOLA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "INTERNACIONAL",
+  "Titulación": "Licenciado/a, Arquitecto/a o Ingeniero/a, o Grado",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Coordinador/a de la Cooperación Española en Panamá",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://administracion.gob.es/?p=1",
+   "enlaces": [
+    "https://administracion.gob.es/?p=1"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 11/12/2026. Quince días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.aecid.gob.es/",
+   "enlaces": [
+    "https://www.aecid.gob.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 6 de noviembre de 2026, de la Dirección de la Agencia Española de Cooperación Internacional para el Desarrollo, por la que se aprueban las bases y se convoca la provisión de plaza de Coordinador/a de la Cooperación Española en Panamá",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24133.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "1"
+ },
+ "leida": "2026-11-19T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

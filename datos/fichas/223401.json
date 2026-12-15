@@ -1,0 +1,67 @@
+{
+ "ref": 223401,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223401?selectorServicio=bolsa_empleo&selectorget=223401",
+ "titulo": "OPERADOR",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Bachiller o título oficial de técnico superior o certificado de profesionalidad de nivel 3, en la familia de imagen y sonido.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Corporación Audiovisual de la Comunitat Valenciana, SA (CACVSA)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Operador u operadora de cámara - montador o montadora.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisito en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 09/12/2026. diez días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://selecciocacvsa.iformalia.es/",
+   "enlaces": [
+    "https://selecciocacvsa.iformalia.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN de 22 de octubre de 2026, de la Dirección General, por la que se hacen públicas las bases de la convocatoria aprobadas para la constitución de la bolsa de empleo temporal para la contratación laboral temporal en la categoría profesional de operador u operadora de cámara - montador o montadora.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/23/pdf/2026_34447_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

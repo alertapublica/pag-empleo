@@ -1,0 +1,79 @@
+{
+ "ref": 223004,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223004?selectorServicio=bolsa_empleo&selectorget=223004",
+ "titulo": "TÉCNICO DE GESTIÓN",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Grado, título universitario de Segundo Ciclo (Licenciados, Ingenieros y Arquitectos) o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Valladolid"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html",
+   "enlaces": [
+    "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/11/2026 Hasta el 30/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uva.es/",
+   "enlaces": [
+    "https://sede.uva.es/"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "09/12/2026: TRIBUNAL RESOLUCIÓN de 27 de noviembre de 2026, del Rectorado de la Universidad de Valladolid, por la que se modifica la composición del tribunal del proceso selectivo para el ingreso de funcionario de carrera en la Escala de Técnicos de Gestión de la Universidad de Valladolid, convocado por Resolución de 26 de octubre de 2026. https://bocyl.jcyl.es/boletines/2026/12/09/pdf/BOCYL-D-09122026-236-15.pdf",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/12/09/pdf/BOCYL-D-09122026-236-15.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 26 de octubre de 2026, de la Universidad de Valladolid, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos de Gestión.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/30/pdfs/BOE-A-2026-22765.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-03",
+ "plazo_fin": "2026-11-30",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-12T02:07:29+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-11-30"
+  }
+ ]
+}

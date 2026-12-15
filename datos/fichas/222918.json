@@ -1,0 +1,51 @@
+{
+ "ref": 222918,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222918?selectorServicio=bolsa_empleo&selectorget=222918",
+ "titulo": "TÉCNICO DE GRADO MEDIO",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "Diplomado/grado en Óptica-optometría o estar en condiciones de obtenerlo",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Consejería de Salud"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/10/2026 Hasta el 20/11/2026. 20 días hábiles",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": "2026-10-23",
+   "titulo": "Resolución de 5 de octubre de 2026, de la Gerencia del Área de Salud I Occidente del Servicio de Salud del Principado de Asturias, por la que se convoca la cobertura temporal, con carácter interino, de dos puestos de trabajo de Técnico de Grado Medio en el marco de ejecución de dos Programas Temporales en el Área Sanitaria I Occidente Hospital de Jarrio.",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-08408&p_r_p_dispositionReference=2026-08408&p_r_p_dispositionDate=23%2F10%2F2026&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_isTextDateSearch=false"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-26",
+ "plazo_fin": "2026-11-20",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-04T02:07:28+00:00"
+}

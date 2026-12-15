@@ -1,0 +1,76 @@
+{
+ "ref": 223485,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223485?selectorServicio=bolsa_empleo&selectorget=223485",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Título de Doctorado en alguna disciplina relacionada con Ingeniería Biomédica, Ingeniería Química o Química Orgánica.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Investigador/a postdoctoral, del grupo profesional A.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto - «Entender las interacciones entre vesículas extracelulares y matriz extracelular mediante hidrogeles biomiméticos para mejorar la regeneración de tejidos» (EVLOP)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo",
+   "enlaces": [
+    "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 14/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-11-28",
+   "titulo": "Resolución del director gerente de la Fundación Instituto de Investigación Sanitaria Illes Balears por la que se convoca un proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Entender las interacciones entre vesículas extracelulares y matriz extracelular mediante hidrogeles biomiméticos para mejorar la regeneración de tejidos» (EVLOP) Código de expediente: 2026-55-NAHUSE",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/153/1234124"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-14"
+  }
+ ]
+}

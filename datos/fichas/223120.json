@@ -1,0 +1,67 @@
+{
+ "ref": 223120,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223120?selectorServicio=bolsa_empleo&selectorget=223120",
+ "titulo": "TÉCNICO MEDIO SANITARIO",
+ "plazas": [
+  "Convocadas: 233",
+  "Libres: 130",
+  "Internas: 98",
+  "Discapacidad general: 5",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de Técnico/a Auxiliar de Clínica, de Psiquiatría, de Auxiliar de Enfermería correspondientes a los estudios de Formación Profesional de Primer Grado (FP1 Rama Sanitaria), o el Título de Técnico/a en Cuidados Auxiliares de Enfermería.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Riojano de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuidados Auxiliares de Enfermería",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.riojasalud.es",
+   "enlaces": [
+    "https://www.riojasalud.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/11/2026 Hasta el 09/12/2026. hasta las 23.59 horas.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas",
+   "enlaces": [
+    "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-05",
+   "titulo": "Resolución de 3 de noviembre de 2026 de la Dirección de Recursos Humanos de la Gerencia del Servicio Riojano de Salud por la que se aprueba la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Técnico/a Medio Sanitario: Cuidados Auxiliares de Enfermería en el Servicio Riojano de Salud, correspondiente a la Oferta de Empleo Público del año 2025 y 2026.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43121299-1-PDF-580648-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-06",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

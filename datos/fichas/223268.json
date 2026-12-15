@@ -1,0 +1,70 @@
+{
+ "ref": 223268,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223268?selectorServicio=bolsa_empleo&selectorget=223268",
+ "titulo": "LETRADOS",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Licenciado o Graduado en Derecho",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Asamblea de Madrid"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.asambleamadrid.es/servicios/empleo#activos",
+   "enlaces": [
+    "https://www.asambleamadrid.es/servicios/empleo#activos"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 06/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.asambleamadrid.es/catalogoservicios.aspx",
+   "enlaces": [
+    "https://sede.asambleamadrid.es/catalogoservicios.aspx"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 5 de noviembre de 2026, de la Presidencia de la Asamblea de Madrid, por la que se aprueba la convocatoria para cubrir tres plazas del Cuerpo de Letrados (Grupo A, Subgrupo A1, del artículo 14 del Estatuto de Personal de la Asamblea de Madrid), así como las bases que han de regir dicha convocatoria.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/16/BOCM-20261116-1.PDF"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": null,
+   "titulo": "BASES DE CONVOCATORIA DEL PROCESO SELECTIVO PARA LA COBERTURA, MEDIANTE OPOSICIÓN, DE TRES PLAZAS DEL CUERPO DE LETRADOS DE LA ASAMBLEA DE MADRID",
+   "enlaces": [
+    "https://www.asambleamadrid.es/static/docs/oposiciones/Publicacion_BOAM_181_de_5_Nov_2026_Bases.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-06",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "5",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

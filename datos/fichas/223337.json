@@ -1,0 +1,80 @@
+{
+ "ref": 223337,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223337?selectorServicio=bolsa_empleo&selectorget=223337",
+ "titulo": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Facultativo/a Especialista o equivalente en la especialidad de medicina preventiva y salud pública.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/PROCESO_SELECTIVO_PERSONAL_ESTATUTARIO_TEMPORAL_HCD_MADRID/",
+   "enlaces": [
+    "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/PROCESO_SELECTIVO_PERSONAL_ESTATUTARIO_TEMPORAL_HCD_MADRID/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 02/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.defensa.gob.es/acceda/procedimientos/info/idp/458/ext/0",
+   "enlaces": [
+    "https://sede.defensa.gob.es/acceda/procedimientos/info/idp/458/ext/0"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "18/11/2026: OTROS Autobaremo para méritos https://www.defensa.gob.es/Galerias/portalservicios/procesos/OFERTAS_DE_EMPLEO_PUBLICO/ESTATUTARIOS/PROCESO_SELECTIVO_PERSONAL_TEMPORAL_IMPD_MADRID/NOV_2026/SUBGRUPO_A1/2026-11-18-AUTOBAREMO_A1_nov2026.xlsx",
+   "enlaces": [
+    "https://www.defensa.gob.es/Galerias/portalservicios/procesos/OFERTAS_DE_EMPLEO_PUBLICO/ESTATUTARIOS/PROCESO_SELECTIVO_PERSONAL_TEMPORAL_IMPD_MADRID/NOV_2026/SUBGRUPO_A1/2026-11-18-AUTOBAREMO_A1_nov2026.xlsx"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-18",
+   "titulo": "Resolución de 16 de noviembre de 2026, de la Subsecretaría de Defensa, por la que se convoca proceso selectivo para la selección y el nombramiento de personal estatutario temporal en puesto de la categoría Titulado/a Especialista en Ciencias de la Salud, en la Red Sanitaria Militar del Ministerio de Defensa para el Instituto de Medicina Preventiva de la Defensa de Madrid.",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_776727.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-02"
+  }
+ ]
+}

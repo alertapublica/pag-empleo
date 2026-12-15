@@ -1,0 +1,71 @@
+{
+ "ref": 223024,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223024?selectorServicio=bolsa_empleo&selectorget=223024",
+ "titulo": "AGENTE DE LA ESCALA BASICA",
+ "plazas": [
+  "Convocadas: 593",
+  "Libres: 593",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "Bachiller o equivalente, o cualquier otro título de nivel superior.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Departamento de Seguridad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuerpos de Policía del País Vasco (Ertzaintza y Policía Local) y Servicios de Policía Local",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos especificados para cada especialidad en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Se convocan 430 plazas del cuerpo de la Ertzaintza, 163 plazas de los Cuerpos de Policía Local",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.arkauteakademia.euskadi.eus/lfr/web/avpe/",
+   "enlaces": [
+    "https://www.arkauteakademia.euskadi.eus/lfr/web/avpe/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/10/2026 Hasta el 26/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.euskadi.eus/empleo-publico/",
+   "enlaces": [
+    "https://www.euskadi.eus/empleo-publico/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-10-29",
+   "titulo": "RESOLUCIÓN de 9 de septiembre de 2026, del director general de la Academia Vasca de Policía y Emergencias, por la que se convoca procedimiento selectivo para ingreso, por turno libre, en la categoría de Agente de la Escala Básica de los Cuerpos de Policía del País Vasco (Ertzaintza y Policía Local) y Servicios de Policía Local.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604557a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-30",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

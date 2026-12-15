@@ -1,0 +1,59 @@
+{
+ "id": 22597344,
+ "url": "https://cido.diba.cat/oposicions/22597344/1-placa-dadministratiu-generalitat-de-catalunya-centre-de-la-propietat-forestal-cpf",
+ "ens": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+ "titulo": "1 plaça d'Administratiu",
+ "campos": {
+  "Identificador": "20261201O91",
+  "Expedient": "01.2026",
+  "Finalització de presentació de sol·licituds": "16/12/2026",
+  "Sistema de selecció": "Concurs oposició o valoració de mèrits i prova",
+  "Tipus de personal": "Laboral",
+  "Grup de titulació o assimilat": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+  "Titulació requerida": "Batxillerat o tècnic",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Administració general",
+  "Web de l'ens convocant": "https://cpf.gencat.cat/ca/transparencia/treballa-amb-nosaltres",
+  "Accés al tràmit": "https://cpf.gencat.cat/ca/transparencia/treballa-amb-nosaltres#participacio-proces"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://cpf.gencat.cat/ca/transparencia/treballa-amb-nosaltres"
+  ],
+  "Accés al tràmit": [
+   "https://cpf.gencat.cat/ca/transparencia/treballa-amb-nosaltres#participacio-proces"
+  ]
+ },
+ "plazo_fin": "2026-12-16",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-01",
+   "butlleti": "DOGC",
+   "numero": "9806",
+   "descripcion": "Convocatòria",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060502&type=01&language=ca_ES",
+    "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1060502"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria. Temari",
+   "enlaces": [
+    "https://cpf.gencat.cat/content/dam/cpf/or_organismes/or04_centre_propietat_forestal/01_transparencia/treballa-amb-nosaltres/2026-documentacio/2026-Annex%201-Bases%20comunes.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22597344,
+  "url": "https://cido.diba.cat/oposicions/22597344/1-placa-dadministratiu-generalitat-de-catalunya-centre-de-la-propietat-forestal-cpf",
+  "titulo": "1 plaça d'Administratiu",
+  "ens": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+  "referencia": "20261201O91",
+  "publicada": "2026-12-01"
+ },
+ "leida": "2026-12-07T02:46:21+00:00"
+}

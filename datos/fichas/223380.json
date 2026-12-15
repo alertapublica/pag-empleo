@@ -1,0 +1,74 @@
+{
+ "ref": 223380,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223380?selectorServicio=bolsa_empleo&selectorget=223380",
+ "titulo": "MONITOR SOCIOSANITARIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "HUELVA",
+  "Titulación": "Formación Profesional de Grado Superior o Bachiller o titulación equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Inclusión Social, Juventud, Familias e Igualdad"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://juntadeandalucia.es/organismos/serviciossocialesfamiliaseigualdad/consejeria/transparencia/empleo-publico.html",
+   "enlaces": [
+    "https://juntadeandalucia.es/organismos/serviciossocialesfamiliaseigualdad/consejeria/transparencia/empleo-publico.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 04/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://juntadeandalucia.es/servicios/tramites/presentacion-documentos/registro-electronico.html",
+   "enlaces": [
+    "https://juntadeandalucia.es/servicios/tramites/presentacion-documentos/registro-electronico.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-20",
+   "titulo": "Resolución de 11 de noviembre de 2026, de la Dirección Gerencia de la Agencia de Servicios Sociales y Dependencia de Andalucía, por la que se anuncia convocatoria externa definitiva para la cobertura de un puesto de Monitora Sociosanitaria o Monitor Sociosanitario para la Comunidad Terapéutica de Cartaya en la Jefatura de Atención Social y Sanitaria de la Agencia de Servicios Sociales y Dependencia de Andalucía.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/225/BOJA26-225-00011-15199-01_00346428.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "21"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-04"
+  }
+ ]
+}

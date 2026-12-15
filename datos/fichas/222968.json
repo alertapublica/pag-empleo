@@ -1,0 +1,76 @@
+{
+ "ref": 222968,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222968?selectorServicio=bolsa_empleo&selectorget=222968",
+ "titulo": "ADMINISTRATIVO",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Estar en posesión, como mínimo del título de Técnico/a Superior en Administración y Finanzas o titulación equivalente / Certificado de profesionalidad nivel 3 de la familia de Administración y Gestión / Bachillerato u otras titulaciones equivalentes.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "ADMINISTRATIVO/A DE OBRA Y MANTENIMIENTO",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://administracion.gob.es/",
+   "enlaces": [
+    "https://administracion.gob.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 29/10/2026 Hasta el 25/11/2026. El plazo de veinte días hábiles contados a partir del siguiente al de la publicación del anuncio de esta convocatoria en el «Boletín Oficial del Estado».",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/",
+   "enlaces": [
+    "https://www.zonafrancacadiz.com/convocatoria-empleo-publico/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-28",
+   "titulo": "Resolución de 19 de octubre de 2026, de la Delegación Especial del Estado en el Consorcio Zona Franca de Cádiz, por la que se convoca proceso selectivo, por el sistema general de acceso libre, para la provisión de plazas de personal laboral fijo, Administrativo/a de Obra y Mantenimiento",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/28/pdfs/BOE-A-2026-22556.pdf"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-10-20",
+   "titulo": "BASES CONVOCATORIA DEL PROCESO SELECTIVO PARA INGRESO POR ACCESO LIBRE COMO PERSONAL LABORAL FIJO DE DOS (2) PLAZAS DE ADMINISTRATIVO/A DE OBRA Y MANTENIMIENTO, GRUPO IV NIVEL A, EN EL CONSORCIO DE LA ZONA FRANCA DE CÁDIZ, CON CARGO A LA OFERTA PÚBLICA DE EMPLEO 2026.",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_775729.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-29",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "11"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

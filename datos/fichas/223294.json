@@ -1,0 +1,74 @@
+{
+ "ref": 223294,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223294?selectorServicio=bolsa_empleo&selectorget=223294",
+ "titulo": "ENCARGADO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "PALENCIA",
+  "Titulación": "Bachiller o Técnico o cualquier otra titulación académica equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ayuntamiento de Palencia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Encargado/a de Unidad de Gestión de Ingresos/Personal de la plantilla de personal laboral fijo",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.pmdpalencia.com/static.php?c=30",
+   "enlaces": [
+    "https://www.pmdpalencia.com/static.php?c=30"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.pmdpalencia.com/sede/castellano/emiservicio/41E6BF9D755E4825AF8E6B49E85B5079.asp",
+   "enlaces": [
+    "https://sede.pmdpalencia.com/sede/castellano/emiservicio/41E6BF9D755E4825AF8E6B49E85B5079.asp"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 10 de noviembre de 2026, del Ayuntamiento de Palencia, Patronato Municipal de Deportes, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/17/pdfs/BOE-A-2026-24065.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": null,
+   "titulo": "ACUERDO de 28 de agosto de 2026, de la Junta de Gobierno del Patronato Municipal de Deportes, por el que se aprueban las bases para la convocatoria del proceso selectivo para cubrir, mediante el sistema de concurso-oposición por turno libre, 1 plaza de Encargado de Unidad de Gestión de Ingresos/Personal, vacante en la plantilla de personal laboral e incluida en la oferta de empleo. Expte.: 247/2026.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/09/pdf/BOCYL-D-09112026-216-41.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

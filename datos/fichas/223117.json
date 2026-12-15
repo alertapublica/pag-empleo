@@ -1,0 +1,74 @@
+{
+ "ref": 223117,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223117?selectorServicio=bolsa_empleo&selectorget=223117",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 8",
+  "Libres: 8",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ARAGÓN",
+  "Titulación": "Grado, Diplomado, Ingeniero Técnico, Arquitecto Técnico o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Zaragoza"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico medio de informática.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://recursoshumanos.unizar.es/convocatorias/personal-de-administracion-y-servicios-funcionario/644457",
+   "enlaces": [
+    "https://recursoshumanos.unizar.es/convocatorias/personal-de-administracion-y-servicios-funcionario/644457"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 14/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unizar.es/?app=solicita",
+   "enlaces": [
+    "https://sede.unizar.es/?app=solicita"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 6 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Medios de Informática.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/13/pdfs/BOE-A-2026-23809.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 21 de octubre de 2026, de la Universidad de Zaragoza, por la que se convoca proceso selectivo para el ingreso, por los turnos de acceso libre y promoción interna, en la Escala de Técnicos Medios de Informática de la Universidad de Zaragoza, mediante los sistemas de oposición y concurso oposición.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473331120707"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-14",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

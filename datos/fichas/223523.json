@@ -1,0 +1,69 @@
+{
+ "ref": 223523,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223523?selectorServicio=bolsa_empleo&selectorget=223523",
+ "titulo": "Agentes Medioambientales",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "Técnico superior de las familias profesionales Agraria, energía y Agua, marítimo Pesquera, seguridad y medio Ambiente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://iaap.asturias.es/seleccion",
+   "enlaces": [
+    "https://iaap.asturias.es/seleccion"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 29/12/2026. 20 días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://iaap.asturias.es/seleccion",
+   "enlaces": [
+    "https://iaap.asturias.es/seleccion"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": "2026-11-27",
+   "titulo": "ResoluCión de 23 de noviembre de 2026, de la Directora del instituto Asturiano de Administración Pública “Adolfo Posada”, por la que se convocan pruebas selectivas para el ingreso en el Cuerpo de Agentes Medioambientales de la Administración del Principado de Asturias.",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/2026/11/27/2026-09735.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-29"
+  }
+ ]
+}

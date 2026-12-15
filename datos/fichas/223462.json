@@ -1,0 +1,86 @@
+{
+ "ref": 223462,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223462?selectorServicio=bolsa_empleo&selectorget=223462",
+ "titulo": "TITULADO ESPECIALISTA CIENCIAS DE LA SALUD",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Facultativo/a Especialista o equivalente de la especialidad a la que se presente.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Medicina de Urgencias y Emergencias.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/PROCESO_SELECTIVO_PERSONAL_ESTATUTARIO_TEMPORAL_HCD_MADRID/",
+   "enlaces": [
+    "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/PROCESO_SELECTIVO_PERSONAL_ESTATUTARIO_TEMPORAL_HCD_MADRID/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.defensa.gob.es/acceda/procedimientos/info/idp/469/ext/0",
+   "enlaces": [
+    "https://sede.defensa.gob.es/acceda/procedimientos/info/idp/469/ext/0"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-26",
+   "titulo": "Autobaremo",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_777186.pdf"
+   ]
+  },
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-26",
+   "titulo": "Resolución de 24 de noviembre de 2026, de la Subsecretaría de Defensa, por la que se convoca proceso selectivo para la selección y el nombramiento de personal estatutario temporal en puesto de la categoría de Titulado/a Especialista en Ciencias de la Salud en Medicina de Urgencias y Emergencias, en la Red Sanitaria Militar del Ministerio de Defensa para el Hospital Central de la Defensa en Madrid.",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_777185.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-28T02:07:24+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-01T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-15"
+  }
+ ]
+}

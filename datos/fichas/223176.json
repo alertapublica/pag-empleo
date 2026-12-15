@@ -1,0 +1,66 @@
+{
+ "ref": 223176,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223176?selectorServicio=bolsa_empleo&selectorget=223176",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MÁLAGA",
+  "Titulación": "• Ingeniería Técnica de Telecomunicación. • Ingeniería Técnica en Informática. • Grado en Ingeniería de Telecomunicaciones. • Grado en Ingeniería Informática o equivalentes (ver bases)",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a en el Departamento de Consultoría.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Las solicitudes se presentarán a través del correo electrónico seleccion.externa.sandetel@juntadeandalucia.es",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/administracion-general/ofertas-empleo-publico.html",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/administracion-general/ofertas-empleo-publico.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-06",
+   "titulo": "Acuerdo de 30 de octubre de 2026, de la Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A., Medio Propio (SANDETEL), por el que se anuncia convocatoria pública del puesto con carácter indefinido, de Técnico/a en el Departamento de Consultoría.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/215/BOJA26-215-00010-14579-01_00345809.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "29"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-11T02:07:32+00:00"
+}

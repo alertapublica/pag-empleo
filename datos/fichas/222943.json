@@ -1,0 +1,80 @@
+{
+ "ref": 222943,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222943?selectorServicio=bolsa_empleo&selectorget=222943",
+ "titulo": "FACULTATIVO DE SANIDAD PENITENCIARIA",
+ "plazas": [
+  "Convocadas: 70",
+  "Libres: 70",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Licenciado o Grado en Medicina o Licenciado en Medicina y Cirugía y estar en posesión del título de Médico especialista en Medicina Familiar y Comunitaria y Medicina Interna, si optan a las plazas de la especialidad de Medicina Familiar y Comunitaria y Medicina Interna, y estar en posesión del título de Psiquiatría, si optan a las plazas de la especialidad de Psiquiatría",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ministerio del Interior"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Especialidad Medicina Familiar y Comunitaria y Medicina Interna - 55 plazas. Especialidad Psiquiatría - 15 plazas.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-facultativo-de-sanidad-penitenciaria/",
+   "enlaces": [
+    "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-facultativo-de-sanidad-penitenciaria/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 28/10/2026 Hasta el 26/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "30/11/2026: OTROS NOTA INFORMATIVA DEL TRIBUNAL DEL CUERPO FACULTATIVO DE SANIDAD PENITENCIARIA CORRESPONDIENTE AL PROCESO SELECTIVO CONVOCADO POR RESOLUCIÓN DEL 21 DE OCTUBRE DE 2026 (BOE 27 DE OCTUBRE). CRONOGRAMA. http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562069.pdf",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562069.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-27",
+   "titulo": "Resolución de 21 de octubre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Facultativo de Sanidad Penitenciaria.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/27/pdfs/BOE-A-2026-22469.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-28",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-02T02:07:31+00:00",
+   "campos": [
+    "secciones"
+   ],
+   "plazo_fin_anterior": "2026-11-26"
+  }
+ ]
+}

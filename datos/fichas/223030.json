@@ -1,0 +1,57 @@
+{
+ "ref": 223030,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223030?selectorServicio=bolsa_empleo&selectorget=223030",
+ "titulo": "FACULTATIVOS MÉDICOS Y TÉCNICOS",
+ "plazas": [
+  "Convocadas: 12",
+  "Libres: 11",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "Licenciado/a o equivalente en Medicina y Cirugía y la especialidad requerida para el desempeño del puesto funcional al que se accede",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Osakidetza-Servicio Vasco de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Facultativo/a especialista médico/a cirugía general y aparato digestivo",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026. hasta las 14.00 horas",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/",
+   "enlaces": [
+    "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN 1677/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir los procesos selectivos para la adquisición del vínculo estatutario fijo en la categoría de médico/a (varios puestos funcionales) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604575a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

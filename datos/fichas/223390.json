@@ -1,0 +1,75 @@
+{
+ "ref": 223390,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223390?selectorServicio=bolsa_empleo&selectorget=223390",
+ "titulo": "OFICIALES DE ARSENALES DE LA ARMADA",
+ "plazas": [
+  "Convocadas: 116",
+  "Libres: 102",
+  "Internas: 0",
+  "Discapacidad general: 14",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Construcción-albañil. 19 Calefactor-fontanero. 14 Composición. 4 Ebanista-carpintero. 12 Electricidad del automóvil. 4 Electrónico I.2 Electrónico II. 8 Instalador-montador. 14 Mecánico del automóvil. 12 Construcción-pintor. 14 Soldador-chapista. 9 Tornero-fresador. 4 Total plazas. 116",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/portalservicios/",
+   "enlaces": [
+    "https://www.defensa.gob.es/portalservicios/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-21",
+   "titulo": "Resolución 430/38456/2026, de 13 de noviembre, de la Subsecretaría, por la que se convoca proceso selectivo para acceso, por el sistema general de acceso libre, en el Cuerpo de Oficiales de Arsenales de la Armada.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24459.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

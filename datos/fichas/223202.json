@@ -1,0 +1,64 @@
+{
+ "ref": 223202,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223202?selectorServicio=bolsa_empleo&selectorget=223202",
+ "titulo": "TITULADO SUPERIOR",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Grado, Licenciatura universitaria, Ingeniero/a, Arquitecto/a o equivalente",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Sanidad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Titulado/a Superior Función Administrativa Administración Sanitaria",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ingesa.sanidad.gob.es",
+   "enlaces": [
+    "https://ingesa.sanidad.gob.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 11/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 30 de octubre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo por concurso oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Titulado/a Superior Función Administrativa Administración Sanitaria.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/12/pdfs/BOE-A-2026-23694.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

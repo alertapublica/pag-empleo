@@ -1,0 +1,83 @@
+{
+ "ref": 223461,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223461?selectorServicio=bolsa_empleo&selectorget=223461",
+ "titulo": "AUXILIAR DE ARCHIVOS, BIBLIOTECAS Y MUSEOS",
+ "plazas": [
+  "Convocadas: 29",
+  "Libres: 27",
+  "Internas: 0",
+  "Discapacidad general: 2",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Título de Bachiller o del título de Técnico en Formación Profesional o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Economía, Hacienda y Empleo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-27",
+   "titulo": "ORDEN 2534/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial, Grupo C, Subgrupo C1, de la Comunidad de Madrid.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/27/BOCM-20261127-1.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-28T02:07:24+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-01T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  },
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "campos",
+    "secciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

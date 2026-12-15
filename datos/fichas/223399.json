@@ -1,0 +1,72 @@
+{
+ "ref": 223399,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223399?selectorServicio=bolsa_empleo&selectorget=223399",
+ "titulo": "ENFERMERO ESPECIALISTA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Diplomado universitario o grado en Enfermería o equivalente junto al título de especialización en Enfermería Obstétrico-Ginecológica (Matrona)",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Enfermería Obstétrico-Ginecológico (Matrona)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona",
+   "enlaces": [
+    "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.defensa.gob.es/acceda",
+   "enlaces": [
+    "https://sede.defensa.gob.es/acceda%20"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-11-19",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Subsecretaría de Defensa, por la que se convoca proceso selectivo para la selección y el nombramiento de personal estatutario temporal en puesto de la categoría de Enfermero/a especialista en Enfermería Obstétrico-Ginecológico (Matrona), en la Red Sanitaria Militar del Ministerio de Defensa para el Hospital Central de la Defensa de Madrid.",
+   "enlaces": [
+    "https://www.defensa.gob.es/hcd-gomez-ulla/-/comunicacion/noticias/convocatoria-proceso-selectivo-personal-estatutario-temporal-categoria-a2-enfermero-obstetrico-ginecologico-matrona",
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/BASES%20CONVOCATORIA%20dic26%20HCD%20A2%20MATRONA%20para%20web.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  }
+ ]
+}

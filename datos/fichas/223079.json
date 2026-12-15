@@ -1,0 +1,72 @@
+{
+ "ref": 223079,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223079?selectorServicio=bolsa_empleo&selectorget=223079",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Licenciado, ingeniero, arquitecto, graduado universitario con grado",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyecto «Shakespeare, arte y activismo en el siglo XXI (II): nuevas prácticas, nuevos públicos», del Instituto Universitario de Investigación de Estudios de Género. Referencia: I-PI 56-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 05/11/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-04",
+   "titulo": "RESOLUCIÓN de 28 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo de preselección para la contratación temporal de personal de investigación de la categoría de personal investigador en formación para colaborar con el proyecto «Shakespeare, arte y activismo en el siglo XXI (II): nuevas prácticas, nuevos públicos», del Instituto Universitario de Investigación de Estudios de Género. Referencia: I-PI 56-26",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/04/pdf/2026_34030_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-05",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

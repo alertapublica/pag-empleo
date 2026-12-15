@@ -1,0 +1,67 @@
+{
+ "ref": 223503,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223503?selectorServicio=bolsa_empleo&selectorget=223503",
+ "titulo": "PERIODISTA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CATALUÑA",
+  "Titulación": "Grado, licenciatura o doctorado en Periodismo, Ciencias de la información o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Departamento de Deportes"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 14/12/2026. 10 días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://tramits.gencat.cat/ca/tramits/",
+   "enlaces": [
+    "https://tramits.gencat.cat/ca/tramits/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA GENERALITAT DE CATALUNYA",
+   "fecha": "2026-11-27",
+   "titulo": "Resolución ESP/4370/2026, de 23 de noviembre, de convocatoria del proceso de selección de nuevo acceso, mediante el sistema de concurso oposición, para proveer 11 plazas de las categorías profesionales A1 Periodista, B1 Programador/a informático/a, C1 Técnico/a especialista-mantenimiento, C1 Técnico/a especialista-sonido e imagen, C1 Técnico/a especialista-informático/a y D1 Oficial/a de 1.ª-mantenimiento, en régimen de personal laboral fijo, del Instituto Nacional de Educación Física de Cataluña, del Departamento de Deportes (convocatoria núm. ES/L003/26)",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/PDF/9804/2182106.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "9"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-14"
+  }
+ ]
+}

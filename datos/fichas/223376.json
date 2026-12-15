@@ -1,0 +1,71 @@
+{
+ "ref": 223376,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223376?selectorServicio=bolsa_empleo&selectorget=223376",
+ "titulo": "SUBALTERNO-OPERARIO",
+ "plazas": [
+  "Convocadas: 13",
+  "Libres: 0",
+  "Internas: 0",
+  "Discapacidad general: 13",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "No exigible",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Osakidetza-Servicio Vasco de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "operario/a de servicios auxiliar",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 21/11/2026 Hasta el 21/12/2026. Finalización a las 14:00 horas.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.osakidetza.euskadi.eus/portada/",
+   "enlaces": [
+    "https://www.osakidetza.euskadi.eus/portada/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN 1851/2026, de 10 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en Osakidetza-Servicio vasco de salud, por personas con discapacidad intelectual, convocado en los años 2023-2024-2025.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604970a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-21",
+ "plazo_fin": "2026-12-21",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  }
+ ]
+}

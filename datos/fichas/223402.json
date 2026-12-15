@@ -1,0 +1,75 @@
+{
+ "ref": 223402,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223402?selectorServicio=bolsa_empleo&selectorget=223402",
+ "titulo": "GRUPO PROFESIONAL M2",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Título Superior de Música en la especialidad del instrumento que corresponda con la solicitud presentada, o equivalente,",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Nivel 5 Tutti Instrumento Violín I",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": ",",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 23/12/2026. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.muvac.com/es/",
+   "enlaces": [
+    "https://www.muvac.com/es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN de 11 de octubre de 2026, de la Dirección General, por la que se convoca el proceso de selección de los puestos de naturaleza laboral número 4075 y número 4106, grupo profesional M2, nivel 5, «tutti» de violín, correspondientes a las ofertas públicas de empleo de 2025 y 2026, por turno libre y por el sistema de oposición. Convocatoria 10/2026.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36021_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-23",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-23"
+  }
+ ]
+}

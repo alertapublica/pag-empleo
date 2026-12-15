@@ -1,0 +1,56 @@
+{
+ "ref": 223269,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223269?selectorServicio=bolsa_empleo&selectorget=223269",
+ "titulo": "TÉCNICA MEDIA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Estar en posesión del título universitario de grado, diplomatura universitaria, ingeniería técnica o arquitectura técnica, o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala técnica media de planificación, análisis y evaluación, subescala de evaluación i análisis de datos, sector de administración especial.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 30/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/pas/nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf",
+   "enlaces": [
+    "https://www.uv.es/pas/nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 9 de noviembre de 2026, del Rectorado, por la que se convoca la creación de la bolsa de trabajo temporal del grupo A, subgrupo A2, de la escala técnica media de planificación, análisis y evaluación, subescala de evaluación y análisis de datos, sector de administración especial (A2_26116BOL)",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/16/pdf/2026_35294_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-11-30",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

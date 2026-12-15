@@ -1,0 +1,72 @@
+{
+ "ref": 222848,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222848?selectorServicio=bolsa_empleo&selectorget=222848",
+ "titulo": "PSICÓLOGOS",
+ "plazas": [
+  "Convocadas: 5",
+  "Libres: 5",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALMERÍA",
+  "Titulación": "Licenciado/a o Grado en Psicología o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Almería"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://almeriaciudad.es/",
+   "enlaces": [
+    "https://almeriaciudad.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 21/10/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://almeriaciudad.es/registro-electronico",
+   "enlaces": [
+    "https://almeriaciudad.es/registro-electronico"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-20",
+   "titulo": "Resolución de 14 de octubre de 2026, del Ayuntamiento de Almería, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/20/pdfs/BOE-A-2026-21833.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-09-07",
+   "titulo": "CONVOCATORIA ESPECÍFICA DEL PROCESO SELECTIVO PARA LA PROVISIÓN, COMO PERSONAL FUNCIONARIO DE CARRERA, DE CINCO PLAZAS DE PSICÓLOGO/A, PERTENECIENTE AL GRUPO A, SUBGRUPO A1 DEL AYUNTAMIENTO DE ALMERÍA, POR CONCURSO-OPOSICIÓN, TURNO LIBRE",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_775467.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-21",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "4"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-11-30T02:07:26+00:00"
+}

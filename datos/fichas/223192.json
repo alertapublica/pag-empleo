@@ -1,0 +1,63 @@
+{
+ "ref": 223192,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223192?selectorServicio=bolsa_empleo&selectorget=223192",
+ "titulo": "TRAMITACIÓN PROCESAL Y ADMINISTRATIVA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CANTABRIA",
+  "Titulación": "Bachiller o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Consejería de Presidencia, Justicia, Seguridad y Simplificación Administrativa"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "El número de integrantes de cada bolsa de trabajo es el siguiente: -Cuerpo de Tramitación Procesal y Administrativa: 320 personas. Las personas que no hayan sido seleccionadas para las bolsas de trabajo de cada Cuerpo se podrán constituir bolsas de reserva, cuyos integrantes continuarán el orden numé rico correlativo de aquellas",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.cantabria.es/web/direccion-general-justicia/personal-Administracion-justicia/",
+   "enlaces": [
+    "https://www.cantabria.es/web/direccion-general-justicia/personal-Administracion-justicia/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 02/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.cantabria.es/sede/catalogo-de-tramites/tramite/solicitud-de-inclusion-en-bolsas-de-trabajo-para-funcionarios-de-la-administracion-de-justicia/1860",
+   "enlaces": [
+    "https://sede.cantabria.es/sede/catalogo-de-tramites/tramite/solicitud-de-inclusion-en-bolsas-de-trabajo-para-funcionarios-de-la-administracion-de-justicia/1860"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANTABRIA",
+   "fecha": "2026-11-11",
+   "titulo": "Resolución de 9 de noviembre de 2026, por la que se convoca la constitución de bolsas de trabajo para Cuerpos de funcionarios al servicio de la Administración de Justicia",
+   "enlaces": [
+    "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443004"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "6"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

@@ -1,0 +1,79 @@
+{
+ "ref": 223511,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223511?selectorServicio=bolsa_empleo&selectorget=223511",
+ "titulo": "INVESTIGADOR/LICENCIADO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Licenciatura. Ingeniería, Arquitectura. Grado o Máster.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "LÍNEA DE INVESTIGACIÓN: Materiales metalorgánicos funcionales - LICT-2024-20",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/12/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-12-01",
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE UNA PLAZA DE INVESTIGADOR/A LICENCIADO/A.",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/169823.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-12-01",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1580/2026 de 25 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5933/pdf?id=846615"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-02",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  }
+ ]
+}

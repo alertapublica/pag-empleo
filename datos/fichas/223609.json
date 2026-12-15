@@ -1,0 +1,62 @@
+{
+ "ref": 223609,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223609?selectorServicio=bolsa_empleo&selectorget=223609",
+ "titulo": "TÉCNICO AUXILIAR DE LABORATORIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria, Bachiller Elemental, Graduado Escolar, Formación Profesional de Primer Grado o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Cádiz"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://personal.uca.es/uca-rec256ger-2026-tecnico-auxiliar-de-laboratorio-de-la-universidad-de-cadiz-tipo-a-biologia/",
+   "enlaces": [
+    "https://personal.uca.es/uca-rec256ger-2026-tecnico-auxiliar-de-laboratorio-de-la-universidad-de-cadiz-tipo-a-biologia/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uca.es/opencms/system/modules/sede/index",
+   "enlaces": [
+    "https://sede.uca.es/opencms/system/modules/sede/index"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Auxiliar de Laboratorio.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25695.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

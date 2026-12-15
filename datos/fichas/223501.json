@@ -1,0 +1,72 @@
+{
+ "ref": 223501,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223501?selectorServicio=bolsa_empleo&selectorget=223501",
+ "titulo": "TÉCNICO MEDIO DE APOYO A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado en Psicología.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Student chronotype (mis)match with school time organization: its effects on health, learning, time use and satisfaction (KAIROS). CPI-26-703». (CIAICO/2023/120). Subvenciones a grupos de investigación consolidados de la Conselleria de Educación, Cultura, Universidades y Empleo (actualmente Conselleria de Educación, Cultura y Universidades), convocadas mediante la Resolución de 20 de octubre de 2023, para el ejercicio 2024, a cargo de la línea de investigación: «Salud y bienestar escolar»",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-30",
+   "titulo": "RESOLUCIÓN de 25 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/30/pdf/2026_37485_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-15"
+  }
+ ]
+}

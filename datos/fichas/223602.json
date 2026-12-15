@@ -1,0 +1,82 @@
+{
+ "ref": 223602,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223602?selectorServicio=bolsa_empleo&selectorget=223602",
+ "titulo": "AUXILIAR",
+ "plazas": [
+  "Convocadas: 11",
+  "Libres: 10",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "Título de Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Granada"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Conservación y Mantenimiento",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Se reserva una plaza para su cobertura por personas con discapacidad por enfermedad mental con un grado reconocido igual o superior al 33 por ciento.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://serviciopas.ugr.es/acceso-empleo-publico/af47/04-12-2026-aux-mantenimiento",
+   "enlaces": [
+    "https://serviciopas.ugr.es/acceso-empleo-publico/af47/04-12-2026-aux-mantenimiento"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ugr.es/portal/procedimientos/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/",
+   "enlaces": [
+    "https://sede.ugr.es/portal/procedimientos/Procesos-selectivos-de-PTGAS-Solicitud-de-admision/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-04",
+   "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar de Conservación y Mantenimiento.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "18"
+ },
+ "leida": "2026-12-09T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-13T02:07:31+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

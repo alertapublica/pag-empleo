@@ -1,0 +1,76 @@
+{
+ "ref": 223118,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223118?selectorServicio=bolsa_empleo&selectorget=223118",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 20",
+  "Libres: 20",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Grado, Licenciado/a, Ingeniero/a o Arquitecto/a",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Madrid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a Superior de la Rama Social.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.madrid.es/portal/site/tramites/menuitem.1f3361415fda829be152e15284f1a5a0/?vgnextoid=063eb5cd03e9c910VgnVCM200000f921e388RCRD&vgnextchannel=8ef7067041169910VgnVCM10000017964802RCRD&vgnextfmt=default",
+   "enlaces": [
+    "https://sede.madrid.es/portal/site/tramites/menuitem.1f3361415fda829be152e15284f1a5a0/?vgnextoid=063eb5cd03e9c910VgnVCM200000f921e388RCRD&vgnextchannel=8ef7067041169910VgnVCM10000017964802RCRD&vgnextfmt=default"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 07/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.madrid.es/sites/v/index.jsp?vgnextoid=d9a88af352bed010VgnVCM1000000b205a0aRCRD&vgnextchannel=23a99c5ffb020310VgnVCM100000171f5a0aRCRD",
+   "enlaces": [
+    "https://sede.madrid.es/sites/v/index.jsp?vgnextoid=d9a88af352bed010VgnVCM1000000b205a0aRCRD&vgnextchannel=23a99c5ffb020310VgnVCM100000171f5a0aRCRD"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-06",
+   "titulo": "Resolución de 22 de octubre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/06/pdfs/BOE-A-2026-23305.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN DEL AYUNTAMIENTO",
+   "fecha": "2026-06-24",
+   "titulo": "Resolución de 19 de junio de 2026 del Director General de Planificación de Recursos Humanos por la que se aprueban las bases específicas por las que se regirá la convocatoria de pruebas selectivas para proveer, por turno libre, plazas de personal funcionario de carrera de Técnico/a Superior de la Rama Social del Ayuntamiento de Madrid.",
+   "enlaces": [
+    "https://sede.madrid.es/FrameWork/generacionPDF/boam10154_2430.pdf?numeroPublicacion=10154&idSeccion=3bad0271daeee910VgnVCM100000891ecb1aRCRD&nombreFichero=boam10154_2430&cacheKey=51&guid=523fc86b520de910VgnVCM200000f921e388RCRD&csv=true"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-12-07",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

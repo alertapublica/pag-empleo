@@ -1,0 +1,73 @@
+{
+ "ref": 222988,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222988?selectorServicio=bolsa_empleo&selectorget=222988",
+ "titulo": "AYUDANTE",
+ "plazas": [
+  "Convocadas: 17",
+  "Libres: 12",
+  "Internas: 0",
+  "Discapacidad general: 5",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "No se exige titulación.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Tareas de Apoyo (Grupo T5)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat.html",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 29/10/2026 Hasta el 26/11/2026. veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.agenciatributaria.gob.es/static_files/common/html/selector_acceso/SelectorAccesos.html?ref=%2Fwlpl%2FRHPS-JDIT%2FForm791Convoca%3FfAccion%3D1&aut=C",
+   "enlaces": [
+    "https://sede.agenciatributaria.gob.es/static_files/common/html/selector_acceso/SelectorAccesos.html?ref=%2Fwlpl%2FRHPS-JDIT%2FForm791Convoca%3FfAccion%3D1&aut=C"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-10-28",
+   "titulo": "Resolución de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convocan procesos selectivos para el ingreso, por el sistema general de acceso libre a los grupos profesionales T3 y T5 sujetos al V Convenio Colectivo de personal laboral de la Agencia Estatal de Administración Tributaria",
+   "enlaces": [
+    "https://www3.agenciatributaria.gob.es/static_files/Sede/Tema/Agencia_tributaria/Trabajar_AEAT/NoIx/PLaboral_conveniocolectivo/TL_Grupos_T3_T5_OEP_2026/Informacion_Convocatoria/conv_T3_T5_TL_F.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-10-28",
+   "titulo": "Resolución de 21 de octubre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convocan procesos selectivos para el ingreso, por el sistema general de acceso libre a los grupos profesionales T3 y T5 sujetos, al V Convenio Colectivo de personal laboral de la Agencia Estatal de Administración Tributaria",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/10/28/pdfs/BOE-A-2026-22557.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-29",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

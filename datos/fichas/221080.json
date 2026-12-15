@@ -1,0 +1,65 @@
+{
+ "ref": 221080,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=221080?selectorServicio=bolsa_empleo&selectorget=221080",
+ "titulo": "EMPLEADO/A DE SERVICIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "INTERNACIONAL",
+  "Titulación": "Sin especificar en la convocatoria",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Empleado/a de servicio de la Residencia.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.exteriores.gob.es/Embajadas/zagreb/es/Embajada/Paginas/Ofertas-de-empleo.aspx",
+   "enlaces": [
+    "https://www.exteriores.gob.es/Embajadas/zagreb/es/Embajada/Paginas/Ofertas-de-empleo.aspx"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/06/2026 Hasta el 09/07/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://reg.redsara.es/",
+   "enlaces": [
+    "https://reg.redsara.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "CENTRO DE INFORMACIÓN ADMINISTRATIVA",
+   "fecha": "2026-06-29",
+   "titulo": "CONVOCATORIA PARA INGRESO COMO PERSONAL LABORAL FIJO EN LA EMBAJADA DE ESPAÑA EN CROACIA CON LA CATEGORIA DE EMPLEADO/A DE SERVICIO DE LA RESIDENCIA",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/publicaciones/common/EMP_DISP_762463.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-06-30",
+ "plazo_fin": "2027-07-09",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "1"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

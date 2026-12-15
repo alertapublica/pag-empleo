@@ -1,0 +1,62 @@
+{
+ "ref": 223189,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223189?selectorServicio=bolsa_empleo&selectorget=223189",
+ "titulo": "AUXILIAR",
+ "plazas": [
+  "Convocadas: 7",
+  "Libres: 7",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Granada"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Auxiliar de Conservación y Mantenimiento (entorno profesional Mantenimiento Jardines) d",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 02/12/2026. quince días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.ugr.es",
+   "enlaces": [
+    "https://sede.ugr.es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-11",
+   "titulo": "Resolución de 5 de noviembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Auxiliar de Conservación y Mantenimiento.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/11/pdfs/BOE-A-2026-23651.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "18"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

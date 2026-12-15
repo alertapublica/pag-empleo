@@ -1,0 +1,62 @@
+{
+ "ref": 223161,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223161?selectorServicio=bolsa_empleo&selectorget=223161",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MÁLAGA",
+  "Titulación": "Título universitario oficial de Arquitecto/a, Ingeniero/a Industrial o Ingeniero/a de Caminos, Canales y Puertos.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Empresa Pública para la Gestión del Turismo y del Deporte de Andalucía, S.A."
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Área funcional a la que se adscribe el puesto: Dirección de Operaciones, Área de Smart Office.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://juntadeandalucia.es/organismos/epgtd.html",
+   "enlaces": [
+    "https://juntadeandalucia.es/organismos/epgtd.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/11/2026 Hasta el 19/11/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-05",
+   "titulo": "Disposición de 28 de octubre de 2026, de la Empresa Pública para la Gestión del Turismo y del Deporte de Andalucía, S.A., M.P., por la que se convoca proceso de selección para cubrir con carácter indefinido tres puestos de Técnico/a Superior I.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/214/BOJA26-214-00023-14511-01_00345741.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-06",
+ "plazo_fin": "2026-11-19",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "29"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-03T02:07:35+00:00"
+}

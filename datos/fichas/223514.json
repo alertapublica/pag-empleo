@@ -1,0 +1,77 @@
+{
+ "ref": 223514,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223514?selectorServicio=bolsa_empleo&selectorget=223514",
+ "titulo": "TÉCNICO AUXILIAR SANITARIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Título de Técnico en Emergencias Sanitarias.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "S.M.S. - Servicio Murciano de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "OPCIÓN: Emergencias Sanitarias/Teleoperador",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.murciasalud.es",
+   "enlaces": [
+    "https://www.murciasalud.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/12/2026 Hasta el 04/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.carm.es/sms/seleccion/",
+   "enlaces": [
+    "https://sede.carm.es/sms/seleccion/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-12-01",
+   "titulo": "Resolución de la Dirección Gerencial del Servicio Murciano de Salud por la que se convocan pruebas selectivas para cubrir 9 plazas de la categoría de Técnico Auxiliar Sanitario, opción Emergencias Sanitarias/Teleoperador, por los turnos de acceso libre y promoción interna.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5936/pdf?id=846618"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-02",
+ "plazo_fin": "2027-01-04",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-04"
+  }
+ ]
+}

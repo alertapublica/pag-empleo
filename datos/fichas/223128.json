@@ -1,0 +1,71 @@
+{
+ "ref": 223128,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223128?selectorServicio=bolsa_empleo&selectorget=223128",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Grado en Ingeniería Biomédica, así como otras titulaciones cuyo plan de estudios pueda considerarse equivalente, más el máster universitario en Ingeniería Biomédica o cualquier otro máster oficial con un plan de estudios que pueda considerarse equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "En formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto «EXPLORA-TENN. Enfoques teóricos para expresividad en redes neuronales», del Departamento de Ciencia de la Computación e Inteligencia Artificial. Referencia: I-PI 87-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 20/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-06",
+   "titulo": "RESOLUCIÓN de 29 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación temporal de personal de investigación de la categoría de personal investigador en formación para colaborar con el proyecto «EXPLORA-TENN. Enfoques teóricos para expresividad en redes neuronales», del Departamento de Ciencia de la Computación e Inteligencia Artificial. Referencia: I-PI 87-26.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/06/pdf/2026_34242_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-11-20",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

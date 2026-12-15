@@ -1,0 +1,64 @@
+{
+ "ref": 223276,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223276?selectorServicio=bolsa_empleo&selectorget=223276",
+ "titulo": "TÉCNICA BÁSICA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Bachiller o técnico o técnica de formación profesional o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala Técnica Básica de Laboratorios.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Departamento de Biología, Bioquímica y Ciencias Naturales.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 30/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, de la Gerencia, por la que se convoca un proceso selectivo para ingreso, por el sistema general de acceso libre, en la escala técnica básica de laboratorios. Departamento de Biología, Bioquímica y Ciencias Naturales.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/16/pdf/2026_35263_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-11-30",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

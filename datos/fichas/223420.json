@@ -1,0 +1,68 @@
+{
+ "ref": 223420,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223420?selectorServicio=bolsa_empleo&selectorget=223420",
+ "titulo": "ADMINISTRATIVO DE FUNCIÓN ADMINISTRATIVA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Bachillerato o equivalente / Formación profesional de grado medio o superior",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio de Salud de las Illes Balears (IBSALUT)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Grupo administrativo de la función administrativa",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Acreditar el nivel B2 de conocimientos de catalán. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.ibsalut.es/es/profesionales/recursos-humanos/trabaja-con-nosotros/bolsa-unica",
+   "enlaces": [
+    "https://www.ibsalut.es/es/profesionales/recursos-humanos/trabaja-con-nosotros/bolsa-unica"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución del director general del Servicio de Salud de las Islas Baleares por la que se convoca un concurso de méritos para constituir la bolsa general para la selección de personal estatutario temporal del Servicio de Salud de la categoría grupo administrativo de la función administrativa.",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/151/1233486"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-16"
+  }
+ ]
+}

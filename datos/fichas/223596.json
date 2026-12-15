@@ -1,0 +1,65 @@
+{
+ "ref": 223596,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223596?selectorServicio=bolsa_empleo&selectorget=223596",
+ "titulo": "LETRADOS",
+ "plazas": [
+  "Convocadas: 7",
+  "Libres: 7",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Estar en posesión o en condiciones de obtener, antes de la finalización del plazo de presentación de solicitudes, del título de Licenciado en Derecho o Grado en Derecho.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de la Presidencia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 07/12/2026 Hasta el 07/01/2027. veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https:// empleopublico.jcyl.es",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-12-04",
+   "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en el Cuerpo de Letrados de la Comunidad de Castilla y León",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-14.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-07",
+ "plazo_fin": "2027-01-07",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-12-05T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-09T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-07"
+  }
+ ]
+}

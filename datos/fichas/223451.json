@@ -1,0 +1,85 @@
+{
+ "ref": 223451,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223451?selectorServicio=bolsa_empleo&selectorget=223451",
+ "titulo": "INVESTIGADOR DOCTOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Doctor/a",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "DENOMINACIÓN DE LA LÍNEA DE INVESTIGACIÓN: Mecanismos epigenéticos de la resistencia a fármacos en el cáncer y diseño de nuevos agentes antitumorales - LICT-2026-28",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/home.seam",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/home.seam"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 14/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=817",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=817"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-11-26",
+   "titulo": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD DE MURCIA POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN LABORAL DE UNA PLAZA DE INVESTIGADOR/A DOCTOR/A",
+   "enlaces": [
+    "https://convocum.um.es/publicaciones/169483.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-11-26",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1535/2026 de 20 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Doctor/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5846/pdf?id=846528"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-14"
+  }
+ ]
+}

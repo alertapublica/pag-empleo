@@ -1,0 +1,62 @@
+{
+ "ref": 223203,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223203?selectorServicio=bolsa_empleo&selectorget=223203",
+ "titulo": "TÉCNICO ESPECIALISTA DE OFICIOS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Bachiller, Técnico Superior o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Valladolid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Mantenimiento General",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html",
+   "enlaces": [
+    "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uva.es/",
+   "enlaces": [
+    "https://sede.uva.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 9 de noviembre de 2026, del Rectorado de la Universidad de Valladolid, por la que se convoca proceso selectivo para la formación de una bolsa de empleo para la cobertura de ofertas de trabajo con carácter temporal, de la categoría laboral de Técnico Especialista de Oficios Mantenimiento General.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/12/pdf/BOCYL-D-12112026-219-9.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-06T02:07:30+00:00"
+}

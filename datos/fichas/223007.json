@@ -1,0 +1,57 @@
+{
+ "ref": 223007,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223007?selectorServicio=bolsa_empleo&selectorget=223007",
+ "titulo": "TECNICO ADMINISTRACION GENERAL",
+ "plazas": [
+  "Convocadas: 9",
+  "Libres: 5",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Doctor, Licenciado, Ingeniero, Arquitecto o Grado",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-30",
+   "titulo": "Resolución 2551/2026, de 27 de octubre de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo Técnico de Administración General (FA.01/23-26)",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42997996-1-PDF-580522-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

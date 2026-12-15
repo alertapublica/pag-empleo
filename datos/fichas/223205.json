@@ -1,0 +1,58 @@
+{
+ "ref": 223205,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223205?selectorServicio=bolsa_empleo&selectorget=223205",
+ "titulo": "TÉCNICO DE GRADO MEDIO",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "NAVARRA, COMUNIDAD FORAL DE",
+  "Titulación": "diplomado, arquitecto o ingeniero técnico, o titulaciones oficiales declaradas equivalentes o superiores",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Parlamento de Navarra"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a de grado medio de biblioteca, documentación y archivo.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.parlamentodenavarra.es",
+   "enlaces": [
+    "https://sede.parlamentodenavarra.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 02/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.parlamentodenavarra.es/oficina/tramites/acceso.do?id=674&block=TRAMITES_ADMINISTRATIVOS_249&blockType=AREAS_SEDE",
+   "enlaces": [
+    "https://sede.parlamentodenavarra.es/oficina/tramites/acceso.do?id=674&block=TRAMITES_ADMINISTRATIVOS_249&blockType=AREAS_SEDE"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": null,
+   "titulo": "CONVOCATORIA para la confección, mediante pruebas selectivas, de una lista de técnico/a de grado medio de biblioteca, documentación y archivo al servicio del Parlamento de Navarra, para la contratación administrativa temporal.",
+   "enlaces": [
+    "https://bon.navarra.es/es/anuncio/-/texto/2026/226/12"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "5",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "15"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

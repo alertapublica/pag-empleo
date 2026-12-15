@@ -1,0 +1,49 @@
+{
+ "id": 22589621,
+ "url": "https://cido.diba.cat/oposicions/22589621/1-placa-de-software-developer-pythondjango-genomic-laboratory-information-management-system-lims-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+ "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+ "titulo": "1 plaça de Software Developer (Python/Django) - Genomic Laboratory Information Management System - LIMS (Heidelberg)",
+ "campos": {
+  "Identificador": "20261130O79",
+  "Expedient": "JR4919",
+  "Finalització de presentació de sol·licituds": "02/01/2027 23:59 h",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral temporal",
+  "Grup de titulació o assimilat": "A1 - Grau universitari (correspondència amb llicenciatures)",
+  "Titulació requerida": "Llicenciatura o un màster en informàtica, bioinformàtica o un camp relacionat",
+  "Altres requisits": "Coneixements sòlids de Python i experiència en Django",
+  "Matèries": "Anàlisi / Programació, Biologia, Informàtica, Recerca / Laboratori",
+  "Web de l'ens convocant": "https://embl.wd103.myworkdayjobs.com/EMBL",
+  "Accés al tràmit": "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Heidelberg/Software-Developer--Python-Django----Genomic-Laboratory-Information-Management-System--LIMS-_JR4919/apply?l=barcelona"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://embl.wd103.myworkdayjobs.com/EMBL"
+  ],
+  "Accés al tràmit": [
+   "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Heidelberg/Software-Developer--Python-Django----Genomic-Laboratory-Information-Management-System--LIMS-_JR4919/apply?l=barcelona"
+  ]
+ },
+ "plazo_fin": "2027-01-02",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-30",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://embl.wd103.myworkdayjobs.com/en-US/EMBL/job/Heidelberg/Software-Developer--Python-Django----Genomic-Laboratory-Information-Management-System--LIMS-_JR4919?l=barcelona"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22589621,
+  "url": "https://cido.diba.cat/oposicions/22589621/1-placa-de-software-developer-pythondjango-genomic-laboratory-information-management-system-lims-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+  "titulo": "1 plaça de Software Developer (Python/Django) - Genomic Laboratory Information Management System - LIMS (Heidelberg)",
+  "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+  "referencia": "20261130O79",
+  "publicada": "2026-11-30"
+ },
+ "leida": "2026-12-06T02:45:45+00:00"
+}

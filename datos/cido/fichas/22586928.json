@@ -1,0 +1,51 @@
+{
+ "id": 22586928,
+ "url": "https://cido.diba.cat/oposicions/22586928/1-placa-dadministratiu-lleida-generalitat-de-catalunya-agencia-de-lhabitatge-de-catalunya",
+ "ens": "Generalitat de Catalunya - Agència de l'Habitatge de Catalunya",
+ "titulo": "1 plaça d'Administratiu (Lleida)",
+ "campos": {
+  "Identificador": "20261127O121",
+  "Expedient": "AHC087-26",
+  "Inici de presentació de sol·licituds": "27/11/2026",
+  "Finalització de presentació de sol·licituds": "07/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral temporal",
+  "Grup de titulació o assimilat": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+  "Titulació requerida": "Titulació d'ESO/Formació Professional 1r Grau o Cicle Formatiu de Grau Mitjà",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Administració general",
+  "Web de l'ens convocant": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal",
+  "Accés al tràmit": "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idServei=HAB057SOLC"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal"
+  ],
+  "Accés al tràmit": [
+   "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idServei=HAB057SOLC"
+  ]
+ },
+ "plazo_fin": "2026-12-07",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-27",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/133062.pdf",
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/133062.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22586928,
+  "url": "https://cido.diba.cat/oposicions/22586928/1-placa-dadministratiu-lleida-generalitat-de-catalunya-agencia-de-lhabitatge-de-catalunya",
+  "titulo": "1 plaça d'Administratiu (Lleida)",
+  "ens": "Generalitat de Catalunya - Agència de l'Habitatge de Catalunya",
+  "referencia": "20261127O121",
+  "publicada": "2026-11-27"
+ },
+ "leida": "2026-12-06T02:45:45+00:00"
+}

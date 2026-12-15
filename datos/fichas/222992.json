@@ -1,0 +1,61 @@
+{
+ "ref": 222992,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222992?selectorServicio=bolsa_empleo&selectorget=222992",
+ "titulo": "GESTIÓN DE ADMINISTRACIÓN",
+ "plazas": [
+  "Convocadas: 18",
+  "Libres: 14",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "Grado, o título de diplomatura, ingeniería técnica o Arquitectura técnica.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuerpo de Gestión de la Administración del Principado de Asturias.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/10/2026 Hasta el 25/11/2026. 20 días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://iaap.asturias.es",
+   "enlaces": [
+    "https://iaap.asturias.es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": "2026-10-29",
+   "titulo": "ResoluCión de 23 de octubre de 2026, de la Directora del instituto Asturiano de Administración Pública “Adolfo Posada”, por la que se convocan pruebas selectivas para el ingreso en el Cuerpo de Gestión de la Administración del Principado de Asturias",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/2026/10/29/2026-08847.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-30",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

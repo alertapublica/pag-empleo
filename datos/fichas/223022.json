@@ -1,0 +1,61 @@
+{
+ "ref": 223022,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223022?selectorServicio=bolsa_empleo&selectorget=223022",
+ "titulo": "AUXILIAR",
+ "plazas": [
+  "Convocadas: 47",
+  "Libres: 37",
+  "Internas: 0",
+  "Discapacidad general: 10",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "GALICIA",
+  "Titulación": "Titulación: aquella que habilite para la realización de las funciones inherentes a esta escala.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consellería de Hacienda y Administración Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Auxiliares de carácter técnico Escala auxiliar de cocina.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026. (20) días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.xunta.gal/chave365",
+   "enlaces": [
+    "https://sede.xunta.gal/chave365"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARIO OFICIAL DE GALICIA",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN de 23 de octubre de 2026 por la que se convoca el proceso selectivo mediante el sistema de oposición para el ingreso, por el turno de acceso libre y promoción interna, en el cuerpo de auxiliares de carácter técnico de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C2, escala auxiliar de cocina",
+   "enlaces": [
+    "https://www.xunta.gal/dog/Publicados/2026/20261030/AnuncioG0597-231026-0009_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "12"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

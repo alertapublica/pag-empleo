@@ -1,0 +1,72 @@
+{
+ "ref": 223197,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223197?selectorServicio=bolsa_empleo&selectorget=223197",
+ "titulo": "INVESTIGADOR PREDOCTORAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Grado y Máster. Cualquiera de los siguientes grados: - - - - - - - Grado en Ingeniería Informática Grado en Informática Grado en Inteligencia Robótica, Grado en Ingeniería Industrial Grado Ingeniería de telecomunicaciones Grado en Ciencias Físicas, Matemáticas. Grado en Diseño y Desarrollo de Videojuegos. Y el Máster en Sistemas Inteligentes",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Predoctoral en formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "(proyectos) para colaborar en el proyecto de investigación «26I374 Aprendizaje pretexto para arquitecturas profundas avanzadas en problemas de imágenes con datos limitados». Grupo de investigación: Ingeniería Visual",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-11",
+   "titulo": "RESOLUCIÓN de 3 de noviembre 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal investigador predoctoral en formación (proyectos) para colaborar en el proyecto de investigación «26I374 Aprendizaje pretexto para arquitecturas profundas avanzadas en problemas de imágenes con datos limitados». Grupo de investigación: Ingeniería Visual.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34714_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

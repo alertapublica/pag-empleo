@@ -1,0 +1,73 @@
+{
+ "ref": 223378,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223378?selectorServicio=bolsa_empleo&selectorget=223378",
+ "titulo": "TÉCNICO SUPERIOR DE EDUCACIÓN INFANTIL",
+ "plazas": [
+  "Convocadas: 7",
+  "Libres: 7",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Técnico superior en educación infantil o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de la Presidencia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN de 12 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Técnico-a Superior en Educación Infantil de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/20/pdf/BOCYL-D-20112026-225-7.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

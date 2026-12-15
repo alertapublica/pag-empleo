@@ -1,0 +1,71 @@
+{
+ "ref": 223434,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223434?selectorServicio=bolsa_empleo&selectorget=223434",
+ "titulo": "GENERAL ADMINISTRATIVO DE LA ADMINISTRACIÓN DEL ESTADO",
+ "plazas": [
+  "Convocadas: 4490",
+  "Libres: 4114",
+  "Internas: 0",
+  "Discapacidad general: 376",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Bachiller o Técnico o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio para la Transformación Digital y de la Función Pública"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado",
+   "enlaces": [
+    "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-26",
+   "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se convocan procesos selectivos para el ingreso y el acceso en Cuerpos de la Administración General del Estado, y se encarga su realización a la Comisión Permanente de Selección.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-29"
+  }
+ ]
+}

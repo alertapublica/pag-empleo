@@ -1,0 +1,70 @@
+{
+ "ref": 223329,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223329?selectorServicio=bolsa_empleo&selectorget=223329",
+ "titulo": "TÉCNICO DE GESTIÓN",
+ "plazas": [
+  "Convocadas: 4",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ASTURIAS",
+  "Titulación": "Grado o diplomatura universitaria, ingeniería técnica, Arquitectura téc nica o titulaciones equivalentes",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ayuntamiento de Oviedo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 08/12/2026. veinte días naturales a contar desde",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-18",
+   "titulo": "Resolución de 11 de noviembre de 2026, del Ayuntamiento de Oviedo (Asturias), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24159.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": "2026-11-06",
+   "titulo": "EdiCto. Convocatoria y bases para la provisión de cuatro plazas de técnico/a de Gestión, una de ellas reservada al turno de discapacidad, incluidas en las ofertas de Empleo Público de 2025 y 2026.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24159.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-08",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "3",
+  "idsProvincia": "33"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-08"
+  }
+ ]
+}

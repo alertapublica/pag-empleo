@@ -1,0 +1,66 @@
+{
+ "ref": 223283,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223283?selectorServicio=bolsa_empleo&selectorget=223283",
+ "titulo": "TECNICO",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Bachiller, Formación Profesional de grado medio o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Asamblea de Madrid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuerpo Facultativo de Técnicos en Informática, Escala Ejecutiva",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Tener la nacionalidad española.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.asambleamadrid.es/servicios/empleo#activos",
+   "enlaces": [
+    "https://www.asambleamadrid.es/servicios/empleo#activos"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.asambleamadrid.es/catalogoservicios.aspx",
+   "enlaces": [
+    "https://sede.asambleamadrid.es/catalogoservicios.aspx"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 5 de noviembre de 2026, de la Presidencia de la Asamblea de Madrid, por la que se aprueba la convocatoria para la cobertura interina de dos plazas del cuerpo facultativo de técnicos en Informática/Escala ejecutiva (Grupo C, Subgrupo C1, del artículo 14 del estatuto de personal de la Asamblea de Madrid), así como las bases que han de regir dicha convocatoria.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/16/BOCM-20261116-2.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "5",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

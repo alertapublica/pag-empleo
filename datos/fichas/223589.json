@@ -1,0 +1,75 @@
+{
+ "ref": 223589,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223589?selectorServicio=bolsa_empleo&selectorget=223589",
+ "titulo": "INGENIERO TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "titulación de Ingeniería Técnica Industrial o equivalente (previo a la declaración de Bolonia) o grado que habilite para ejercer la profesión de ingeniero técnico industrial (después del proceso de Bolonia).",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio de Salud de las Illes Balears (IBSALUT)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Ingeniero técnico industrial/",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Plaza ofertada: interino vacante.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/12/2026 Hasta el 18/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.ibsalut.es/",
+   "enlaces": [
+    "https://www.ibsalut.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-12-03",
+   "titulo": "Resolución del director general del Servicio de Salud de las Islas Baleares por la que se convoca un procedimiento especial de selección de personal estatutario temporal del Servicio de Salud para cubrir una plaza de la categoría Ingeniero Técnico Industrial/Ingeniera Técnica Industrial correspondiente al Área de Salud de Ibiza y Formentera del Servicio de Salud.",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/155/1234386"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-04",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-12-04T02:07:28+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  }
+ ]
+}

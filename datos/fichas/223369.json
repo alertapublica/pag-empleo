@@ -1,0 +1,72 @@
+{
+ "ref": 223369,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223369?selectorServicio=bolsa_empleo&selectorget=223369",
+ "titulo": "INVESTIGADOR DOCTOR JUNIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Doctor",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Evaluación de la función de los N-glicanos y O-glicanos en la infectividad de rotavirus (GlycoGut). CPI-26-675». Cofinanciado por la Agencia Estatal de Investigación –AEI–, Ministerio de Ciencia, Innovación y Universidades y por la Unión Europea a través del Fondo Europeo de Desarrollo Regional –FEDER–, a cargo de la línea de investigación: «Virología molecular y celular».",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 04/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/20/pdf/2026_35982_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-04"
+  }
+ ]
+}

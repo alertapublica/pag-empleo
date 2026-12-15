@@ -1,0 +1,76 @@
+{
+ "ref": 223156,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223156?selectorServicio=bolsa_empleo&selectorget=223156",
+ "titulo": "POLICÍA LOCAL",
+ "plazas": [
+  "Convocadas: 100",
+  "Libres: 70",
+  "Internas: 30",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Bachiller, técnico o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Valencia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Tener la nacionalidad española. Consultar el resto de requisitos en las bases de la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Se reserva el 30% de las plazas para mujeres, es decir, 21 plazas para el turno libre",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.valencia.es/cas/tramites/seguimiento-de-oposiciones?p_p_id=FrontOposiciones_INSTANCE_2eirpTaJ4QHi&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_esConcurso=false&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_jspPage=%2Ffront_ver_ficha_oposicion.jsp&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_valueVolver=%2Ffront_oposiciones.jsp&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_oposicion=A160&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_oposicionTipo=O",
+   "enlaces": [
+    "https://www.valencia.es/cas/tramites/seguimiento-de-oposiciones?p_p_id=FrontOposiciones_INSTANCE_2eirpTaJ4QHi&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_esConcurso=false&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_jspPage=%2Ffront_ver_ficha_oposicion.jsp&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_valueVolver=%2Ffront_oposiciones.jsp&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_oposicion=A160&_FrontOposiciones_INSTANCE_2eirpTaJ4QHi_oposicionTipo=O"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 07/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "www.valencia.es/sede electrónica",
+   "enlaces": [
+    "www.valencia.es/sede%20electrónica"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-09",
+   "titulo": "Resolución de 30 de octubre de 2026, del Ayuntamiento de València (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/09/pdfs/BOE-A-2026-23429.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-10-23",
+   "titulo": "Anuncio del Ayuntamiento de València sobre la aprobación de las bases de la convocatoria para proveer en propiedad cien plazas de agente de la Policía Local.",
+   "enlaces": [
+    "https://bop.dival.es/bop/downloads?anuncioCSV=BOPV-2026/12798&lang=es"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-12-07",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

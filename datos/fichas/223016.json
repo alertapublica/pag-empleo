@@ -1,0 +1,67 @@
+{
+ "ref": 223016,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223016?selectorServicio=bolsa_empleo&selectorget=223016",
+ "titulo": "FACULTATIVO SUPERIOR DE ADMINISTRACIÓN ESPECIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de Licenciatura en Documentación o Grado en Información y Documentación o equivalente. Título de Licenciatura o Grado en Humanidades, Historia o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Documentalista",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.larioja.org",
+   "enlaces": [
+    "http://www.larioja.org"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-30",
+   "titulo": "Resolución 2537/2026, de 27 de octubre, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo Facultativo Superior de Administración Especial (Documentalista) (F.03/26).",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42998175-1-PDF-580523-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

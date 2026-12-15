@@ -1,0 +1,66 @@
+{
+ "ref": 223073,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223073?selectorServicio=bolsa_empleo&selectorget=223073",
+ "titulo": "TÉCNICA DE PREVENCIÓN DE RIESGOS LABORALES",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "A CORUÑA",
+  "Titulación": "Título de técnico/a superior de prevención de riesgos laborales en la especialidad de seguridad en el trabajo.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidade Da Coruña"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a en Prevención de riesgos laborales. Especialidad de seguridad en el trabajo.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/11/2026 Hasta el 23/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.udc.gal/es/srda/rexistro/rexistro_electronico/",
+   "enlaces": [
+    "https://www.udc.gal/es/srda/rexistro/rexistro_electronico/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-03",
+   "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de A Coruña, por la que se publica la convocatoria del proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica de Prevención de Riesgos Laborales.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/03/pdfs/BOE-A-2026-23061.pdf"
+   ]
+  },
+  {
+   "diario": "DIARIO OFICIAL DE GALICIA",
+   "fecha": "2026-10-16",
+   "titulo": "RESOLUCIÓN de 5 de octubre de 2026 por la que se convoca el proceso selectivo para la provisión de una plaza vacante en la relación de puestos de trabajo de personal técnico, de gestión y de administración y servicios, funcionario/a de carrera, técnico/a de prevención de riesgos laborales (especialidad de seguridad en el trabajo) de la escala técnica, subgrupo A2.",
+   "enlaces": [
+    "https://www.xunta.gal/dog/Publicados/2026/20261016/AnuncioG2017-061026-0001_es.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-03",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "12",
+  "idsProvincia": "15"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

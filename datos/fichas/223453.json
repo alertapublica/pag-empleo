@@ -1,0 +1,82 @@
+{
+ "ref": 223453,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223453?selectorServicio=bolsa_empleo&selectorget=223453",
+ "titulo": "TÉCNICO DE APOYO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "LAS PALMAS",
+  "Titulación": "Titulación requerida para el contrato al que se opte.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Las Palmas de Gran Canaria"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Personal de apoyo en proyecto (PACP3)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Línea de investigación institucional “2. Fomento de la internacionalización a través de alianzas interunivesitarias, títulos y programas conjuntos, la movilidad, la creación de centros internacionales y la cooperación para la solidaridad y el desarrollo”.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ulpgc.es/bolsa-empleo/contratos_tecnicosygestores",
+   "enlaces": [
+    "https://www.ulpgc.es/bolsa-empleo/contratos_tecnicosygestores"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 06/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://administracion.ulpgc.es/dossier.2",
+   "enlaces": [
+    "https://administracion.ulpgc.es/dossier.2"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANARIAS",
+   "fecha": "2026-11-26",
+   "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, por la que se convoca proceso selectivo, por el sistema de concurso público, para la contratación de personal de apoyo en proyecto (PACP3) con cargo a la línea de investigación institucional “2. Fomento de la internacionalización a través de alianzas interunivesitarias, títulos y programas conjuntos, la movilidad, la creación de centros internacionales y la cooperación para la solidaridad y el desarrollo”.",
+   "enlaces": [
+    "https://www.gobiernodecanarias.org/boc/2026/238/4155.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-06",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "5",
+  "idsProvincia": "35"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-06"
+  }
+ ]
+}

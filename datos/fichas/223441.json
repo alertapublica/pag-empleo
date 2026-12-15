@@ -1,0 +1,88 @@
+{
+ "ref": 223441,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223441?selectorServicio=bolsa_empleo&selectorget=223441",
+ "titulo": "MAESTROS",
+ "plazas": [
+  "Convocadas: 758",
+  "Libres: 683",
+  "Internas: 0",
+  "Discapacidad general: 75",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Título de Maestro. Título de grado correspondiente. Título de Diplomado en Profesorado de Educación General Básica. Título de Maestro de Primera Enseñanza.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Educación"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "ESPECIALIDAD Audición y Lenguaje Educación Física Educación Infantil Educación Primaria Lengua Extranjera: inglés Música Pedagogía Terapéutica",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.educa.jcyl.es/",
+   "enlaces": [
+    "http://www.educa.jcyl.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.tramitacastillayleon.jcyl.es/",
+   "enlaces": [
+    "https://www.tramitacastillayleon.jcyl.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-01",
+   "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General de Profesionales de la Educación, de la Consejería de Educación, por la que se publica la convocatoria del procedimiento selectivo de ingreso y adquisición de nuevas especialidades, así como procedimiento de baremación para la constitución de listas de aspirantes a ocupar puestos docentes en régimen de interinidad y procedimiento de acreditación de la competencia lingüística en lenguas extranjeras en el Cuerpo de Maestros",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25246.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-26",
+   "titulo": "ORDEN EDU/1273/2026, de 23 de noviembre, por la que se convoca procedimiento selectivo de ingreso y adquisición de nuevas especialidades, así como procedimiento de baremación para la constitución de listas de aspirantes a ocupar puestos docentes en régimen de interinidad y procedimiento de acreditación de la competencia lingüística en lenguas extranjeras en el cuerpo de maestros.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/26/pdf/BOCYL-D-26112026-229-4.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  },
+  {
+   "fecha": "2026-12-04T02:07:28+00:00",
+   "campos": [
+    "disposiciones"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  }
+ ]
+}

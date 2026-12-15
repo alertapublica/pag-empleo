@@ -1,0 +1,66 @@
+{
+ "ref": 223199,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223199?selectorServicio=bolsa_empleo&selectorget=223199",
+ "titulo": "INVESTIGADOR EN FORMACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado/licenciatura en: Biología, o en Ciencias Ambientales.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Restauración de humedales mediterráneos: mitigación de GEI, efectos ecológicos e implicación social. (PID2025-173732OB-I00), CPI-26-600», ayudas a «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral asociadas a dichos proyectos, en el marco Programa Estatal para la Investigación y el Desarrollo Experimental, del Plan Estatal de Investigación Científica, Técnica y de Innovación 2024-2027.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "27/10/2026: CORRECCIÓN DE ERRORES CORRECCIÓN DE ERRORES de la Resolución de 16 de octubre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varios proyectos de investigación https://dogv.gva.es/datos/2026/10/27/pdf/2026_33606_es.pdf",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/10/27/pdf/2026_33606_es.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 3 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varios proyectos de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34642_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

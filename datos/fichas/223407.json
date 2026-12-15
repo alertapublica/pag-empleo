@@ -1,0 +1,82 @@
+{
+ "ref": 223407,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223407?selectorServicio=bolsa_empleo&selectorget=223407",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Licenciatura, ingeniería, arquitectura, grado o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Personal de investigación de la categoría de personal tecnólogo superior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "línea de investigación financiada «Productividad, riesgo y políticas macroeconómicas». Referencia: I-PTGAI 58-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-23",
+   "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal tecnólogo superior para colaborar con la línea de investigación financiada «Productividad, riesgo y políticas macroeconómicas». Referencia: I-PTGAI 58-26.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/23/pdf/2026_36101_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

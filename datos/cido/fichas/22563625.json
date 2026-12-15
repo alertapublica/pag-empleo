@@ -1,0 +1,49 @@
+{
+ "id": 22563625,
+ "url": "https://cido.diba.cat/oposicions/22563625/1-placa-dadministratiu-generalitat-de-catalunya-institut-dassistencia-sanitaria-ias",
+ "ens": "Generalitat de Catalunya - Institut d'Assistència Sanitària (IAS)",
+ "titulo": "1 plaça d'Administratiu",
+ "campos": {
+  "Identificador": "20261125O86",
+  "Expedient": "2026/1038",
+  "Finalització de presentació de sol·licituds": "10/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral temporal",
+  "Grup de titulació o assimilat": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+  "Titulació requerida": "Batxillerat o FPII/CFGS de la branca d'administració",
+  "Altres requisits": "Coneixements en gestió i anàlisi de dades amb Power BI i SQL",
+  "Matèries": "Administració general",
+  "Web de l'ens convocant": "https://www.ias.cat/ca/contingut/iasgirona/1351",
+  "Accés al tràmit": "rrhhseleccio.ias@gencat.cat"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://www.ias.cat/ca/contingut/iasgirona/1351"
+  ],
+  "Accés al tràmit": [
+   "mailto:rrhhseleccio.ias@gencat.cat"
+  ]
+ },
+ "plazo_fin": "2026-12-10",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-25",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://www.ias.cat/adjunts/files/2026_1038_Convocatoria%20administratiuva%20campus%20salut.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22563625,
+  "url": "https://cido.diba.cat/oposicions/22563625/1-placa-dadministratiu-generalitat-de-catalunya-institut-dassistencia-sanitaria-ias",
+  "titulo": "1 plaça d'Administratiu",
+  "ens": "Generalitat de Catalunya - Institut d'Assistència Sanitària (IAS)",
+  "referencia": "20261125O86",
+  "publicada": "2026-11-25"
+ },
+ "leida": "2026-12-05T02:47:48+00:00"
+}

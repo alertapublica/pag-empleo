@@ -1,0 +1,72 @@
+{
+ "ref": 223352,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223352?selectorServicio=bolsa_empleo&selectorget=223352",
+ "titulo": "TÉCNICO/A SUPERIOR DE APOYO A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado/ Licenciatura en Biología.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Convocatoria: «CPI-26-638», a cargo de la línea de investigación: «Desarrollo de nuevas técnicas avanzadas de microscopía»",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-19",
+   "titulo": "RESOLUCIÓN de 12 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/19/pdf/2026_35822_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-03"
+  }
+ ]
+}

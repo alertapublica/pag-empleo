@@ -1,0 +1,71 @@
+{
+ "ref": 222715,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222715?selectorServicio=bolsa_empleo&selectorget=222715",
+ "titulo": "PERSONAL INVESTIGADOR PREDOCTORAL",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "NAVARRA, COMUNIDAD FORAL DE",
+  "Titulación": "Máster Universitario en Ingeniería de Telecomunicaciones, Ingeniería Eléctrica y Electrónica, Física Aplicada, Óptica, o asimilable a los anteriores. Títulos universitarios de Grado que hayan superado al menos 300 ECTS en el conjunto de las enseñanzas y acrediten un nivel 3 del MECES en las áreas citadas en el punto anterior. Título extranjero que acredita un nivel de formación equivalente a máster español y que faculta en el país de expedición para acceder al doctorado en las áreas citadas en el punto previo al anterior. Cualquier solicitante que no esté en posesión de una titulación incluida entre las anteriores quedará excluido de esta convocatoria.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Pública de Navarra"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Predoctorales",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyecto europeo SPARK (número 101310184)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.unav.edu/",
+   "enlaces": [
+    "https://www.unav.edu/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/10/2026 Hasta el 09/12/2026. 2 meses desde el día siguiente al de publicación en el Boletín Oficial de Navarra de la presente convocatoria. El plazo señalado para la presentación de solicitudes será improrrogable.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sedeelectronica.unavarra.es/oficina/tramites/acceso.do?id=8310&blockType=AREAS_SEDE&entity=1096",
+   "enlaces": [
+    "https://sedeelectronica.unavarra.es/oficina/tramites/acceso.do?id=8310&blockType=AREAS_SEDE&entity=1096"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": "2026-10-08",
+   "titulo": "RESOLUCIÓN 2279/2026, del 16 de septiembre, del rector de la Universidad Pública de Navarra por la que se aprueba la convocatoria de dos contratos predoctorales financiados por la Comisión Europea, dentro del programa MSCA DN, para la realización de sendas tesis doctorales en la Universidad Pública de Navarra en el marco del proyecto europeo SPARK (número 101310184)",
+   "enlaces": [
+    "https://bon.navarra.es/es/anuncio/-/texto/2026/200/3"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-09",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "15"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

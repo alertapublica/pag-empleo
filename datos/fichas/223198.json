@@ -1,0 +1,64 @@
+{
+ "ref": 223198,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223198?selectorServicio=bolsa_empleo&selectorget=223198",
+ "titulo": "PROFESORES",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Estar en posesión de titulación oficial correspondiente al nivel 3 del Marco Español de Cualificaciones para la Educación Superior MECES: licenciatura, ingeniería, arquitectura, grado de al menos 300 créditos ECTS. En caso de un grado de menos de 300 créditos ECTS se exige también estar en posesión del título de máster. En el caso de titulaciones obtenidas en el extranjero deberá poseer la credencial que acredite su homologación o equivalencia.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Universitat Politècnica de València"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Profesorado sustituto",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.upv.es/entidades/SPNL/info/criterisequivalencies2019.pdf",
+   "enlaces": [
+    "http://www.upv.es/entidades/SPNL/info/criterisequivalencies2019.pdf"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.upv.es/oficina_tactica/#/login?idArbol=20&idPrehoja=18&idform=EINSTANCIA_PDI",
+   "enlaces": [
+    "https://sede.upv.es/oficina_tactica/#/login?idArbol=20&idPrehoja=18&idform=EINSTANCIA_PDI"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-11",
+   "titulo": "RESOLUCIÓN de 4 de noviembre de 2026, por la que se convoca un concurso público para la constitución de bolsas de empleo temporal de profesorado sustituto (C14/26) (2026/D/LD/CCB/4)",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/11/pdf/2026_34761_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-08T02:07:33+00:00"
+}

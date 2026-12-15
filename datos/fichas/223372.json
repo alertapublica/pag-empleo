@@ -1,0 +1,72 @@
+{
+ "ref": 223372,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223372?selectorServicio=bolsa_empleo&selectorget=223372",
+ "titulo": "TECNICO DE ADMINISTRACION ESPECIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "LA RIOJA",
+  "Titulación": "Título de Grado o Licenciatura universitaria.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Logroño"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Actividades Culturales.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://logrono.es/empleo-público",
+   "enlaces": [
+    "https://logrono.es/empleo-público"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-20",
+   "titulo": "TÉCNICO/A AE (actividades culturales): aprobación de las bases de la convocatoria para la provisión mediante personal funcionario de carrera de una plaza, turno libre. OEP 2023",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43432162-1-PDF-581047-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "17",
+  "idsProvincia": "26"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

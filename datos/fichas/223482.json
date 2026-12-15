@@ -1,0 +1,75 @@
+{
+ "ref": 223482,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223482?selectorServicio=bolsa_empleo&selectorget=223482",
+ "titulo": "INVESTIGADOR EN FORMACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "RESOLUCIÓN de 20 de noviembre de 2026, por la que se convoca la oferta pública de una plaza con contrato laboral a cargo de un proyecto de investigación",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Quantum field theory at the frontier: simulating gravitational quantum effects in the laboratory. (CIDEXG/2026/054). CPI-26-688», a cargo del Programa para el apoyo a la contratación y estabilización de las personas investigadoras e innovadoras con talento. Plan Generación Talento y Transferencia - Plan GenT2, convocadas mediante la Resolución de 18 de julio de 2025, de la Conselleria de Educación, Cultura, Universidades, y Empleo, (actualmente Conselleria de Educación, Cultura y Universidades), para el ejercicio 2026",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/10/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN de 20 de noviembre de 2026, por la que se convoca la oferta pública de una plaza con contrato laboral a cargo de un proyecto de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/27/pdf/2026_36949_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-06",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "plazo_inicio",
+    "plazo_fin",
+    "codigos"
+   ],
+   "plazo_fin_anterior": null
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "ref": 223428,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223428?selectorServicio=bolsa_empleo&selectorget=223428",
+ "titulo": "VETERINARIOS",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CIUDAD DE MELILLA",
+  "Titulación": "Licenciado o Grado en Veterinaria o equivalente (",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Presidencia, Administración Pública e Igualdad"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "A LA ESCALA DE ADMINISTRACIÓN ESPECIAL, SUBESCALA TÉCNICA,",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 28/12/2026. veinte días hábiles",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-25",
+   "titulo": "Resolución de 19 de noviembre de 2026, del Ayuntamiento de Melilla, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24757.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA CIUDAD DE MELILLA",
+   "fecha": "2026-11-13",
+   "titulo": "ORDEN Nº 5123, DE FECHA 5 DE NOVIEMBRE DE 2026, RELATIVA A CONVOCATORIA PARA LA PROVISIÓN EN PROPIEDAD DE TRES PLAZAS DE VETERINARIO DE SALUD PÚBLICA, PERTENECIENTE A LA ESCALA DE ADMINISTRACIÓN ESPECIAL, SUBESCALA TÉCNICA, POR EL PROCEDIMIENTO DE OPOSICIÓN LIBRE",
+   "enlaces": [
+    "https://bomemelilla.es/bome/descargar/BOME-B-2026-6431.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-28",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "52"
+ },
+ "leida": "2026-11-26T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-29T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-28"
+  }
+ ]
+}

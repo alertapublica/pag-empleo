@@ -1,0 +1,62 @@
+{
+ "ref": 223200,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223200?selectorServicio=bolsa_empleo&selectorget=223200",
+ "titulo": "TÉCNICO EN EDUCACIÓN INFANTIL",
+ "plazas": [
+  "Convocadas: 47",
+  "Libres: 40",
+  "Internas: 0",
+  "Discapacidad general: 7",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "técnico/a superior de educación infantil, técnico/a especialista en jardines de infancia (rama servicios a la Comunidad), técnico/a especialista en educador in fantil (rama servicios a la Comunidad)",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://miprincipado.asturias.es/ayuda/contacto/formulario",
+   "enlaces": [
+    "https://miprincipado.asturias.es/ayuda/contacto/formulario"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 11/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://iaap.asturias.es/seleccion",
+   "enlaces": [
+    "https://iaap.asturias.es/seleccion"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": null,
+   "titulo": "ResoluCión de 5 de noviembre de 2026, de la Directora del instituto Asturiano de Administración Pública ?Adolfo Posada?, por la que se convocan pruebas selectivas para el ingreso en la Categoría de Técnico/a de educación infantil de la Administración del Principado de Asturias.",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/2026/11/11/2026-09215.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

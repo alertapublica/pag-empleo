@@ -1,0 +1,71 @@
+{
+ "ref": 223330,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223330?selectorServicio=bolsa_empleo&selectorget=223330",
+ "titulo": "INGENIEROS TÉCNICOS EN ESPECIALIDADES AGRÍCOLAS",
+ "plazas": [
+  "Convocadas: 23",
+  "Libres: 19",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Ingeniero Técnico Agrícola o el título equivalente que habilite para el ejercicio de esta profesión regulada",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ministerio de Agricultura Pesca y Alimentacion"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.mapa.gob.es/es/ministerio/servicios/empleo-publico/oep",
+   "enlaces": [
+    "https://www.mapa.gob.es/es/ministerio/servicios/empleo-publico/oep"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 18/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-19",
+   "titulo": "Resolución de 11 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Técnicos en Especialidades Agrícolas",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24217.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  }
+ ]
+}

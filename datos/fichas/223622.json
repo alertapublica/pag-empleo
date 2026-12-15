@@ -1,0 +1,56 @@
+{
+ "ref": 223622,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223622?selectorServicio=bolsa_empleo&selectorget=223622",
+ "titulo": "AUXILIAR DE ADMINISTRACIÓN GENERAL",
+ "plazas": [
+  "Convocadas: 108",
+  "Libres: 103",
+  "Internas: 0",
+  "Discapacidad general: 5",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "Graduado en educación secundaria obligatoria (ESO), graduado escolar o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Trabajo, Función Pública y Diálogo Social"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://oposicions.caib.es/",
+   "enlaces": [
+    "https://oposicions.caib.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": null,
+   "titulo": "Resolución de la consejera de Trabajo, Función Pública y Diálogo Social por la que se aprueban la convocatoria, las bases, los ejercicios y los temarios de las pruebas selectivas para el ingreso, por el turno libre, incluida la reserva para personas con discapacidad, en diversos cuerpos, escalas o especialidades de personal funcionario al servicio de la Administración de la Comunidad Autónoma de las Illes Balears",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/157/1234784"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

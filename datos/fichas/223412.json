@@ -1,0 +1,71 @@
+{
+ "ref": 223412,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223412?selectorServicio=bolsa_empleo&selectorget=223412",
+ "titulo": "INVESTIGADOR/LICENCIADO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MURCIA, REGIÓN DE",
+  "Titulación": "Licenciatura. Ingeniería, Arquitectura. Grado o Máster.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Murcia"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "LÍNEA DE INVESTIGACIÓN: Arquitectura de computadores y sistemas paralelos - LICT-2022-32",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074",
+   "enlaces": [
+    "https://convocum.um.es/convocum2/paginas/pin/listaConvocatorias.seam?from=default&cid=4074"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 10/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA REGIÓN DE MURCIA",
+   "fecha": "2026-11-24",
+   "titulo": "Anuncio de la Resolución del Rector de la Universidad de Murcia R-1507/2026 de 17 de noviembre, referente a la convocatoria para proveer una plaza de Investigador/a Licenciado/a de la misma.",
+   "enlaces": [
+    "https://www.borm.es/services/anuncio/ano/2026/numero/5806/pdf?id=846488"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-10",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "14"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-10"
+  }
+ ]
+}

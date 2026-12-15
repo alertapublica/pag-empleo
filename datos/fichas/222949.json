@@ -1,0 +1,61 @@
+{
+ "ref": 222949,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222949?selectorServicio=bolsa_empleo&selectorget=222949",
+ "titulo": "GRUPO PROFESIONAL M2",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "COMUNITAT VALENCIANA",
+  "Titulación": "Título Superior de Música en la especialidad del instrumento que corresponda con la solicitud presentada, o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Palau de Les Arts Reina Sofia. Fundación de la Comunitat Valenciana"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "GRUPO PROFESIONAL M2 Solista de violonchelo,",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 23/11/2026. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.muvac.com/es",
+   "enlaces": [
+    "https://www.muvac.com/es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-10-26",
+   "titulo": "RESOLUCIÓN de 19 de octubre de 2026, de la Dirección General, por la que se convoca el proceso de selección del puesto de naturaleza laboral 3951, grupo profesional M2, nivel 3, solista de violonchelo, correspondiente a la oferta de empleo pública de 2026, por turno libre y por el sistema de oposición. Convocatoria 08/2026.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/10/26/pdf/2026_32763_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-23",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-05T02:07:30+00:00"
+}

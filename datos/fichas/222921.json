@@ -1,0 +1,67 @@
+{
+ "ref": 222921,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222921?selectorServicio=bolsa_empleo&selectorget=222921",
+ "titulo": "FACULTATIVO ESPECIALISTA DE ÁREA",
+ "plazas": [
+  "Convocadas: 5",
+  "Libres: 2",
+  "Internas: 2",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de especialista en Psiquiatría o titulación equivalente que habilite para el desempeño profesional de la especialidad en España.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Riojano de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Psiquiatría",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Permiso de conducir tipo B, salvo para personas con discapacidad con un grado igual o superior al treinta y tres por ciento con informe de no apto/a para la conducción. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.riojasalud.es/",
+   "enlaces": [
+    "https://www.riojasalud.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/10/2026 Hasta el 26/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas",
+   "enlaces": [
+    "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-26",
+   "titulo": "Resolución de 21 de octubre de 2026 de la Dirección de Recursos Humanos de la Gerencia del Servicio Riojano de Salud por la que se aprueba la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Facultativo Especialista de Área de Psiquiatría en el Servicio Riojano de Salud, correspondiente a la Oferta de Empleo Público del año 2026.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42883718-1-PDF-580417"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-27",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

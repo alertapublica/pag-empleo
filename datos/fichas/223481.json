@@ -1,0 +1,72 @@
+{
+ "ref": 223481,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223481?selectorServicio=bolsa_empleo&selectorget=223481",
+ "titulo": "INVESTIGADOR NO DOCTOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado/Licenciatura en Química",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Química supramolecular médica: de moléculas a nonozimas. (SUPRAZYME). CPI-26-699». Cofinanciado por la Agencia Estatal de Investigación –AEI–, Ministerio de Ciencia, Innovación y Universidades y por la Unión Europea a través del Fondo Europeo de Desarrollo Regional –FEDER–, a cargo de la línea de investigación: «Química supramolecular: reconocimiento molecular y aminonanozimas sintéticas»",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN de 20 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/27/pdf/2026_36906_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "ref": 223415,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223415?selectorServicio=bolsa_empleo&selectorget=223415",
+ "titulo": "PERSONAL CIENTIFICO-TECNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ANDALUCÍA",
+  "Titulación": "Graduado/a en Ciencias Ambientales, o equivalente según el sistema educativo. Certificación Académica Oficial.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Pablo de Olavide"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Titulado/a Superior de Apoyo a la Investigación.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Desarrollo de actividades científico-técnicas para la realización del Proyecto de Investigación denominado “Estudios evolutivos de adaptación de comunidades microbianas con impacto en el potencial de biodegradación”",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://upo.gob.es/teo/",
+   "enlaces": [
+    "https://upo.gob.es/teo/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 17/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.upo.es/opencms/system/modules/sede/contents/pages/registro_electronico",
+   "enlaces": [
+    "https://sede.upo.es/opencms/system/modules/sede/contents/pages/registro_electronico"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución de 4 de noviembre de 2026, de la Universidad Pablo de Olavide, de Sevilla, por la que se establecen las bases reguladoras para la contratación laboral prevista en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, y se convoca a concurso público un contrato de actividades científico-técnicas.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/227/BOJA26-227-00012-15404-01_00346632.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-17",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-17"
+  }
+ ]
+}

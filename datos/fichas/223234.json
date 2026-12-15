@@ -1,0 +1,66 @@
+{
+ "ref": 223234,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223234?selectorServicio=bolsa_empleo&selectorget=223234",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "Licenciatura o Grado en Derecho o titulación equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Gestión de Emergencias de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "técnico/a superior jurídico",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Conocimientos de catalán, nivel mínimo C1. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.caib.es/webgoib/es/w/gestion-emergencias-islas-baleares",
+   "enlaces": [
+    "https://www.caib.es/webgoib/es/w/gestion-emergencias-islas-baleares"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://reg.redsara.es/",
+   "enlaces": [
+    "http://reg.redsara.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": null,
+   "titulo": "Resolución de la gerenta de Gestión de Emergencias de las Illes Balears (GEIB) por la que se publican las Bases de la convocatoria que han de regir para cubrir un puesto de técnico/a superior jurídico (código L02640001), mediante un procedimiento selectivo por turno libre para el acceso a la categoría de técnico/superior jurídico/a, por el sistema de concurso oposición de la oferta pública del ente para el año 2025",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/146/1232843"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

@@ -1,0 +1,72 @@
+{
+ "ref": 223124,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223124?selectorServicio=bolsa_empleo&selectorget=223124",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Ingeniero Aeronáutico, así como otras titulaciones cuyo plan de estudios pueda considerarse equivalente o ii) grado en Ingeniería Aeroespacial, así como otras titulaciones cuyo plan de estudios pueda considerarse equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Personal investigador colaborador",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "La línea de investigación financiada «Tareas de investigación del grupo Human Robotics». Referencia: I-PI 86-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/11/2026 Hasta el 19/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-05",
+   "titulo": "RESOLUCIÓN de 28 de octubre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal investigador colaborador para colaborar con la línea de investigación financiada «Tareas de investigación del grupo Human Robotics». Referencia: I-PI 86-26",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/05/pdf/2026_34139_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-06",
+ "plazo_fin": "2026-11-19",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-02T02:07:31+00:00"
+}

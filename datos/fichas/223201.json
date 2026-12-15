@@ -1,0 +1,64 @@
+{
+ "ref": 223201,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223201?selectorServicio=bolsa_empleo&selectorget=223201",
+ "titulo": "TITULADO SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Asesor/a en técnicas de evaluación de políticas públicas.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Ministerio de Hacienda"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Asesor/a en técnicas de evaluación de políticas públicas.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.airef.es/",
+   "enlaces": [
+    "http://www.airef.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 11/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.airef.es/",
+   "enlaces": [
+    "https://sede.airef.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 4 de noviembre de 2026, de la Presidencia de la Autoridad Independiente de Responsabilidad Fiscal, AAI, por la que se convoca proceso selectivo para la provisión de plaza de personal laboral fijo, fuera de convenio, con la categoría de Titulado Superior.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/12/pdfs/BOE-A-2026-23691.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

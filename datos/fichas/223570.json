@@ -1,0 +1,71 @@
+{
+ "ref": 223570,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223570?selectorServicio=bolsa_empleo&selectorget=223570",
+ "titulo": "ASTRÓNOMOS",
+ "plazas": [
+  "Convocadas: 4",
+  "Libres: 4",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Licenciado,Ingeniero, Arquitecto o Grado",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ministerio de Transportes y Movilidad Sostenible"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.transportes.gob.es/",
+   "enlaces": [
+    "https://www.transportes.gob.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/12/2026 Hasta el 05/01/2027. Veinte días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-02",
+   "titulo": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25303.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-03",
+ "plazo_fin": "2027-01-05",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-12-03T02:07:35+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-07T02:07:34+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-05"
+  }
+ ]
+}

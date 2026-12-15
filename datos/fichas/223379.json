@@ -1,0 +1,90 @@
+{
+ "ref": 223379,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223379?selectorServicio=bolsa_empleo&selectorget=223379",
+ "titulo": "VIGILANTE",
+ "plazas": [
+  "Convocadas: 70",
+  "Libres: 63",
+  "Internas: 0",
+  "Discapacidad general: 7",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de la Presidencia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Vigilante de Incendios",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "27/11/2026: CORRECCIÓN DE ERRORES CORRECCIÓN de errores de la Resolución de 17 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Vigilante de Incendios de la Administración de la Comunidad de Castilla y León. https://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-12.pdf",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-12.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN de 17 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Vigilante de Incendios de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/20/pdf/BOCYL-D-20112026-225-8.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  },
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "secciones"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

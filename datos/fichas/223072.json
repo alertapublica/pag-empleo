@@ -1,0 +1,72 @@
+{
+ "ref": 223072,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223072?selectorServicio=bolsa_empleo&selectorget=223072",
+ "titulo": "TECNÓLOGO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Estar en posesión de la titulación universitaria oficial de grado en Matemáticas",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Tecnólogo o gestor superior",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "el proyecto de investigación «26I183 Reducción guiada de MLPS sobreparametrizados para una inferencia eficiente en Transformers (GROVER)». Grupo de investigación: Arquitecturas y Computación de Altas Prestaciones",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/11/2026 Hasta el 17/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-03",
+   "titulo": "RESOLUCIÓN de 26 de octubre de 2026, del Vicerrectorado de Investigación, por la que se convoca un proceso selectivo para una plaza de personal tecnólogo o gestor superior para colaborar en el proyecto de investigación «26I183 Reducción guiada de MLPS sobreparametrizados para una inferencia eficiente en Transformers (GROVER)». Grupo de investigación: Arquitecturas y Computación de Altas Prestaciones.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/03/pdf/2026_33884_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-04",
+ "plazo_fin": "2026-11-17",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-01T02:07:29+00:00"
+}

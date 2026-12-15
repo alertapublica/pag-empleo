@@ -1,0 +1,78 @@
+{
+ "ref": 223598,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223598?selectorServicio=bolsa_empleo&selectorget=223598",
+ "titulo": "ADMINISTRACIÓN ESPECIAL, SUBESCALA TÉCNICA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Licenciado/a en Derecho, en posesión del título de Grado en Derecho más el máster en ejercicio de la Abogacía",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Alicante/Alacant"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Letrado Asesor Jurídico",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://w3.alicante.es/rrhh/oposiciones/",
+   "enlaces": [
+    "https://w3.alicante.es/rrhh/oposiciones/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 07/12/2026 Hasta el 07/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sedeelectronica.alicante.es/",
+   "enlaces": [
+    "https://sedeelectronica.alicante.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-04",
+   "titulo": "Resolución de 8 de octubre de 2026, del Ayuntamiento de Alacant/Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25516.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-07",
+ "plazo_fin": "2027-01-07",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-12-05T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-09T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-07"
+  }
+ ]
+}

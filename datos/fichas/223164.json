@@ -1,0 +1,76 @@
+{
+ "ref": 223164,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223164?selectorServicio=bolsa_empleo&selectorget=223164",
+ "titulo": "TÉCNICO/A SUPERIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALLADOLID",
+  "Titulación": "Licenciado/a en Veterinaria, o Grado de Veterinaria.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Valladolid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "DE SALUD PÚBLICA - VETERINARIO/A",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid/empleo-publico",
+   "enlaces": [
+    "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid/empleo-publico"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 29/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.valladolid.es/opencms/opencms/sede",
+   "enlaces": [
+    "https://sede.valladolid.es/opencms/opencms/sede"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-09",
+   "titulo": "Resolución de 3 de noviembre de 2026, del Ayuntamiento de Valladolid, referente a la convocatoria para proveer una plaza.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/09/pdfs/BOE-A-2026-23461.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-10-21",
+   "titulo": "BASES ESPECÍFICAS POR LAS QUE SE REGIRÁ LA CONVOCATORIA DE PRUEBAS SELECTIVAS PARA EL ACCESO A LA CATEGORÍA DE TÉCNICO/A SUPERIOR DE SALUD PÚBLICA - VETERINARIO/A DEL AYUNTAMIENTO DE VALLADOLID",
+   "enlaces": [
+    "https://bop.sede.diputaciondevalladolid.es/boletines/2026/octubre/21/BOPVA-A-2026-03064.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-11-29",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7",
+  "idsProvincia": "47"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

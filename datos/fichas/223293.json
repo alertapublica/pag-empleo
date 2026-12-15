@@ -1,0 +1,56 @@
+{
+ "ref": 223293,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223293?selectorServicio=bolsa_empleo&selectorget=223293",
+ "titulo": "TÉCNICA MEDIA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado, diplomatura universitaria, ingeniería técnica, arquitectura técnica, o titulación equivalente o estar en condiciones de obtenerlo antes de que acabe el plazo de presentación de la solicitud de participación.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala técnica media de planificación, análisis y evaluación, subescala de calidad, sector de administración especial",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uv.es/pas/nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf",
+   "enlaces": [
+    "https://www.uv.es/pas/nuevaWEB/manual_usuarioPAS_GENERADOR_cas.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 10 de noviembre de 2026, del Rectorado, por la que se convoca la creación de la bolsa de trabajo temporal del grupo A, subgrupo A2, de la escala técnica media de planificación, análisis y evaluación, subescala de calidad, sector de administración especial (A2_26115BOL).",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/17/pdf/2026_35447_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

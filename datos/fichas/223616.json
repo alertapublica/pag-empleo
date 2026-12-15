@@ -1,0 +1,56 @@
+{
+ "ref": 223616,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223616?selectorServicio=bolsa_empleo&selectorget=223616",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 35",
+  "Libres: 31",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Estar en posesión del Título de Técnico, Graduado en Educación Secundaria, o titulación oficialmente reconocida por el Ministerio de Educación",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Salamanca"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Grupo IVA. Oficial de Servicios e Información, área/especialidad de Conserjería, vigilancia y recepción",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.usal.es/",
+   "enlaces": [
+    "https://sede.usal.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Salamanca, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, con reserva de plazas para personas con discapacidad, de plazas de personal laboral del Grupo IVA.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25890.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

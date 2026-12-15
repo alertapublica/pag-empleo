@@ -1,0 +1,73 @@
+{
+ "ref": 223457,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223457?selectorServicio=bolsa_empleo&selectorget=223457",
+ "titulo": "TÉCNICO ESPECIALISTA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Bachiller, Técnico Superior o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad de Valladolid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Laboratorio Microscopía Electrónica.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html",
+   "enlaces": [
+    "https://www.uva.es/export/sites/uva/1.uva/1.05.empleo/index.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 10/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uva.es/",
+   "enlaces": [
+    "https://sede.uva.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Rectorado de la Universidad de Valladolid, por la que se convoca proceso selectivo para formación de una bolsa de empleo para la cobertura de ofertas de trabajo con carácter temporal, de la categoría laboral de Técnico Especialista de Laboratorio Microscopía Electrónica.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-23.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-10",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-28T02:07:24+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-01T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-10"
+  }
+ ]
+}

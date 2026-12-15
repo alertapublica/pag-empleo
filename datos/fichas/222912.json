@@ -1,0 +1,61 @@
+{
+ "ref": 222912,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222912?selectorServicio=bolsa_empleo&selectorget=222912",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "Técnico/a titulado medio/ Grado o Diplomatura en Derecho, Relaciones Laborales o Psicología",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico/a titulado medio en Recursos Humanos y Proyectos",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Lengua catalana: Certificado nivel C1. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/10/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/",
+   "enlaces": [
+    "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-10-22",
+   "titulo": "Convocatoria del proceso de selección por el sistema de concurso-oposición correspondiente a la oferta pública ordinaria para el año 2024 para la cobertura de plazas de personal laboral de la Fundación Instituto de Investigación Sanitaria de les Illes Balears (IdISBa)",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/135/1230384"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-23",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

@@ -1,0 +1,72 @@
+{
+ "ref": 223595,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223595?selectorServicio=bolsa_empleo&selectorget=223595",
+ "titulo": "TÉCNICO MEDIO DE APOYO A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado en Física.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Tecnologías avanzadas de detección de luz de centelleo para la física de neutrinos. CPI-26-713. (CIPROM/2026/030)». Programa Prometeo para grupos de investigación de Excelencia de la Conselleria de Educación, Cultura, Universidades y Empleo (actualmente Conselleria de Educación, Cultura y Universidades), convocadas, para el ejercicio 2026, mediante la Resolución de 27 de junio de 2025, a cargo de la línea de investigación: «Física experimental de neutrinos en el IFIC»",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/12/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-12-04",
+   "titulo": "RESOLUCIÓN de 27 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/12/04/pdf/2026_37861_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-09",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-12-05T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-09T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

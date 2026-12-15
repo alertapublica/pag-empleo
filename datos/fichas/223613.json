@@ -1,0 +1,70 @@
+{
+ "ref": 223613,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223613?selectorServicio=bolsa_empleo&selectorget=223613",
+ "titulo": "BOMBERO/A CONDUCTOR/A",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CUENCA",
+  "Titulación": "Estar en posesión del título de Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Cuenca"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Estar en posesión del carnet de conducir tipo B, C, B+E, C+E",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://ayuntamiento.cuenca.es/",
+   "enlaces": [
+    "http://ayuntamiento.cuenca.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 11/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.cuenca.es/eAdmin/Sede.do",
+   "enlaces": [
+    "https://sede.cuenca.es/eAdmin/Sede.do"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cuenca, referente a la convocatoria para proveer una plaza",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25858.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "BASES PARA LA PROVISIÓN, POR EL SISTEMA DE CONCURSO-OPOSICIÓN, DE UNA PLAZA DE BOMBE RO-CONDUCTOR DEL EXCELENTÍSIMO AYUNTAMIENTO DE CUENCA",
+   "enlaces": [
+    "https://www.dipucuenca.es/documents/34525/fbf112c3-616b-40a5-4e9c-86856a3349d6"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2027-01-11",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "8"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

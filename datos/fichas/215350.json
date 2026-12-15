@@ -1,0 +1,64 @@
+{
+ "ref": 215350,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=215350?selectorServicio=bolsa_empleo&selectorget=215350",
+ "titulo": "MÉDICO DE URGENCIAS HOSPITALARIAS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "Tener la titulación requerida para acceder a la categoría correspondiente",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio de Salud de las Illes Balears (IBSALUT)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Procedimiento específico de selección de personal temporal estatutario",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ibsalut.es/es/profesionales/recursos-humanos/trabaja-con-nosotros/convocatorias-especificas",
+   "enlaces": [
+    "https://www.ibsalut.es/es/profesionales/recursos-humanos/trabaja-con-nosotros/convocatorias-especificas"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/06/2025 Hasta el 19/05/2028.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "21/04/2026: MODIFICACIÓN Resolución del director general del Servicio de Salud de las Islas Baleares por la que se modifica la convocatoria del procedimiento específico de selección de personal temporal estatutario sanitario del subgrupo A1 del Servicio de Salud https://www.caib.es/eboibfront/es/2026/12264/714441/resolucion-del-director-general-del-servicio-de-sa",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/es/2026/12264/714441/resolucion-del-director-general-del-servicio-de-sa"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2025-06-17",
+   "titulo": "Resolución del director general del Servicio de Salud de las Islas Baleares por la que se convoca un procedimiento específico de selección de personal temporal estatutario sanitario del subgrupo A1 del Servicio de Salud de las Islas Baleares",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/es/2025/12111/702245/resolucion-del-director-general-del-servicio-de-sa"
+   ]
+  }
+ ],
+ "plazo_inicio": "2025-06-18",
+ "plazo_fin": "2028-05-19",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

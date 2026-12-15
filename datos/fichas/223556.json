@@ -1,0 +1,77 @@
+{
+ "ref": 223556,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223556?selectorServicio=bolsa_empleo&selectorget=223556",
+ "titulo": "TRABAJADOR SOCIAL",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 0",
+  "Internas: 1",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Diplomado/a Universitario en Trabajo Social, Grado en Trabajo Social o equivalente en Trabajo Social.",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Defensa"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/",
+   "enlaces": [
+    "https://www.defensa.gob.es/portalservicios/procesos/personalestatutario/ofertas_empleo_publico/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/12/2026 Hasta el 30/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "01/12/2026: OTROS GUIA SOLICITUDES IPS PERSONAL ESTATUTARIO OEP 2026 http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562853.pdf",
+   "enlaces": [
+    "http://documentos.060.es/trabaje_en_la_administracion/programas/common/EMP_SEG_562853.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-01",
+   "titulo": "Resolución 430/38473/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por promoción interna, a la condición de personal estatutario fijo en plazas de las categorías de Trabajador/a Social y de Titulado/a Administrativo Administración Sanitaria en la Red Sanitaria Militar.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25211.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-02",
+ "plazo_fin": "2026-12-30",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-12-02T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-06T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-30"
+  }
+ ]
+}

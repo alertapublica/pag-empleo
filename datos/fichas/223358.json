@@ -1,0 +1,67 @@
+{
+ "ref": 223358,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223358?selectorServicio=bolsa_empleo&selectorget=223358",
+ "titulo": "PROFESORES ESPECIALISTAS",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "Sin determinar en la convocatoria",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Educación y Universidades"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Artes Plásticas: TÉCNICAS DE JOYERIA Y BISUTERIA",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Experiencia profesional no docente mínima de dos años en el ámbito de la plaza, con anterioridad a la fecha de finalización del plazo de presentación de solicitudes. Ver restantes en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://caib.es/sites/personaldocent/es/inici/",
+   "enlaces": [
+    "https://caib.es/sites/personaldocent/es/inici/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 24/11/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-11-19",
+   "titulo": "esolución de la directora general de Personal Docente y Centros Concertados por la cual se aprueba la convocatoria para formar parte de la lista de profesores especialistas en centros públicos no universitarios dependientes de la Consejería de Educación y Universidades",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/148/1233237"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-11-24",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-06T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-11-24"
+  }
+ ]
+}

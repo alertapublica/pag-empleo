@@ -1,0 +1,61 @@
+{
+ "ref": 223123,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223123?selectorServicio=bolsa_empleo&selectorget=223123",
+ "titulo": "AGRUPACIÓN PROFESIONAL",
+ "plazas": [
+  "Convocadas: 20",
+  "Libres: 0",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 20"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "GALICIA",
+  "Titulación": "Sin especificar en la convocatoria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consellería de Hacienda y Administración Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala de personal subalterno (AP)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 09/11/2026 Hasta el 04/12/2026. veinte (20) días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.xunta.gal/funcion-publica",
+   "enlaces": [
+    "https://www.xunta.gal/funcion-publica"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARIO OFICIAL DE GALICIA",
+   "fecha": "2026-11-06",
+   "titulo": "RESOLUCIÓN de 30 de octubre de 2026 por la que se convoca el proceso selectivo para el ingreso en la agrupación profesional de la Administración general de la Comunidad Autónoma de Galicia (AP), escala de personal subalterno, en plazas reservadas para ser cubiertas por personas que acrediten discapacidad intelectual.",
+   "enlaces": [
+    "https://www.xunta.gal/dog/Publicados/2026/20261106/AnuncioG0597-301026-0007_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-09",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

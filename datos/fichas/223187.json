@@ -1,0 +1,72 @@
+{
+ "ref": 223187,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223187?selectorServicio=bolsa_empleo&selectorget=223187",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GRANADA",
+  "Titulación": "- Ingeniería Agrónoma o Grado en Ingeniería Agrícola más Máster Universitario nivel MECES 3 o - Licenciatura en Biología o Grado en Biología más Máster Universitario nivel MECES 3 o - Licenciatura en Economía o Grado en Economía más Máster Universitario nivel MECES 3 o Grado en Administración y Dirección de Empresas más Máster Universitario nivel MECES 3. Titulado Superior",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "En el marco de proyectos específicos de I+D+F",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "PROYECTO I+D+F: (PR.INTC.ATIDRAI26.004) (ATIDRAI_AGRO) Alianza estratégica transfronteriza para el impulso y desarrollo de redes de conocimiento de investigación, desarrollo e innovación en el sector agroalimentario.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 12/11/2026 Hasta el 25/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/contratosIDF",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/contratosIDF"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-11",
+   "titulo": "Resolución de 29 de octubre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria de contratos laborales en el marco de proyectos específicos de I+D+F.",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/218/BOJA26-218-00009-14779-01_00346008.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-12",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "18"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

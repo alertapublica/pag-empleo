@@ -1,0 +1,70 @@
+{
+ "ref": 223216,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223216?selectorServicio=bolsa_empleo&selectorget=223216",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Licenciado en Matemáticas, grado en Matemáticas, grado en Matemática Computacional, grado en Ingeniería Física y Matemática, así como otras titulaciones cuyos planes de estudios puedan considerarse equivalentes.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto «Contribuciones de la geodesia al transporte de agua y al riesgo hidrometeorológico». Referencia: I-PI 57-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 16/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 6 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo de preselección para la contratación temporal de personal de investigación de la categoría de personal investigador en formación para colaborar con el proyecto «Contribuciones de la geodesia al transporte de agua y al riesgo hidrometeorológico». Referencia: I-PI 57-26.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/13/pdf/2026_35129_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-16",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-14T21:10:28+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

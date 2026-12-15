@@ -1,0 +1,73 @@
+{
+ "ref": 223327,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223327?selectorServicio=bolsa_empleo&selectorget=223327",
+ "titulo": "FACULTATIVO SUPERIOR",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CASTILLA Y LEÓN",
+  "Titulación": "Grado en Arqueología o Doctor o Licenciado en Filosofía y Letras, sección Geografía e Historia, con la especialidad de Arqueología o equivalentes.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de la Presidencia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Arqueólogos",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/convocatorias.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 20/11/2026 Hasta el 21/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html",
+   "enlaces": [
+    "https://empleopublico.jcyl.es/web/es/empleo-publico/solicitud-admision-pruebas-selectivas.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE CASTILLA Y LEÓN",
+   "fecha": "2026-11-19",
+   "titulo": "RESOLUCIÓN de 16 de noviembre de 2026, de la Viceconsejería de Administraciones Públicas, Relaciones Institucionales y Atención al Ciudadano, por la que se convoca proceso selectivo para el ingreso, por el sistema de acceso libre, en el Cuerpo Facultativo Superior (Arqueólogos) de la Administración de la Comunidad de Castilla y León.",
+   "enlaces": [
+    "https://bocyl.jcyl.es/boletines/2026/11/19/pdf/BOCYL-D-19112026-224-6.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-20",
+ "plazo_fin": "2026-12-21",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "7"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-23T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  }
+ ]
+}

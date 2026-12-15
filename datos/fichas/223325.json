@@ -1,0 +1,66 @@
+{
+ "ref": 223325,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223325?selectorServicio=bolsa_empleo&selectorget=223325",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Graduado en Matemáticas, Graduado en Ingeniería Informática o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de La Rioja"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto de referencia TAU Protein, titulado: Systematic manipulation of tau protein aggregation: bridging biochemical and pathological properties que cuenta con financiación externa proveniente de CIHR Canadian Institutes of Health.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.unirioja.es/portal/",
+   "enlaces": [
+    "https://sede.unirioja.es/portal/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 19/11/2026 Hasta el 03/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unirioja.es/portal/procedimientos/instancia-general",
+   "enlaces": [
+    "https://sede.unirioja.es/portal/procedimientos/instancia-general"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": null,
+   "titulo": "Resolución 1820/2026, de 10 de noviembre de la Rectora de la Universidad de La Rioja, por la que se convoca el proceso selectivo para la contratación como personal indefinido de un técnico con cargo a financiación externa de carácter finalista del Proyecto de referencia TAU Protein, titulado: Systematic manipulation of tau protein aggregation: bridging biochemical and pathological properties.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43390233-1-PDF-580979-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-19",
+ "plazo_fin": "2026-12-03",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-19T02:07:31+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

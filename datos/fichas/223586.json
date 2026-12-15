@@ -1,0 +1,77 @@
+{
+ "ref": 223586,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223586?selectorServicio=bolsa_empleo&selectorget=223586",
+ "titulo": "TÉCNICOS SUPERIORES DE SALUD PÚBLICA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "ítulo de Licenciatura o Grado en Ciencia y Tecnología de los Alimentos, o de una titulación universitaria oficial del ámbito de las Ciencias de la Salud complementada con formación de posgrado en Tecnología de los Alimentos, o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Economía, Hacienda y Empleo"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialidad Tecnología de los Alimentos.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid/empleo/oposiciones-administracion-servicios-comunidad-madrid"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/12/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-12-03",
+   "titulo": "ORDEN 1894/2026, de 23 de noviembre, de la Consejería de Sanidad, por la que se convoca, para su cobertura interina, un puesto de trabajo vacante en dicha Consejería y se prevé la constitución de lista de espera.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-11.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-04",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-12-04T02:07:28+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-16"
+  }
+ ]
+}

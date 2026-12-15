@@ -1,0 +1,77 @@
+{
+ "ref": 223426,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223426?selectorServicio=bolsa_empleo&selectorget=223426",
+ "titulo": "FACULTATIVO DE GRADO MEDIO DE ADMINISTRACIÓN ESPECIAL",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de Diplomatura en Educación Social o Grado que, de acuerdo con los planes de estudio vigentes, habilite para ejercer las actividades de carácter profesional relacionadas con las funciones asignadas al cuerpo.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Educador/a",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en las bases de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.larioja.org",
+   "enlaces": [
+    "https://www.larioja.org"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 28/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-25",
+   "titulo": "Resolución 2861/2026, de 20 de noviembre, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo Facultativo Grado Medio de Administración Especial (Educador/a) (FA.11/23-25).",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43529255-1-PDF-581120-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-28",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-26T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-29T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-28"
+  }
+ ]
+}

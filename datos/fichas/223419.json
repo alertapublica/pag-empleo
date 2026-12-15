@@ -1,0 +1,67 @@
+{
+ "ref": 223419,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223419?selectorServicio=bolsa_empleo&selectorget=223419",
+ "titulo": "AYUDANTE FACULTATIVO",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "BALEARS, ILLES",
+  "Titulación": "técnico superior o de técnico de formación profesional de la familia agraria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Escuela Balear de Administración Pública (EBAP)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala infraestructuras, especialidad capataz agrícola",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://oposicions.caib.es/",
+   "enlaces": [
+    "https://oposicions.caib.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-11-24",
+   "titulo": "Resolución de la consejera de Trabajo, Función Pública y Diálogo Social por la cual se constituye la bolsa única de personal funcionario interino del cuerpo ayudante facultativo, escala profesional de infraestructuras, especialidad capataz agrícola de la Administración especial de la Comunidad Autónoma de las Illes Balears.",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/151/1233355"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "4"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-16"
+  }
+ ]
+}

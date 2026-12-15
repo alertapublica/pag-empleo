@@ -1,0 +1,82 @@
+{
+ "ref": 222472,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222472?selectorServicio=bolsa_empleo&selectorget=222472",
+ "titulo": "GRUPO III",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Bachiller, Formación Profesional de Grado Medio o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad Nacional de Educación a Distancia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Grupo III, Nivel B En el CTU. Sistemas y Bases de Datos.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos/ptgas/laboral.html",
+   "enlaces": [
+    "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos/ptgas/laboral.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 03/11/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos.html",
+   "enlaces": [
+    "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos.html"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "03/11/2026: ADMITIDOS Y/O EXCLUIDOS PROVISIONAL Resolución de 27 de octubre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se aprueba la relación provisional de personas admitidas y excluidas a las pruebas selectivas para la provisión, por el sistema general de acceso libre, de plaza de personal laboral, Grupo III, Nivel B, convocadas por Resolución de 16 de septiembre de 2026 https://www.boe.es/boe/dias/2026/11/03/pdfs/BOE-A-2026-23063.pdf",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/03/pdfs/BOE-A-2026-23063.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-03",
+   "titulo": "Resolución de 27 de octubre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Gestión de Comunicación.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/03/pdfs/BOE-A-2026-23062.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-09-24",
+   "titulo": "Resolución de 16 de septiembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plaza de personal laboral, Grupo III, Nivel B.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/09/24/pdfs/BOE-A-2026-19822.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-03",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-11-30T02:07:26+00:00"
+}

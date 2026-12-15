@@ -1,0 +1,52 @@
+{
+ "id": 22633480,
+ "url": "https://cido.diba.cat/oposicions/22633480/1-placa-dadministratiu-a-loficina-de-treball-de-figueres-generalitat-de-catalunya-servei-public-docupacio-de-catalunya-soc",
+ "ens": "Generalitat de Catalunya - Servei Públic d'Ocupació de Catalunya (SOC)",
+ "titulo": "1 plaça d'Administratiu a l'Oficina de Treball de Figueres",
+ "campos": {
+  "Identificador": "20261209O68",
+  "Expedient": "TSOC44126",
+  "Inici de presentació de sol·licituds": "09/12/2026",
+  "Finalització de presentació de sol·licituds": "19/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Funcionari interí",
+  "Grup de titulació o assimilat": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+  "Titulació requerida": "Titulació que dona accés al cos administratiu",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Administració general",
+  "Observacions": "Segons els requisits de participació, té prioritat el personal funcionari de la Generalitat de Catalunya i, excepcionalment, qualsevol persona que tingui la titulació requerida",
+  "Web de l'ens convocant": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal",
+  "Accés al tràmit": "https://serveiocupacio.gencat.cat/ca/detall/formulari/formulari-ofertes-temporals"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal"
+  ],
+  "Accés al tràmit": [
+   "https://serveiocupacio.gencat.cat/ca/detall/formulari/formulari-ofertes-temporals"
+  ]
+ },
+ "plazo_fin": "2026-12-19",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-09",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/133467.pdf",
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/133467.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22633480,
+  "url": "https://cido.diba.cat/oposicions/22633480/1-placa-dadministratiu-a-loficina-de-treball-de-figueres-generalitat-de-catalunya-servei-public-docupacio-de-catalunya-soc",
+  "titulo": "1 plaça d'Administratiu a l'Oficina de Treball de Figueres",
+  "ens": "Generalitat de Catalunya - Servei Públic d'Ocupació de Catalunya (SOC)",
+  "referencia": "20261209O68",
+  "publicada": "2026-12-09"
+ },
+ "leida": "2026-12-12T02:47:15+00:00"
+}

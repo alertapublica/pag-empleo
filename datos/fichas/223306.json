@@ -1,0 +1,56 @@
+{
+ "ref": 223306,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223306?selectorServicio=bolsa_empleo&selectorget=223306",
+ "titulo": "TECNICO SUPERIOR",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "Técnico superior de las familias profesionales Agraria, energía y Agua, marítimo-Pesquera, seguridad y medio Ambiente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Agentes Medioambientales",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 26/11/2026. diez días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://miprincipado.asturias.es/",
+   "enlaces": [
+    "https://miprincipado.asturias.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": null,
+   "titulo": "ResoluCión de 3 de noviembre de 2026, de la Consejería de Presidencia, Reto Demográfico, igualdad y Turismo, por la que se convoca procedimiento extraordinario para la formación de una bolsa de trabajo de personal funcio nario interino del Cuerpo de Agentes Medioambientales (Grupo B) (20261007-11",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/2026/11/12/2026-09135.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-11-26",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

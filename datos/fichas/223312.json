@@ -1,0 +1,60 @@
+{
+ "ref": 223312,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223312?selectorServicio=bolsa_empleo&selectorget=223312",
+ "titulo": "ESPECIALISTA DE OFICIOS",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CATALUÑA",
+  "Titulación": "título de bachillerato, título de técnico/a superior correspondiente a ciclos formativos de grado superior, título de técnico/a especialista correspondiente a formación profesional de 2.º grado, o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Departamento de Interior y Seguridad Pública"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Especialista de oficios (C2)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisito base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 05/11/2026 Hasta el 18/11/2026. diez días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://tramits.gencat.cat/",
+   "enlaces": [
+    "https://tramits.gencat.cat/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA GENERALITAT DE CATALUNYA",
+   "fecha": null,
+   "titulo": "Resolución ISP/3968/2026, de 30 de octubre, de convocatoria del proceso selectivo de nuevo acceso, mediante el sistema de concurso oposición, para cubrir, en régimen de personal laboral fijo, 5 plazas vinculadas a solicitudes de jubilación parcial anticipada de las categorías profesionales C2 conductor/a (carné C), C2 especialista de oficios, D1 conductor/a (carné B) y D1 oficial/a de 1.ª de mantenimiento, del Departamento de Interior y Seguridad Pública (convocatoria LISP/502/2026)",
+   "enlaces": [
+    "https://portaldogc.gencat.cat/utilsEADOP/PDF/9787/2178436.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-05",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "9"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-11-30T02:07:26+00:00"
+}

@@ -1,0 +1,82 @@
+{
+ "ref": 223585,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223585?selectorServicio=bolsa_empleo&selectorget=223585",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "SEVILLA",
+  "Titulación": "- Ingeniería Agrónoma o título que habilite para el ejercicio de la profesión de Ingeniero Agrónomo o - Licenciatura en Biología o Grado en Biología más Máster Universitario nivel MECES 3 o - Licenciatura en Ciencias Ambientales o Grado en Ciencias Ambientales más Máster Universitario nivel MECES 3. Titulado Superior.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "I+D+I En el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Apoyo técnico especializado y formación en entomología aplicada y protección vegetal sostenible. Para desempleados menores de 30 años Centro de Las Torres. (Alcalá del Río. Sevilla)",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/12/2026 Hasta el 21/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/oficina-virtual-tramites-y-servicios-telematicos",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/oficina-virtual-tramites-y-servicios-telematicos"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-12-02",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria para la contratación de jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I en el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+).",
+   "enlaces": [
+    "https://www.juntadeandalucia.es/eboja/2026/234/BOJA26-234-00015-15911-01_00347138.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-04",
+ "plazo_fin": "2026-12-21",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "41"
+ },
+ "leida": "2026-12-04T02:07:28+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-21"
+  }
+ ]
+}

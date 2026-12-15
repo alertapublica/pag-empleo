@@ -1,0 +1,68 @@
+{
+ "ref": 223266,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223266?selectorServicio=bolsa_empleo&selectorget=223266",
+ "titulo": "ENFERMERO/A",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GIPUZKOA",
+  "Titulación": "Diplomatura en Enfermería o Grado equivalente y poseer la titulación de Especialista en Enfermería de Trabajo a través de la Diplomatura de Enfermería de Empresa o poseer la titulación de Enfermero/a Especialista en Enfermería del Trabajo vía EIR (Enfermero/a Interno Residente).",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Donostia/San Sebastián"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Enfermero/a de empresa",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.donostia.eus/app/info/ofertadeempleo.nsf/frmOferta?ReadForm&sf=0&id=&idioma=cas",
+   "enlaces": [
+    "https://www.donostia.eus/app/info/ofertadeempleo.nsf/frmOferta?ReadForm&sf=0&id=&idioma=cas"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 15/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 5 de noviembre de 2026, del Ayuntamiento de Donostia/San Sebastián (Gipuzkoa), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23939.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "Convocatoria y bases específicas del proceso selectivo para el acceso, por turno libre y mediante concurso-oposición, a una plaza de Enfermero/a de Empresa.",
+   "enlaces": [
+    "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/06/19/c2603814.htm"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-15",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

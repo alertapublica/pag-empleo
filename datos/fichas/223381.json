@@ -1,0 +1,77 @@
+{
+ "ref": 223381,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223381?selectorServicio=bolsa_empleo&selectorget=223381",
+ "titulo": "AUXILIAR SANITARIO",
+ "plazas": [
+  "Convocadas: 14",
+  "Libres: 13",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ANDALUCÍA",
+  "Titulación": "Ver la titulación especifica en la convocatoria.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Consejería de Inteligencia Artificial, Desarrollo Digital y Administración Pública"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Este proceso incluye, además de las plazas establecidas en el apartado 1, un 20% de plazas adicionales de cada una de las categorías profesionales convocadas, con la distribución establecida en el Anexo III.2.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://portalempleopublico.juntadeandalucia.es/sede",
+   "enlaces": [
+    "https://portalempleopublico.juntadeandalucia.es/sede"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 23/11/2026 Hasta el 04/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://portalempleopublico.juntadeandalucia.es/sede",
+   "enlaces": [
+    "https://portalempleopublico.juntadeandalucia.es/sede"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-20",
+   "titulo": "Resolución de 16 de noviembre de 2026, de la Dirección General de Recursos Humanos y Función Pública, por la que se convoca, por el sistema de concurso, proceso selectivo para el acceso a la condición de personal laboral fijo en las categorías profesionales del Grupo V, correspondiente a las Ofertas de Empleo Público de la Administración General de la Junta de Andalucía para los años 2024 y 2025.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/225/BOJA26-225-00027-15197-01_00346426.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-23",
+ "plazo_fin": "2026-12-04",
+ "codigos": {
+  "idsGrupo": "5",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "1"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "ref": 223588,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223588?selectorServicio=bolsa_empleo&selectorget=223588",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "BALEARS (ILLES)",
+  "Titulación": "- Grado en Biología, Bioquímica, Bioingeniería o Biomedicina. - Estar en posesión del máster oficial en Ciencias de la Salud.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Fundación Instituto de Investigación Sanitaria de las Illes Balears"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "técnico/a titulado/a superior de apoyo a la investigación/estadística y apoyo metodológico",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Acreditar el nivel B2 de catalán. Disponer del nivel C de experimentación animal. Ver restantes requisitos en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto «Vesículas extracelulares derivadas de células madre educadas en sustratos biomiméticos de tendón para tratar enfermedades crónicas de los tendones» (AP-16041/2024).",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo",
+   "enlaces": [
+    "http://www.idisba.es/es/Recursos-Humanos/Ofertas-de-trabajo"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/12/2026 Hasta el 18/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "www.idisba.es",
+   "enlaces": [
+    "www.idisba.es"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LAS ISLAS BALEARES",
+   "fecha": "2026-12-03",
+   "titulo": "Resolución del director gerente de la Fundación Instituto de Investigación Sanitaria Illes Balears por la que se convoca un proceso selectivo para cubrir una plaza de técnico o técnica titulado superior de apoyo a la investigación, del grupo profesional A, para el proyecto «Vesículas extracelulares derivadas de células madre educadas en sustratos biomiméticos de tendón para tratar enfermedades crónicas de los tendones» (AP-16041/2024) Código de expediente: 2026-61-NAIDISBA",
+   "enlaces": [
+    "https://www.caib.es/eboibfront/pdf/es/2026/155/1234406"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-04",
+ "plazo_fin": "2026-12-18",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "4",
+  "idsProvincia": "7"
+ },
+ "leida": "2026-12-04T02:07:28+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-08T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-18"
+  }
+ ]
+}

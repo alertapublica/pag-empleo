@@ -1,0 +1,62 @@
+{
+ "ref": 223185,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223185?selectorServicio=bolsa_empleo&selectorget=223185",
+ "titulo": "TÉCNICA BÁSICA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Bachiller o técnico o técnica de formación profesional o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala Técnica Básica de Laboratorios.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 11/11/2026 Hasta el 24/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/?pCategoria=2&pAccion=Cerca"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-10",
+   "titulo": "Resolución de 3 de noviembre de 2026, de la Universidad Jaume I, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica Básica de Laboratorios.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/10/pdfs/BOE-A-2026-23588.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-11",
+ "plazo_fin": "2026-11-24",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

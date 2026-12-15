@@ -1,0 +1,86 @@
+{
+ "ref": 223604,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223604?selectorServicio=bolsa_empleo&selectorget=223604",
+ "titulo": "OFICIAL DE LABORATORIO Y TALLERES",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ZARAGOZA",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Zaragoza"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Oficial de Laboratorio Dental.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://recursoshumanos.unizar.es/servicio-pas/oposiciones-concursos/acceso-libre",
+   "enlaces": [
+    "https://recursoshumanos.unizar.es/servicio-pas/oposiciones-concursos/acceso-libre"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 05/12/2026 Hasta el 24/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unizar.es/solicita",
+   "enlaces": [
+    "https://sede.unizar.es/solicita"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-04",
+   "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Oficiales de Laboratorio y Talleres.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25530.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN de 9 de noviembre de 2026, de la Universidad de Zaragoza, por la que se convoca proceso selectivo para el ingreso, por el turno de acceso libre, en la Escala de Oficiales de Laboratorio y Talleres, especialidad Electricidad de la Universidad de Zaragoza, mediante el sistema de oposición.",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1476876880707"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-05",
+ "plazo_fin": "2026-12-24",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "2",
+  "idsProvincia": "50"
+ },
+ "leida": "2026-12-09T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-13T02:07:31+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-24"
+  }
+ ]
+}

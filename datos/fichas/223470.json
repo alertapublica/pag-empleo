@@ -1,0 +1,86 @@
+{
+ "ref": 223470,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223470?selectorServicio=bolsa_empleo&selectorget=223470",
+ "titulo": "TÉCNICO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "GIPUZKOA",
+  "Titulación": "Titulación Media (Rama Ciencias Experimentales y de la Salud) o Grado equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Donostia/San Sebastián"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Salud y Medio Ambiente",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.donostia.eus/app/info/Ofertadeempleo.nsf/frmOferta?ReadForm&sf=1&id=C671670510790&ord=1&idioma=cas",
+   "enlaces": [
+    "https://www.donostia.eus/app/info/Ofertadeempleo.nsf/frmOferta?ReadForm&sf=1&id=C671670510790&ord=1&idioma=cas"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 01/12/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vTramites/4654A98E53BC1193C125814500390CBF?OpenDocument&idioma=cas",
+   "enlaces": [
+    "https://www.donostia.eus/info/udalinfo/Tramites.nsf/vTramites/4654A98E53BC1193C125814500390CBF?OpenDocument&idioma=cas"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-30",
+   "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Donostia/San Sebastián (Gipuzkoa), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-A-2026-25139.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-07-23",
+   "titulo": "convocatoria para la provisión definitiva mediante concurso-oposición de una (1) plaza de Técnico/a Medio/a (Salud y Medio Ambiente) del Ayuntamiento de San Sebastián, mediante el turno libre y modalidad de acceso general.",
+   "enlaces": [
+    "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/07/23/c2604840.htm"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-01",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "16",
+  "idsProvincia": "20"
+ },
+ "leida": "2026-12-01T02:07:29+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-05T02:07:30+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-29"
+  }
+ ]
+}

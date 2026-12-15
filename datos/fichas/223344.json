@@ -1,0 +1,75 @@
+{
+ "ref": 223344,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223344?selectorServicio=bolsa_empleo&selectorget=223344",
+ "titulo": "TÉCNICO/A SUPERIOR DE APOYO A LA INVESTIGACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Grado, Licenciatura o Ingeniería en Ingeniería Agronómica, o en Ingeniería Agroalimentaria y del Medio Rural, o en Ciencia y Tecnología de los Alimentos, o en Biotecnología, o en Biología, o en Bioquímica, o en Veterinaria, o en Ciencias Ambientales, o en Química",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «Promoviendo la innovación, transferencia y emprendimiento en el sector agroalimentario (PROMO-AGROTECUV). CPI-26-682». Cofinanciado por la Unión Europea mediante el Programa Operativo del Fondo Europeo de Desarrollo Regional (FEDER) de la Comunitat Valenciana 2021-2027, por la Agencia Valenciana de la Innovación –AVI–, por el Instituto Valenciano de Competitividad e Innovación - IVACE+i, a cargo de la línea de investigación: «Agentes de innovación para promover la explotación del conocimiento y su transferencia hacia las empresas».",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 06/10/2026 Hasta el 02/12/2026.",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-18",
+   "titulo": "RESOLUCIÓN de 13 de noviembre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/18/pdf/2026_36007_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-06",
+ "plazo_fin": "2026-12-02",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-20T02:07:33+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "secciones",
+    "disposiciones",
+    "plazo_inicio",
+    "plazo_fin",
+    "codigos"
+   ],
+   "plazo_fin_anterior": null
+  }
+ ]
+}

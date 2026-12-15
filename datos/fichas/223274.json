@@ -1,0 +1,76 @@
+{
+ "ref": 223274,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223274?selectorServicio=bolsa_empleo&selectorget=223274",
+ "titulo": "GESTIÓN UNIVERSITARIA",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CÁDIZ",
+  "Titulación": "Grado, Arquitectura Técnica, Ingeniería Técnica, Diplomatura Universitaria o titulación equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Cádiz"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uca.es/opencms/system/modules/sede/index#",
+   "enlaces": [
+    "https://sede.uca.es/opencms/system/modules/sede/index#"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA JUNTA DE ANDALUCÍA",
+   "fecha": "2026-11-19",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para ingreso en la escala de Gestión Universitaria, especialidad Informática, de la Universidad de Cádiz, mediante turno libre.",
+   "enlaces": [
+    "https://juntadeandalucia.es/eboja/2026/224/BOJA26-224-00017-15137-01_00346371.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-16",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Gestión Universitaria.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23957.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "1",
+  "idsProvincia": "11"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-22T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-09"
+  }
+ ]
+}

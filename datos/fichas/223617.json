@@ -1,0 +1,58 @@
+{
+ "ref": 223617,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223617?selectorServicio=bolsa_empleo&selectorget=223617",
+ "titulo": "JURISTA LINGÜISTA",
+ "plazas": [
+  "Convocadas: 203",
+  "Libres: 203",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "INTERNACIONAL",
+  "Titulación": "Ver en la convocatoria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "UNIÓN EUROPEA"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "EPSO/AD/432/26 – ES – Juristas lingüistas/juristas revisores de lengua española (AD 7) EPSO/AD/432/26 – FI – Juristas lingüistas/juristas revisores de lengua finesa (AD 7) EPSO/AD/432/26 – GA – Juristas lingüistas/juristas revisores de lengua irlandesa (AD 7) EPSO/AD/432/26 – IT – Juristas lingüistas/juristas revisores de lengua italiana (AD 7) EPSO/AD/432/26 – LV – Juristas lingüistas/juristas revisores de lengua letona (AD 7) EPSO/AD/432/26 – MT – Juristas lingüistas/juristas revisores de lengua maltesa (AD 7) EPSO/AD/432/26 – PT – Juristas lingüistas/juristas revisores de lengua portuguesa (AD 7) EPSO/AD/432/26 – SV – Juristas lingüistas/juristas revisores de lengua sueca (AD 7)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://epso.europa.eu/es",
+   "enlaces": [
+    "https://epso.europa.eu/es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 20/01/2027. Plazo para la presentación de candidaturas: 20 de enero de 2027 a las 12.00 horas del mediodía (hora de Bruselas)",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARIO OFICIAL DE LA UNIÓN EUROPEA",
+   "fecha": null,
+   "titulo": "Convocatoria de oposiciones generales — EPSO/AD/432/26 – ES – Juristas lingüistas/juristas revisores de lengua española (AD 7) — EPSO/AD/432/26 – FI – Juristas lingüistas/juristas revisores de lengua finesa (AD 7) — EPSO/AD/432/26 – GA – Juristas lingüistas/juristas revisores de lengua irlandesa (AD 7) — EPSO/AD/432/26 – IT – Juristas lingüistas/juristas revisores de lengua italiana (AD 7) — EPSO/AD/432/26 – LV – Juristas lingüistas/juristas revisores de lengua letona (AD 7) — EPSO/AD/432/26 – MT – Juristas lingüistas/juristas revisores de lengua maltesa (AD 7) — EPSO/AD/432/26 – PT – Juristas lingüistas/juristas revisores de lengua portuguesa (AD 7) — EPSO/AD/432/26 – SV – Juristas lingüistas/juristas revisores de lengua sueca (AD 7)",
+   "enlaces": [
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ:C_202606398"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2027-01-20",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "1"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

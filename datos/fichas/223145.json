@@ -1,0 +1,67 @@
+{
+ "ref": 223145,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223145?selectorServicio=bolsa_empleo&selectorget=223145",
+ "titulo": "ELECTRICISTA",
+ "plazas": [
+  "Convocadas: 46",
+  "Libres: 42",
+  "Internas: 0",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Formación Profesional de Grado Medio, Educación Secundaria Obligatoria (ESO) o equivalente",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Madrileño de Salud (SERMAS)"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Categoría de Gestión y Servicios, Grupo C, Subgrupo C2",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.comunidad.madrid",
+   "enlaces": [
+    "https://www.comunidad.madrid"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 07/11/2026 Hasta el 09/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.comunidad.madrid/salud/seleccion-personal-estatutario-servicio-madrileno-salud",
+   "enlaces": [
+    "https://www.comunidad.madrid/salud/seleccion-personal-estatutario-servicio-madrileno-salud"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-06",
+   "titulo": "RESOLUCIÓN de 20 octubre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se convocan pruebas selectivas por el turno libre para el acceso a la condición de personal estatutario fijo en las categorías de Gestión y Servicios, Grupo C, Subgrupo C2, del Servicio Madrileño de Salud, que se relacionan en el Anexo I.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/06/BOCM-20261106-30.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-07",
+ "plazo_fin": "2026-12-09",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

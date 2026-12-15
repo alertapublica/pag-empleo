@@ -1,0 +1,70 @@
+{
+ "ref": 223271,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223271?selectorServicio=bolsa_empleo&selectorget=223271",
+ "titulo": "AYUDANTES DE ARCHIVOS Y BIBLIOTECAS",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ARAGÓN",
+  "Titulación": "Grado, Diplomado, Ingeniero Técnico, Arquitecto Técnico o titulación equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Zaragoza"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.unizar.es/",
+   "enlaces": [
+    "https://sede.unizar.es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 17/11/2026 Hasta el 06/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unizar.es/?app=solicita",
+   "enlaces": [
+    "https://sede.unizar.es/?app=solicita"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 9 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Ayudantes de Archivos y Bibliotecas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23955.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE ARAGÓN",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 23 de octubre de 2026, de la Universidad de Zaragoza, por la que se convoca proceso selectivo para el ingreso, por los turnos de acceso libre y promoción interna, en la Escala de Ayudantes de Archivos y Bibliotecas de la Universidad de Zaragoza, mediante el sistema de concurso oposición",
+   "enlaces": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1473860850505"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-17",
+ "plazo_fin": "2026-12-06",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "2"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

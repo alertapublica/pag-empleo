@@ -1,0 +1,68 @@
+{
+ "ref": 223069,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223069?selectorServicio=bolsa_empleo&selectorget=223069",
+ "titulo": "INVESTIGADOR DOCTOR SENIOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Doctor/a.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universitat de València (Estudi General)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto: «ENDAVANT. Iniciativa B.23.3. Ayudas directas para contratación personal de investigación pre y postdoctoral para proyecto biotecnología. PLAN ENDAVANT.CPI-26-597». Financiado por Generalitat Valenciana Conselleria de Educación, Cultura y Universidades, a cargo de la línea de investigación: «Investigación para el impulso del sector biotecnológico en la Comunidad Valenciana»",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html",
+   "enlaces": [
+    "https://www.uv.es/uvweb/servicio-recursos-humanos-pas/es/gestion-personal-investigacion/convocatorias/investigador/no-doctor/a-1285931226769.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 04/11/2026 Hasta el 17/11/2026.",
+   "enlaces": []
+  },
+  "Seguimiento": {
+   "texto": "28/10/2026: CORRECCIÓN DE ERRORES CORRECCIÓN DE ERRORES de la Resolución de 16 de octubre de 2026, por la que se convoca la oferta pública de diferentes plazas de este organismo con contrato laboral a cargo de varias líneas de investigación https://dogv.gva.es/datos/2026/10/28/pdf/2026_33709_es.pdf",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/10/28/pdf/2026_33709_es.pdf"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-03",
+   "titulo": "RESOLUCIÓN de 30 de octubre de 2026, por la que se convoca la oferta pública de diferentes plazas con contrato laboral a cargo de varias líneas de investigación",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/03/pdf/2026_34305_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-04",
+ "plazo_fin": "2026-11-17",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "46"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-01T02:07:29+00:00"
+}

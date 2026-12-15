@@ -1,0 +1,74 @@
+{
+ "ref": 223615,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223615?selectorServicio=bolsa_empleo&selectorget=223615",
+ "titulo": "TECNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALENCIA",
+  "Titulación": "Titulación Superior Universitaria/Grado + Master de Auditoria, o equivalente.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Valencia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "TÉCNICO/A AUDITOR/A",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.valencia.es/cas/tramites/seguimiento-de-oposiciones",
+   "enlaces": [
+    "https://www.valencia.es/cas/tramites/seguimiento-de-oposiciones"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/12/2026 Hasta el 11/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.valencia.es/sede/",
+   "enlaces": [
+    "https://sede.valencia.es/sede/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": null,
+   "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de València (Valencia/València), referente a la convocatoria para proveer una plaza.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25877.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": null,
+   "titulo": "Anuncio del Ayuntamiento de València sobre la aprobación de las bases de la convocatoria para proveer en propiedad una plaza de técnico/a auditor/a, por el turno libre.",
+   "enlaces": [
+    "https://bop.dival.es/bop/downloads?anuncioCSV=BOPV-2026/04715&lang=es"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-10",
+ "plazo_fin": "2027-01-11",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-12-11T02:07:32+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00"
+}

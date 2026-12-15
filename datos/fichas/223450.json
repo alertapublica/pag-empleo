@@ -1,0 +1,82 @@
+{
+ "ref": 223450,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223450?selectorServicio=bolsa_empleo&selectorget=223450",
+ "titulo": "ESCALA ADMINISTRATIVA",
+ "plazas": [
+  "Convocadas: 40",
+  "Libres: 40",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "LAS PALMAS",
+  "Titulación": "Bachiller o Técnico.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Universidad de Las Palmas de Gran Canaria"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ulpgc.es/otea/guias-ayuda",
+   "enlaces": [
+    "https://www.ulpgc.es/otea/guias-ayuda"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 29/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://administracion.ulpgc.es/info.1",
+   "enlaces": [
+    "https://administracion.ulpgc.es/info.1"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-26",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Universidad de Las Palmas de Gran Canaria, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Administrativa.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE CANARIAS",
+   "fecha": "2026-11-19",
+   "titulo": "RESOLUCIÓN de 6 de noviembre de 2026, por la que se convocan pruebas selectivas para el ingreso, por el turno libre, en la Escala Administrativa, Subgrupo C1, de esta Universidad.",
+   "enlaces": [
+    "https://www.gobiernodecanarias.org/boc/2026/233/4038.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-29",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "5",
+  "idsProvincia": "35"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-29"
+  }
+ ]
+}

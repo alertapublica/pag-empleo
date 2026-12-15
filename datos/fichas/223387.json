@@ -1,0 +1,75 @@
+{
+ "ref": 223387,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223387?selectorServicio=bolsa_empleo&selectorget=223387",
+ "titulo": "AUXILIAR DE ARCHIVOS, BIBLIOTECAS Y MUSEOS",
+ "plazas": [
+  "Convocadas: 79",
+  "Libres: 73",
+  "Internas: 0",
+  "Discapacidad general: 6",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "NACIONAL",
+  "Titulación": "Bachiller o Técnico",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "PROMOCIÓN INTERNA",
+  "Órgano convocante": "Ministerio de Cultura"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Archivos 21 Bibliotecas 38 Museos 20",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.cultura.gob.es/portada.html",
+   "enlaces": [
+    "https://www.cultura.gob.es/portada.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 22/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+   "enlaces": [
+    "https://ips.redsara.es/IPSC/secure/buscarConvocatorias"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24535.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-22",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "2"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-22"
+  }
+ ]
+}

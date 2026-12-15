@@ -1,0 +1,50 @@
+{
+ "id": 22635299,
+ "url": "https://cido.diba.cat/oposicions/22635299/1-placa-de-gerent-generalitat-de-catalunya-hospital-universitari-de-tarragona-joan-xxiii",
+ "ens": "Generalitat de Catalunya - Hospital Universitari de Tarragona Joan XXIII",
+ "titulo": "1 plaça de Gerent",
+ "campos": {
+  "Identificador": "20261209O105",
+  "Expedient": "HOSPITAL_JOAN_XXIII_GERÈNCIA_2026",
+  "Inici de presentació de sol·licituds": "10/12/2026",
+  "Finalització de presentació de sol·licituds": "23/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Alta direcció",
+  "Grup de titulació o assimilat": "A - Grau universitari",
+  "Titulació requerida": "Diplomatura, llicenciatura, grau o equivalent",
+  "Altres requisits": "Nivell C1 de català",
+  "Matèries": "Administració especial sense especificar",
+  "Web de l'ens convocant": "http://convocatories.ics.extranet.gencat.cat/arbre.html?arbre=llocscomandament",
+  "Accés al tràmit": "direcciogerencia@gencat.cat"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "http://convocatories.ics.extranet.gencat.cat/arbre.html?arbre=llocscomandament"
+  ],
+  "Accés al tràmit": [
+   "mailto:direcciogerencia@gencat.cat"
+  ]
+ },
+ "plazo_fin": "2026-12-23",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-12-09",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://convocatories.ics.extranet.gencat.cat/fitxer/44782"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22635299,
+  "url": "https://cido.diba.cat/oposicions/22635299/1-placa-de-gerent-generalitat-de-catalunya-hospital-universitari-de-tarragona-joan-xxiii",
+  "titulo": "1 plaça de Gerent",
+  "ens": "Generalitat de Catalunya - Hospital Universitari de Tarragona Joan XXIII",
+  "referencia": "20261209O105",
+  "publicada": "2026-12-09"
+ },
+ "leida": "2026-12-12T02:47:15+00:00"
+}

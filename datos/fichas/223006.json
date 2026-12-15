@@ -1,0 +1,67 @@
+{
+ "ref": 223006,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223006?selectorServicio=bolsa_empleo&selectorget=223006",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Máster en Ingeniería Agronómica, Máster en Biotecnología o equivalente.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de La Rioja"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Proyecto de referencia TESTACOS+, titulado: 'Soluciones innovadoras para la mejora de la seguridad alimentaria de quesos curados producidos y comercializados en el área transfronteriza España-Francia'.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.unirioja.es/portal/",
+   "enlaces": [
+    "https://sede.unirioja.es/portal/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 31/10/2026 Hasta el 14/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.unirioja.es/portal/procedimientos/instancia-general",
+   "enlaces": [
+    "https://sede.unirioja.es/portal/procedimientos/instancia-general"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-29",
+   "titulo": "TÉCNICO/A: se convoca proceso selectivo para la contratación de un técnico como personal indefinido con cargo a financiación externa finalista del proyecto: Soluciones innovadoras para la mejora de la seguridad alimentaria de quesos curados producidos y comercializados en el área transfronteriza España-Francia",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42969595-1-PDF-580488-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-31",
+ "plazo_fin": "2026-11-14",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-11-27T02:07:33+00:00"
+}

@@ -1,0 +1,72 @@
+{
+ "ref": 223158,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223158?selectorServicio=bolsa_empleo&selectorget=223158",
+ "titulo": "PSICÓLOGOS",
+ "plazas": [
+  "Convocadas: 2",
+  "Libres: 2",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "A CORUÑA",
+  "Titulación": "Grado en psicología o equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Coruña, A"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.coruna.gal/sede/es/tramites-y-servicios-electronicos/guia-de-procedimientos-y-servicios/detalle-de-procedimientos/participacion-en-pruebas-selectivas/contenido/1453753399919?argIdioma=es",
+   "enlaces": [
+    "https://sede.coruna.gal/sede/es/tramites-y-servicios-electronicos/guia-de-procedimientos-y-servicios/detalle-de-procedimientos/participacion-en-pruebas-selectivas/contenido/1453753399919?argIdioma=es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 10/11/2026 Hasta el 07/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "sede.coruna.gal",
+   "enlaces": [
+    "sede.coruna.gal"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-09",
+   "titulo": "Resolución de 2 de noviembre de 2026, del Ayuntamiento de A Coruña, referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/09/pdfs/BOE-A-2026-23444.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-08-03",
+   "titulo": "BASES ESPECÍFICAS QUE REGIRÁN El PROCESO SELECTIVO PARA La COBERTURA, POR El TURNO LIBRE, DE 2 PLAZAS DE PSICÓLOGO/La (SUBGRUPO A1) DE La ESCALA DE ADMINISTRACIÓN ESPECIAL, SUBESCALA TÉCNICA (C.Y. 3/26)",
+   "enlaces": [
+    "https://traductor.dacoruna.gal/fron-trad/urlTranslate.php?direccion3=gl-es&inurl=https://bop.dacoruna.gal/bopportal/publicado/2026/08/03/2026_0000004948.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-10",
+ "plazo_fin": "2026-12-07",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "12",
+  "idsProvincia": "15"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

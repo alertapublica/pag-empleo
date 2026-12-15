@@ -1,0 +1,73 @@
+{
+ "ref": 223425,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223425?selectorServicio=bolsa_empleo&selectorget=223425",
+ "titulo": "TERAPEUTAS OCUPACIONALES",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Título de Diplomatura o Grado en Terapia Ocupacional o Grado que, de acuerdo con los planes de estudio vigentes habilite para ejercer las actividades de carácter profesional con las funciones asignadas al cuerpo.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Estar en posesión del permiso de conducción B. Ver restantes requisitos en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.larioja.org",
+   "enlaces": [
+    "https://www.larioja.org"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/11/2026 Hasta el 28/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es/oposiciones/convocatorias-oferta-empleo-publico-2025",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es/oposiciones/convocatorias-oferta-empleo-publico-2025"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-11-25",
+   "titulo": "Resolución 2859/2026, de 20 de noviembre, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo Facultativo de Grado Medio de Administración Especial (Terapeuta Ocupacional) ( FA.20/25-26).",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43529237-1-PDF-581118-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-26",
+ "plazo_fin": "2026-12-28",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-26T02:07:31+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-29T02:07:35+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-28"
+  }
+ ]
+}

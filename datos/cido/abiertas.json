@@ -1,0 +1,3635 @@
+{
+ "leido": "2026-12-15T02:47:23+00:00",
+ "elementos": 1000,
+ "fuera": {
+  "bolsa": 22,
+  "ens": 508,
+  "profesorado": 17
+ },
+ "de_interes": [
+  {
+   "id": 22647973,
+   "url": "https://cido.diba.cat/oposicions/22647973/1-placa-de-marmito-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça de Marmitó",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261212O2",
+   "publicada": "2026-12-12"
+  },
+  {
+   "id": 22648031,
+   "url": "https://cido.diba.cat/oposicions/22648031/1-placa-de-tecnic-auxiliar-de-cures-dinfermeria-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça de Tècnic auxiliar de cures d'infermeria",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261212O3",
+   "publicada": "2026-12-12"
+  },
+  {
+   "id": 22647936,
+   "url": "https://cido.diba.cat/oposicions/22647936/1-placa-despecialista-a-linstitut-clinic-de-malalties-digestives-i-metaboliques-icmdm-cirurgia-general-i-digetiva-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça d'Especialista a l'Institut Clínic de Malalties Digestives i Metabòliques (ICMDM) - Cirurgia General i Digetiva",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261212O1",
+   "publicada": "2026-12-12"
+  },
+  {
+   "id": 22649117,
+   "url": "https://cido.diba.cat/oposicions/22649117/1-placa-de-tecnic-expert-tic-sap-brim-ajuntament-de-barcelona-barcelona-de-serveis-municipals-sa",
+   "titulo": "1 plaça de Tècnic expert TIC - SAP BRIM",
+   "ens": "Ajuntament de Barcelona - Barcelona de Serveis Municipals, SA",
+   "referencia": "20261211O80",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648148,
+   "url": "https://cido.diba.cat/oposicions/22648148/1-placa-de-gerent-ajuntament-de-terrassa-funeraria-de-terrassa-sa",
+   "titulo": "1 plaça de Gerent",
+   "ens": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "referencia": "20261211O49",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645213,
+   "url": "https://cido.diba.cat/oposicions/22645213/1-placa-de-tecnic-dadministracio-consell-comarcal-de-la-segarra-gestio-daigues-de-la-segarra",
+   "titulo": "1 plaça de Tècnic d'administració",
+   "ens": "Consell Comarcal de la Segarra - Gestió d'Aigües de la Segarra",
+   "referencia": "20261211O14",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22649179,
+   "url": "https://cido.diba.cat/oposicions/22649179/1-placa-de-tecnic-de-cures-auxiliars-dinfermeria-centre-sociosanitari-frederica-montseny-consorci-de-salut-i-datencio-social-de-catalunya",
+   "titulo": "1 plaça de Tècnic de cures auxiliars d'infermeria - Centre Sociosanitari Frederica Montseny",
+   "ens": "Consorci de Salut i d'Atenció Social de Catalunya",
+   "referencia": "20261211O81",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22644259,
+   "url": "https://cido.diba.cat/oposicions/22644259/2-places-de-technical-assistant-for-the-projects-creaf-irbio-programa-de-seguiment-dels-habitats-sisebio-boscos-resilients-and-the-life-aqua-trito-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "2 places de Technical Assistant for the projects CREAF-IRBIO-Programa de Seguiment dels Hàbitats, SISEBIO, Boscos Resilients and the Life AQUA TRITO",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O43",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645922,
+   "url": "https://cido.diba.cat/oposicions/22645922/1-placa-dinternship-virtual-reality-visualization-for-microscopy-images-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça d'Internship: Virtual Reality visualization for Microscopy Images (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261210O87",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648544,
+   "url": "https://cido.diba.cat/oposicions/22648544/1-placa-de-metge-especialista-en-pediatria-hospital-general-de-lhospitalet-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça de Metge especialista en Pediatria - Hospital General de L'Hospitalet",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261211O57",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648515,
+   "url": "https://cido.diba.cat/oposicions/22648515/1-placa-dinfermer-hospitalitzacio-per-a-la-unitat-de-maternitat-hospital-general-de-lhospitalet-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça d'Infermer hospitalització per a la Unitat de Maternitat - Hospital General de l'Hospitalet",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261211O56",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648495,
+   "url": "https://cido.diba.cat/oposicions/22648495/1-placa-dinfermer-pades-hospital-sociosanitari-de-lhospitalet-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça d'Infermer PADES - Hospital Sociosanitari de l'Hospitalet",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261211O55",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 21742824,
+   "url": "https://cido.diba.cat/oposicions/21742824/1-placa-de-terapeuta-ocupacional-datencio-intermedia-a-lloret-de-mar-corporacio-de-salut-del-maresme-i-la-selva",
+   "titulo": "1 plaça de Terapeuta ocupacional d'Atenció Intermèdia a Lloret de Mar",
+   "ens": "Corporació de Salut del Maresme i la Selva",
+   "referencia": "20260610O176",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648670,
+   "url": "https://cido.diba.cat/oposicions/22648670/4-places-de-pilot-i-operador-de-drons-tarragona-girona-i-lleida-empresa-de-transformacion-agraria-sa-sme-mp-tragsa",
+   "titulo": "4 places de Pilot i operador de drons (Tarragona, Girona i Lleida)",
+   "ens": "Empresa de Transformación Agraria, SA, SME, MP (TRAGSA)",
+   "referencia": "20261211O63",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648728,
+   "url": "https://cido.diba.cat/oposicions/22648728/9-places-de-capatas-activitats-sanitaries-ppa-barcelona-empresa-de-transformacion-agraria-sa-sme-mp-tragsa",
+   "titulo": "9 places de Capatàs - activitats sanitàries PPA (Barcelona)",
+   "ens": "Empresa de Transformación Agraria, SA, SME, MP (TRAGSA)",
+   "referencia": "20261211O66",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22646038,
+   "url": "https://cido.diba.cat/oposicions/22646038/1-placa-de-research-technician-therapy-and-innovations-in-neuropediatrics-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Research Technician (Therapy and innovations in neuropediatrics)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261211O20",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22646066,
+   "url": "https://cido.diba.cat/oposicions/22646066/1-placa-de-research-technician-therapy-and-innovations-in-neuropediatrics-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Research Technician (Therapy and innovations in neuropediatrics)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261211O21",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22643693,
+   "url": "https://cido.diba.cat/oposicions/22643693/1-plaaa-de-tacnic-a-la-unitat-de-mediterrania-i-africa-de-larea-daliances-internacionals-barcelona-generalitat-de-catalunya-agancia-catalana-de-cooperacia-al-desenvolupament-accd",
+   "titulo": "1 plaça de Tècnic a la Unitat de Mediterrània i Àfrica de l'Àrea d'Aliances Internacionals (Barcelona)",
+   "ens": "Generalitat de Catalunya - Agència Catalana de Cooperació al Desenvolupament (ACCD)",
+   "referencia": "20261211O3",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22572927,
+   "url": "https://cido.diba.cat/oposicions/22572927/1-placa-de-tecnic-de-serveis-centrals-generalitat-de-catalunya-agencia-catalana-de-la-joventut",
+   "titulo": "1 plaça de Tècnic de serveis centrals",
+   "ens": "Generalitat de Catalunya - Agència Catalana de la Joventut",
+   "referencia": "20261127O21",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645089,
+   "url": "https://cido.diba.cat/oposicions/22645089/1-placa-de-tecnic-superior-barcelona-generalitat-de-catalunya-agencia-publica-de-formacio-i-qualificacio-professionals-de-catalunya",
+   "titulo": "1 plaça de Tècnic superior (Barcelona)",
+   "ens": "Generalitat de Catalunya - Agència Pública de Formació i Qualificació Professionals de Catalunya",
+   "referencia": "20261210O56",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645051,
+   "url": "https://cido.diba.cat/oposicions/22645051/1-placa-de-tecnic-superior-barcelona-generalitat-de-catalunya-agencia-publica-de-formacio-i-qualificacio-professionals-de-catalunya",
+   "titulo": "1 plaça de Tècnic superior (Barcelona)",
+   "ens": "Generalitat de Catalunya - Agència Pública de Formació i Qualificació Professionals de Catalunya",
+   "referencia": "20261210O55",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648568,
+   "url": "https://cido.diba.cat/oposicions/22648568/1-placa-de-tecnic-comptable-sant-cugat-del-valles-generalitat-de-catalunya-centre-dalt-rendiment-esportiu-car",
+   "titulo": "1 plaça de Tècnic comptable (Sant Cugat del Vallès)",
+   "ens": "Generalitat de Catalunya - Centre d'Alt Rendiment Esportiu (CAR)",
+   "referencia": "20261211O59",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22649042,
+   "url": "https://cido.diba.cat/oposicions/22649042/1-placa-dadministratiu-barcelona-generalitat-de-catalunya-escola-dadministracio-publica-de-catalunya-eapc",
+   "titulo": "1 plaça d'Administratiu (Barcelona)",
+   "ens": "Generalitat de Catalunya - Escola d'Administració Pública de Catalunya (EAPC)",
+   "referencia": "20261210O136",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22649101,
+   "url": "https://cido.diba.cat/oposicions/22649101/1-placa-de-tecnic-superior-barcelona-generalitat-de-catalunya-escola-dadministracio-publica-de-catalunya-eapc",
+   "titulo": "1 plaça de Tècnic superior (Barcelona)",
+   "ens": "Generalitat de Catalunya - Escola d'Administració Pública de Catalunya (EAPC)",
+   "referencia": "20261210O138",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645410,
+   "url": "https://cido.diba.cat/oposicions/22645410/1-placa-dadministratiu-barcelona-generalitat-de-catalunya-institut-catala-del-sol-incasol",
+   "titulo": "1 plaça d'Administratiu (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català del Sòl (INCASOL)",
+   "referencia": "20261210O66",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648979,
+   "url": "https://cido.diba.cat/oposicions/22648979/1-placa-despecialista-economista-de-sol-barcelona-generalitat-de-catalunya-institut-catala-del-sol-incasol",
+   "titulo": "1 plaça d'Especialista economista de sòl (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català del Sòl (INCASOL)",
+   "referencia": "20261211O78",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645392,
+   "url": "https://cido.diba.cat/oposicions/22645392/1-placa-despecialista-en-dret-de-sol-barcelona-generalitat-de-catalunya-institut-catala-del-sol-incasol",
+   "titulo": "1 plaça d'Especialista en dret de sòl (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català del Sòl (INCASOL)",
+   "referencia": "20261210O65",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648972,
+   "url": "https://cido.diba.cat/oposicions/22648972/1-placa-despecialista-en-enginyeria-agronoma-de-sol-barcelona-generalitat-de-catalunya-institut-catala-del-sol-incasol",
+   "titulo": "1 plaça d'Especialista en enginyeria agrònoma de sòl (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català del Sòl (INCASOL)",
+   "referencia": "20261211O77",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648661,
+   "url": "https://cido.diba.cat/oposicions/22648661/1-placa-dassistent-a-la-direccio-clinica-de-diagnostic-per-la-imatge-barcelona-generalitat-de-catalunya-institut-de-diagnostic-per-la-imatge-idi",
+   "titulo": "1 plaça d'Assistent a la Direcció Clínica de Diagnòstic per la Imatge (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut de Diagnòstic per la Imatge (IDI)",
+   "referencia": "20261211O62",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22643870,
+   "url": "https://cido.diba.cat/oposicions/22643870/1-plaaa-de-tacnic-administratiu-a-larea-daccia-comunitaria-programes-pablics-i-comunicacia-barcelona-generalitat-de-catalunya-museu-nacional-dart-de-catalunya-mnac",
+   "titulo": "1 plaça de Tècnic administratiu a l'Àrea d'Acció Comunitària, Programes Públics i Comunicació (Barcelona)",
+   "ens": "Generalitat de Catalunya - Museu Nacional d'Art de Catalunya (MNAC)",
+   "referencia": "20261210O29",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648831,
+   "url": "https://cido.diba.cat/oposicions/22648831/1-placa-de-responsable-de-comunicacio-barcelona-generalitat-de-catalunya-ports-de-la-generalitat",
+   "titulo": "1 plaça de Responsable de comunicació (Barcelona)",
+   "ens": "Generalitat de Catalunya - Ports de la Generalitat",
+   "referencia": "20261211O72",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648922,
+   "url": "https://cido.diba.cat/oposicions/22648922/1-placa-de-tecnic-de-contractacio-i-suport-juridic-barcelona-generalitat-de-catalunya-servei-meteorologic-de-catalunya",
+   "titulo": "1 plaça de Tècnic de contractació i suport jurídic (Barcelona)",
+   "ens": "Generalitat de Catalunya - Servei Meteorològic de Catalunya",
+   "referencia": "20261211O75",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648899,
+   "url": "https://cido.diba.cat/oposicions/22648899/1-placa-de-tecnic-dinfraestructures-barcelona-generalitat-de-catalunya-servei-meteorologic-de-catalunya",
+   "titulo": "1 plaça de Tècnic d'infraestructures (Barcelona)",
+   "ens": "Generalitat de Catalunya - Servei Meteorològic de Catalunya",
+   "referencia": "20261211O74",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648061,
+   "url": "https://cido.diba.cat/oposicions/22648061/1-placa-de-consultor-2-per-al-centre-de-diagnostic-biomedica-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça de Consultor 2 per al Centre de Diagnòstic Biomèdica",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261211O48",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22444561,
+   "url": "https://cido.diba.cat/oposicions/22444561/1-placa-de-phd-student-opportunities-in-observational-cosmology-institut-de-fisica-daltes-energies-ifae",
+   "titulo": "1 plaça de PhD Student Opportunities in Observational Cosmology",
+   "ens": "Institut de Física d'Altes Energies (IFAE)",
+   "referencia": "20261104O64",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22644537,
+   "url": "https://cido.diba.cat/oposicions/22644537/1-placa-de-study-coordinator-study-nurse-recerca-clinica-pediatrica-institut-de-recerca-sant-joan-de-deu-irsjd",
+   "titulo": "1 plaça de Study Coordinator / Study Nurse - Recerca Clínica Pediàtrica",
+   "ens": "Institut de Recerca Sant Joan de Déu (IRSJD)",
+   "referencia": "20261211O10",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645808,
+   "url": "https://cido.diba.cat/oposicions/22645808/1-placa-de-preaward-manager-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Preaward Manager",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261210O82",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645106,
+   "url": "https://cido.diba.cat/oposicions/22645106/1-placa-de-study-coordinator-pulmonology-research-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Study Coordinator - Pulmonology Research Group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261211O13",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22644386,
+   "url": "https://cido.diba.cat/oposicions/22644386/4-places-de-phd-position-inphinit-call-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "4 places de PhD position - INPHINIT call",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261211O9",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648448,
+   "url": "https://cido.diba.cat/oposicions/22648448/2-places-dauxiliar-dajuda-a-domicili-sabadell-gent-gran-centre-de-serveis-sa",
+   "titulo": "2 places d'Auxiliar d'ajuda a domicili",
+   "ens": "Sabadell Gent Gran, Centre de Serveis, SA",
+   "referencia": "20261211O54",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22645782,
+   "url": "https://cido.diba.cat/oposicions/22645782/1-placa-de-tecnic-de-comunicacio-servei-catala-de-la-salut-catsalut-salut-terres-de-lebre",
+   "titulo": "1 plaça de Tècnic de comunicació",
+   "ens": "Servei Català de la Salut (CatSalut) - Salut Terres de l'Ebre",
+   "referencia": "20261211O19",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648427,
+   "url": "https://cido.diba.cat/oposicions/22648427/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-a-linstitut-de-neurociencies-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Neurociències",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261211O53",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648393,
+   "url": "https://cido.diba.cat/oposicions/22648393/1-placa-de-tecnic-mitja-de-suport-a-la-recerca-amb-destinacio-al-departament-de-quimica-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic mitjà de suport a la recerca amb destinació al Departament de Química",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261211O52",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648372,
+   "url": "https://cido.diba.cat/oposicions/22648372/1-placa-dinvestigador-postdoctoral-amb-destinacio-al-departament-de-bioquimica-i-biologia-molecular-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Bioquímica i Biologia Molecular",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261211O51",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648338,
+   "url": "https://cido.diba.cat/oposicions/22648338/1-placa-dinvestigador-postdoctoral-amb-destinacio-al-departament-de-ciencia-politica-i-dret-public-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Ciència Política i Dret Públic",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261211O50",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648644,
+   "url": "https://cido.diba.cat/oposicions/22648644/1-placa-de-personal-tecnic-de-gestio-i-dadministracio-i-serveis-a-carrec-dactivitats-de-recerca-i-transferencia-projecte-b26009-universitat-de-lleida-udl",
+   "titulo": "1 plaça de Personal tècnic, de gestió i d'administració i serveis a càrrec d'activitats de recerca i transferència - Projecte B26009",
+   "ens": "Universitat de Lleida (UdL)",
+   "referencia": "20261211O61",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648844,
+   "url": "https://cido.diba.cat/oposicions/22648844/1-placa-de-tecnic-de-grau-mitja-de-suport-a-la-recerca-per-a-enginyeria-de-sistemes-automatica-i-informatica-industrial-esaii-30277070004-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Tècnic de grau mitjà de suport a la recerca per a Enginyeria de Sistemes, Automàtica i Informàtica Industrial (ESAII) (30277070004)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261211O73",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22649032,
+   "url": "https://cido.diba.cat/oposicions/22649032/1-placa-de-tecnic-de-grau-mitja-de-suport-a-la-recerca-per-a-enginyeria-telematica-30277440001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Tècnic de grau mitjà de suport a la recerca per a Enginyeria Telemàtica (30277440001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261211O79",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648829,
+   "url": "https://cido.diba.cat/oposicions/22648829/1-placa-de-tecnic-de-grau-superior-de-suport-a-la-recerca-per-a-intelligent-data-science-and-artificial-intelligence-ideai-30276350001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Tècnic de grau superior de suport a la recerca per a Intelligent Data Science and Artificial Intelligence (IDEAI) (30276350001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261211O71",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648799,
+   "url": "https://cido.diba.cat/oposicions/22648799/1-placa-dinvestigador-postdoctoral-per-al-departament-de-matematiques-30277490002-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador postdoctoral per al Departament de Matemàtiques (30277490002)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261211O70",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22648932,
+   "url": "https://cido.diba.cat/oposicions/22648932/1-placa-dinvestigador-postdoctoral-per-al-departament-denginyeria-civil-i-ambiental-30277510006-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador postdoctoral per al Departament d'Enginyeria Civil i Ambiental (30277510006)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261211O76",
+   "publicada": "2026-12-11"
+  },
+  {
+   "id": 22613080,
+   "url": "https://cido.diba.cat/oposicions/22613080/1-placa-de-peo-ajuntament-de-tirvia-distribucio-electrica-de-tirvia-sl",
+   "titulo": "1 plaça de Peó",
+   "ens": "Ajuntament de Tírvia - Distribució Elèctrica de Tírvia, SL",
+   "referencia": "20261204O14",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22635387,
+   "url": "https://cido.diba.cat/oposicions/22635387/1-placa-de-cap-de-la-divisio-de-prevencio-de-riscos-laborals-i-mediambientals-banco-de-espana",
+   "titulo": "1 plaça de Cap de la divisió de prevenció de riscos laborals i mediambientals",
+   "ens": "Banco de España",
+   "referencia": "20261203O218",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22643818,
+   "url": "https://cido.diba.cat/oposicions/22643818/1-placa-de-tecnic-senior-de-projectes-europeus-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça de Tècnic sènior de projectes europeus",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261210O27",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645421,
+   "url": "https://cido.diba.cat/oposicions/22645421/1-placa-de-metge-especialista-en-oncologia-medica-consorci-corporacio-sanitaria-parc-tauli-de-sabadell",
+   "titulo": "1 plaça de Metge especialista en Oncologia Mèdica",
+   "ens": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "referencia": "20261210O67",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 15317014,
+   "url": "https://cido.diba.cat/oposicions/15317014/1-placa-de-tecnic-mitja-del-servei-datencio-integral-lgtbi-sai-consorci-daccio-social-de-la-garrotxa",
+   "titulo": "1 plaça de Tècnic mitjà del Servei d'Atenció Integral LGTBI+ SAI",
+   "ens": "Consorci d'Acció Social de la Garrotxa",
+   "referencia": "20230303O44",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644116,
+   "url": "https://cido.diba.cat/oposicions/22644116/1-placa-dajudant-de-loficina-de-gestio-de-projectes-pel-contracte-programa-2026-2029-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça d'Ajudant de l'Oficina de gestió de projectes pel contracte Programa 2026-2029",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O41",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644021,
+   "url": "https://cido.diba.cat/oposicions/22644021/1-placa-de-responsable-tecnic-dels-projectes-lpi-cat-harmon-coordinacio-de-loficina-tecnica-avaluacio-ocells-delta-llobregat-i-pdu-amb-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça de Responsable tècnic dels projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O35",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644164,
+   "url": "https://cido.diba.cat/oposicions/22644164/1-placa-de-tecnic-qualificat-al-projecte-educacio-ambiental-i-ciencia-ciutadana-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça de Tècnic qualificat al projecte Educació Ambiental i Ciència Ciutadana",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O42",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644032,
+   "url": "https://cido.diba.cat/oposicions/22644032/1-placa-dinvestigador-al-grup-de-recerca-gobi-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça d'Investigador al grup de recerca GOBI",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O36",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644069,
+   "url": "https://cido.diba.cat/oposicions/22644069/1-placa-dinvestigador-als-projectes-lpi-cat-harmon-coordinacio-de-loficina-tecnica-avaluacio-ocells-delta-llobregat-i-pdu-amb-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça d'Investigador als projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261210O38",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645899,
+   "url": "https://cido.diba.cat/oposicions/22645899/1-placa-de-legal-officer-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Legal Officer (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261210O85",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645873,
+   "url": "https://cido.diba.cat/oposicions/22645873/1-placa-de-microsoft-365-hybrid-infrastructure-specialist-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Microsoft 365 & Hybrid Infrastructure Specialist (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261210O83",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645595,
+   "url": "https://cido.diba.cat/oposicions/22645595/1-placa-dinfermer-del-bloc-quirurgic-consorci-sanitari-del-maresme",
+   "titulo": "1 plaça d'Infermer del bloc quirúrgic",
+   "ens": "Consorci Sanitari del Maresme",
+   "referencia": "20261210O72",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645527,
+   "url": "https://cido.diba.cat/oposicions/22645527/1-placa-dinfermer-per-a-larea-de-salut-mental-hospitalaria-consorci-sanitari-del-maresme",
+   "titulo": "1 plaça d'Infermer per a l'àrea de salut mental hospitalària",
+   "ens": "Consorci Sanitari del Maresme",
+   "referencia": "20261210O69",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22643775,
+   "url": "https://cido.diba.cat/oposicions/22643775/1-placa-de-tecnic-especialista-superior-en-gestio-forestal-barcelona-forestal-catalana-sa",
+   "titulo": "1 plaça de Tècnic Especialista Superior en Gestió Forestal (Barcelona)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261210O25",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22643800,
+   "url": "https://cido.diba.cat/oposicions/22643800/1-placa-de-tecnic-superior-vilafranca-del-penedes-generalitat-de-catalunya-institut-catala-de-la-vinya-i-el-vi-incavi",
+   "titulo": "1 plaça de Tècnic superior (Vilafranca del Penedès)",
+   "ens": "Generalitat de Catalunya - Institut Català de la Vinya i el Vi (INCAVI)",
+   "referencia": "20261210O26",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645754,
+   "url": "https://cido.diba.cat/oposicions/22645754/1-placa-de-responsable-de-laboratori-cabrils-generalitat-de-catalunya-institut-de-recerca-i-tecnologia-agroalimentaries-irta",
+   "titulo": "1 plaça de Responsable de laboratori (Cabrils)",
+   "ens": "Generalitat de Catalunya - Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
+   "referencia": "20261210O79",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645736,
+   "url": "https://cido.diba.cat/oposicions/22645736/1-placa-dinvestigador-en-microbioma-i-ecologia-microbiana-per-al-programa-de-produccio-de-ruminants-caldes-de-montbui-generalitat-de-catalunya-institut-de-recerca-i-tecnologia-agroalimentaries-irta",
+   "titulo": "1 plaça d'Investigador en microbioma i ecologia microbiana per al programa de producció de ruminants (Caldes de Montbui)",
+   "ens": "Generalitat de Catalunya - Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
+   "referencia": "20261210O78",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22643918,
+   "url": "https://cido.diba.cat/oposicions/22643918/1-plaaa-de-llicenciat-a-larea-de-recepcia-i-avaluacia-barcelona-generalitat-de-catalunya-oficina-de-suport-a-la-iniciativa-cultural-osic",
+   "titulo": "1 plaça de Llicenciat a l'Àrea de Recepció i Avaluació (Barcelona)",
+   "ens": "Generalitat de Catalunya - Oficina de Suport a la Iniciativa Cultural (OSIC)",
+   "referencia": "20261210O30",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22643961,
+   "url": "https://cido.diba.cat/oposicions/22643961/1-placa-de-tecnic-administratiu-barcelona-generalitat-de-catalunya-oficina-de-suport-a-la-iniciativa-cultural-osic",
+   "titulo": "1 plaça de Tècnic administratiu (Barcelona)",
+   "ens": "Generalitat de Catalunya - Oficina de Suport a la Iniciativa Cultural (OSIC)",
+   "referencia": "20261210O32",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644734,
+   "url": "https://cido.diba.cat/oposicions/22644734/1-placa-de-postdoctoral-researcher-nanobioelectronics-and-biosensors-institut-catala-de-nanociencia-i-nanotecnologia-icn2",
+   "titulo": "1 plaça de Postdoctoral Researcher - Nanobioelectronics and Biosensors",
+   "ens": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "referencia": "20261210O52",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644707,
+   "url": "https://cido.diba.cat/oposicions/22644707/1-placa-de-postdoctoral-researcher-nanobioelectronics-and-biosensors-institut-catala-de-nanociencia-i-nanotecnologia-icn2",
+   "titulo": "1 plaça de Postdoctoral Researcher - Nanobioelectronics and Biosensors",
+   "ens": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "referencia": "20261210O50",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22644676,
+   "url": "https://cido.diba.cat/oposicions/22644676/1-placa-de-software-developer-advanced-computing-data-science-and-artificial-intelligence-research-support-division-unit-institut-catala-de-nanociencia-i-nanotecnologia-icn2",
+   "titulo": "1 plaça de Software Developer - Advanced Computing, Data Science and Artificial Intelligence Research Support Division Unit",
+   "ens": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "referencia": "20261210O49",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645683,
+   "url": "https://cido.diba.cat/oposicions/22645683/1-placa-de-neurophotonics-and-mechanical-systems-biology-group-project-research-engineer-position-in-genetic-systems-institut-de-ciencies-fotoniques-icfo",
+   "titulo": "1 plaça de Neurophotonics and Mechanical Systems Biology Group: Project Research Engineer position in Genetic Systems",
+   "ens": "Institut de Ciències Fotòniques (ICFO)",
+   "referencia": "20261210O76",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645278,
+   "url": "https://cido.diba.cat/oposicions/22645278/1-placa-dinvestigador-novell-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça d'Investigador novell",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261210O58",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22647616,
+   "url": "https://cido.diba.cat/oposicions/22647616/1-placa-de-tecnic-de-recerca-al-grup-de-recerca-sindromes-dinestabilitat-genomica-i-reparacio-de-ladn-institut-de-recerca-de-lhospital-de-la-santa-creu-i-sant-pau",
+   "titulo": "1 plaça de Tècnic de recerca al grup de recerca Síndromes d'Inestabilitat Genòmica i Reparació de l'ADN",
+   "ens": "Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau",
+   "referencia": "20261210O106",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645794,
+   "url": "https://cido.diba.cat/oposicions/22645794/1-placa-de-microbiologist-for-the-tuberculosis-laboratory-at-the-manhica-health-research-centre-cism-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Microbiologist for the Tuberculosis Laboratory at the Manhiça Health Research Centre (CISM)",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261210O81",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645004,
+   "url": "https://cido.diba.cat/oposicions/22645004/1-placa-de-specialist-technician-nutrition-and-cancer-research-group-european-funded-dynamicity-project-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Specialist Technician - Nutrition and Cancer Research Group (European-Funded Dynamicity Project)",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261210O53",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645534,
+   "url": "https://cido.diba.cat/oposicions/22645534/1-placa-de-tecnic-de-bioinformatica-badalona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Tècnic de bioinformàtica (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261210O70",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645638,
+   "url": "https://cido.diba.cat/oposicions/22645638/1-placa-de-tecnic-de-recerca-del-cmib-badalona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Tècnic de recerca del CMIB (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261210O73",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645583,
+   "url": "https://cido.diba.cat/oposicions/22645583/1-plaaa-de-veterinari-de-larea-de-biocontencia-i-bioseguretat-cmcib-badalona-institut-dinvestigacia-en-ciancies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Veterinari de l'Àrea de Biocontenció i Bioseguretat - CMCIB (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261210O71",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645703,
+   "url": "https://cido.diba.cat/oposicions/22645703/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-al-departament-de-ciencia-animal-i-dels-aliments-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Ciència Animal i dels Aliments",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261210O77",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645655,
+   "url": "https://cido.diba.cat/oposicions/22645655/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-al-departament-de-quimica-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Química",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261210O74",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645675,
+   "url": "https://cido.diba.cat/oposicions/22645675/1-placa-dinvestigador-postdoctoral-amb-destinacio-a-linstitut-de-neurociencies-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral amb destinació a l'Institut de Neurociències",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261210O75",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22645957,
+   "url": "https://cido.diba.cat/oposicions/22645957/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-de-biologia-i-de-ciencies-de-la-terra-departament-de-biologia-cellular-fisiologia-i-immunologia-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre de Biologia i de Ciències de la Terra - Departament de Biologia Cel·lular, Fisiologia i Immunologia",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O88",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646041,
+   "url": "https://cido.diba.cat/oposicions/22646041/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-de-fisica-i-de-quimica-departament-de-ciencia-de-materials-i-quimica-fisica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre de Física i de Química - Departament de Ciència de Materials i Química Física",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O92",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646103,
+   "url": "https://cido.diba.cat/oposicions/22646103/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-deconomia-i-empresa-departament-deconometria-estadistica-i-economia-aplicada-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre d'Economia i Empresa - Departament d'Econometria, Estadística i Economia Aplicada",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O94",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646147,
+   "url": "https://cido.diba.cat/oposicions/22646147/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-del-campus-mundet-departament-de-cognicio-desenvolupament-i-psicologia-de-leducacio-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre del Campus Mundet - Departament de Cognició, Desenvolupament i Psicologia de l'Educació",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O98",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646124,
+   "url": "https://cido.diba.cat/oposicions/22646124/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-del-campus-mundet-departament-de-cognicio-desenvolupament-i-psicologia-de-leducacio-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre del Campus Mundet - Departament de Cognició, Desenvolupament i Psicologia de l'Educació",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O96",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646198,
+   "url": "https://cido.diba.cat/oposicions/22646198/1-placa-de-tecnic-superior-a-ladministracio-de-centre-del-campus-mundet-departament-psicologia-social-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic superior a l'Administració de Centre del Campus Mundet - Departament Psicologia Social",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261210O100",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22646675,
+   "url": "https://cido.diba.cat/oposicions/22646675/1-placa-de-tecnic-de-serveis-audiovisuals-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça de Tècnic de serveis audiovisuals",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261210O105",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22588663,
+   "url": "https://cido.diba.cat/oposicions/22588663/12-places-dinvestigador-predoctoral-per-al-projecte-in2tic-curs-academic-2027-2028-universitat-oberta-de-catalunya-uoc",
+   "titulo": "12 places d'Investigador predoctoral per al projecte IN2TIC, curs acadèmic 2027-2028",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261130O36",
+   "publicada": "2026-12-10"
+  },
+  {
+   "id": 22635329,
+   "url": "https://cido.diba.cat/oposicions/22635329/1-placa-doficial-dhorts-comunitaris-i-verd-urba-ajuntament-de-sant-boi-de-llobregat-igualssom-srl",
+   "titulo": "1 plaça d'Oficial d'horts comunitaris i verd urbà",
+   "ens": "Ajuntament de Sant Boi de Llobregat - Igualssom, SRL",
+   "referencia": "20261209O106",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635164,
+   "url": "https://cido.diba.cat/oposicions/22635164/1-placa-de-tecnic-de-comunicacio-i-dinamitzacio-ajuntament-de-terrassa-funeraria-de-terrassa-sa",
+   "titulo": "1 plaça de Tècnic de comunicació i dinamització",
+   "ens": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "referencia": "20261209O100",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22629422,
+   "url": "https://cido.diba.cat/oposicions/22629422/1-plaaa-de-responsable-de-medicina-assistencial-area-metropolitana-de-barcelona-amb-transports-de-barcelona-sa",
+   "titulo": "1 plaça de Responsable de Medicina Assistencial",
+   "ens": "Àrea Metropolitana de Barcelona (AMB) - Transports de Barcelona, SA",
+   "referencia": "20261209O34",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633912,
+   "url": "https://cido.diba.cat/oposicions/22633912/2-places-dauxiliar-administratiu-consorci-corporacio-sanitaria-parc-tauli-de-sabadell",
+   "titulo": "2 places d'Auxiliar administratiu",
+   "ens": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "referencia": "20261209O72",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 21809890,
+   "url": "https://cido.diba.cat/oposicions/21809890/2-places-de-tecnic-mitja-de-promocio-economica-consorci-grup-daccio-local-noguera-segria-nord",
+   "titulo": "2 places de Tècnic mitjà de promoció econòmica",
+   "ens": "Consorci Grup d'Acció Local Noguera-Segrià Nord",
+   "referencia": "20260623O15",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635467,
+   "url": "https://cido.diba.cat/oposicions/22635467/1-placa-de-metge-especialista-en-laparell-digestiu-amb-especial-interes-en-malaltia-inflamatoria-intestinal-consorci-sanitari-de-lalt-penedes-i-garraf",
+   "titulo": "1 plaça de Metge especialista en l'aparell digestiu amb especial interès en malaltia inflamatòria intestinal",
+   "ens": "Consorci Sanitari de l'Alt Penedès i Garraf",
+   "referencia": "20261209O107",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635490,
+   "url": "https://cido.diba.cat/oposicions/22635490/1-placa-de-metge-especialista-en-laparell-digestiu-amb-formacio-i-experiencia-en-endoscopia-digestiva-avancada-consorci-sanitari-de-lalt-penedes-i-garraf",
+   "titulo": "1 plaça de Metge especialista en l'aparell digestiu, amb formació i experiència en endoscòpia digestiva avançada",
+   "ens": "Consorci Sanitari de l'Alt Penedès i Garraf",
+   "referencia": "20261209O108",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635790,
+   "url": "https://cido.diba.cat/oposicions/22635790/1-placa-dadjunt-a-cap-de-servei-de-medicina-intensiva-consorci-sanitari-de-terrassa",
+   "titulo": "1 plaça d'Adjunt a Cap de Servei de Medicina Intensiva",
+   "ens": "Consorci Sanitari de Terrassa",
+   "referencia": "20261209O111",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636358,
+   "url": "https://cido.diba.cat/oposicions/22636358/1-placa-de-lletrat-especialista-en-contractacio-publica-consorci-sanitari-de-terrassa",
+   "titulo": "1 plaça de Lletrat especialista en Contractació Pública",
+   "ens": "Consorci Sanitari de Terrassa",
+   "referencia": "20261209O118",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635867,
+   "url": "https://cido.diba.cat/oposicions/22635867/1-placa-de-tecnic-cgai-de-recursos-humans-rh-consorci-sanitari-de-terrassa",
+   "titulo": "1 plaça de Tècnic CGAI de Recursos Humans (RH)",
+   "ens": "Consorci Sanitari de Terrassa",
+   "referencia": "20261209O113",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635826,
+   "url": "https://cido.diba.cat/oposicions/22635826/1-placa-dinfermer-especialista-en-salut-mental-csma-consorci-sanitari-de-terrassa",
+   "titulo": "1 plaça d'Infermer especialista en Salut Mental (CSMA)",
+   "ens": "Consorci Sanitari de Terrassa",
+   "referencia": "20261209O112",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635269,
+   "url": "https://cido.diba.cat/oposicions/22635269/1-placa-de-suport-en-la-tramitacio-dexpedients-denergia-barcelona-empresa-de-transformacion-agraria-sa-sme-mp-tragsa",
+   "titulo": "1 plaça de Suport en la tramitació d'expedients d'energia (Barcelona)",
+   "ens": "Empresa de Transformación Agraria, SA, SME, MP (TRAGSA)",
+   "referencia": "20261209O104",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635750,
+   "url": "https://cido.diba.cat/oposicions/22635750/1-placa-dinvestigador-tecnic-de-projectes-per-a-la-recerca-govern-local-i-institucions-fundacio-carles-pi-i-sunyer-destudis-autonomics-i-locals",
+   "titulo": "1 plaça d'Investigador - Tècnic de projectes per a la recerca govern local i institucions",
+   "ens": "Fundació Carles Pi i Sunyer d'Estudis Autonòmics i Locals",
+   "referencia": "20261209O110",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22632883,
+   "url": "https://cido.diba.cat/oposicions/22632883/1-placa-dadministrative-assistant-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça d'Administrative Assistant",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261209O40",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635684,
+   "url": "https://cido.diba.cat/oposicions/22635684/1-placa-de-cap-de-relacions-humanes-i-socials-generalitat-de-catalunya-corporacio-catalana-de-mitjans-audiovisuals-sa-ccma",
+   "titulo": "1 plaça de Cap de Relacions Humanes i Socials",
+   "ens": "Generalitat de Catalunya - Corporació Catalana de Mitjans Audiovisuals, SA (CCMA)",
+   "referencia": "20261209O109",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22629706,
+   "url": "https://cido.diba.cat/oposicions/22629706/1-placa-de-cap-de-seccio-durologia-generalitat-de-catalunya-hospital-universitari-de-girona-doctor-josep-trueta",
+   "titulo": "1 plaça de Cap de secció d'urologia",
+   "ens": "Generalitat de Catalunya - Hospital Universitari de Girona Doctor Josep Trueta",
+   "referencia": "20261209O35",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635299,
+   "url": "https://cido.diba.cat/oposicions/22635299/1-placa-de-gerent-generalitat-de-catalunya-hospital-universitari-de-tarragona-joan-xxiii",
+   "titulo": "1 plaça de Gerent",
+   "ens": "Generalitat de Catalunya - Hospital Universitari de Tarragona Joan XXIII",
+   "referencia": "20261209O105",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634948,
+   "url": "https://cido.diba.cat/oposicions/22634948/1-placa-dadministratiu-al-servei-de-gestio-economica-i-administrativa-mollet-del-valles-generalitat-de-catalunya-institut-de-seguretat-publica-de-catalunya",
+   "titulo": "1 plaça d'Administratiu al Servei de Gestió Econòmica i Administrativa (Mollet del Vallès)",
+   "ens": "Generalitat de Catalunya - Institut de Seguretat Pública de Catalunya",
+   "referencia": "20261209O85",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635205,
+   "url": "https://cido.diba.cat/oposicions/22635205/1-placa-dadministratiu-la-rapita-generalitat-de-catalunya-ports-de-la-generalitat",
+   "titulo": "1 plaça d'Administratiu (La Ràpita)",
+   "ens": "Generalitat de Catalunya - Ports de la Generalitat",
+   "referencia": "20261209O102",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635235,
+   "url": "https://cido.diba.cat/oposicions/22635235/1-placa-dadministratiu-vilanova-i-la-geltru-generalitat-de-catalunya-ports-de-la-generalitat",
+   "titulo": "1 plaça d'Administratiu (Vilanova i la Geltrú)",
+   "ens": "Generalitat de Catalunya - Ports de la Generalitat",
+   "referencia": "20261209O103",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633480,
+   "url": "https://cido.diba.cat/oposicions/22633480/1-placa-dadministratiu-a-loficina-de-treball-de-figueres-generalitat-de-catalunya-servei-public-docupacio-de-catalunya-soc",
+   "titulo": "1 plaça d'Administratiu a l'Oficina de Treball de Figueres",
+   "ens": "Generalitat de Catalunya - Servei Públic d'Ocupació de Catalunya (SOC)",
+   "referencia": "20261209O68",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633461,
+   "url": "https://cido.diba.cat/oposicions/22633461/1-placa-de-tecnic-superior-al-centre-dinnovacio-i-formacio-ocupacional-de-les-franqueses-del-valles-generalitat-de-catalunya-servei-public-docupacio-de-catalunya-soc",
+   "titulo": "1 plaça de Tècnic superior al Centre d'Innovació i Formació Ocupacional de Les Franqueses del Vallès",
+   "ens": "Generalitat de Catalunya - Servei Públic d'Ocupació de Catalunya (SOC)",
+   "referencia": "20261209O67",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633193,
+   "url": "https://cido.diba.cat/oposicions/22633193/1-placa-de-junior-technician-at-the-biomedical-signal-processing-and-interpretation-biospin-research-group-institut-de-bioenginyeria-de-catalunya-ibec",
+   "titulo": "1 plaça de Junior Technician at the Biomedical Signal Processing and Interpretation (BIOSPIN) Research Group",
+   "ens": "Institut de Bioenginyeria de Catalunya (IBEC)",
+   "referencia": "20261209O47",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633209,
+   "url": "https://cido.diba.cat/oposicions/22633209/1-placa-de-postdoctoral-researcher-at-the-biosensors-for-bioengineering-research-group-institut-de-bioenginyeria-de-catalunya-ibec",
+   "titulo": "1 plaça de Postdoctoral Researcher at the Biosensors for Bioengineering Research Group",
+   "ens": "Institut de Bioenginyeria de Catalunya (IBEC)",
+   "referencia": "20261209O48",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633230,
+   "url": "https://cido.diba.cat/oposicions/22633230/1-placa-de-technician-at-the-biomedical-signal-processing-and-interpretation-biospin-research-group-institut-de-bioenginyeria-de-catalunya-ibec",
+   "titulo": "1 plaça de Technician at the Biomedical Signal Processing and Interpretation (BIOSPIN) Research Group",
+   "ens": "Institut de Bioenginyeria de Catalunya (IBEC)",
+   "referencia": "20261209O49",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633265,
+   "url": "https://cido.diba.cat/oposicions/22633265/1-placa-de-quantum-photonics-with-solids-and-atoms-group-post-doctoral-position-in-development-of-quantum-repeaters-institut-de-ciencies-fotoniques-icfo",
+   "titulo": "1 plaça de Quantum Photonics with Solids and Atoms Group: Post-doctoral position in Development of quantum repeaters",
+   "ens": "Institut de Ciències Fotòniques (ICFO)",
+   "referencia": "20261209O51",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633320,
+   "url": "https://cido.diba.cat/oposicions/22633320/1-placa-de-laboratory-technician-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Laboratory Technician",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261209O57",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633291,
+   "url": "https://cido.diba.cat/oposicions/22633291/1-placa-de-laboratory-technician-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Laboratory Technician",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261209O54",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634930,
+   "url": "https://cido.diba.cat/oposicions/22634930/1-placa-dac5a-infermer-dassajos-clinics-junior-institut-de-recerca-de-lhospital-de-la-santa-creu-i-sant-pau",
+   "titulo": "1 plaça d'AC5A - Infermer d'Assajos Clínics Júnior",
+   "ens": "Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau",
+   "referencia": "20261209O83",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633246,
+   "url": "https://cido.diba.cat/oposicions/22633246/1-placa-de-medical-doctor-antimalarial-drug-resistance-study-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Medical Doctor: Antimalarial Drug & Resistance Study",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261209O50",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22632972,
+   "url": "https://cido.diba.cat/oposicions/22632972/1-placa-de-clinical-reseach-assistant-for-the-department-of-internal-medicine-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Clinical Reseach Assistant for the Department of Internal Medicine",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261209O41",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22632999,
+   "url": "https://cido.diba.cat/oposicions/22632999/1-placa-de-postdoctoral-researcher-in-zebrafish-heart-regeneration-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de PostDoctoral Researcher in Zebrafish Heart Regeneration",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261209O43",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22632985,
+   "url": "https://cido.diba.cat/oposicions/22632985/1-placa-de-transformative-innovation-project-manager-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Transformative Innovation Project Manager",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261209O42",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633063,
+   "url": "https://cido.diba.cat/oposicions/22633063/1-placa-de-cientific-de-dades-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Científic de dades",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261209O45",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22633042,
+   "url": "https://cido.diba.cat/oposicions/22633042/1-placa-de-research-assistant-badalona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Research Assistant (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261209O44",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634800,
+   "url": "https://cido.diba.cat/oposicions/22634800/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-al-departament-de-psicologia-clinica-i-de-la-salut-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Psicologia Clínica i de la Salut",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261209O77",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634789,
+   "url": "https://cido.diba.cat/oposicions/22634789/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-al-departament-deconomia-i-historia-economica-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament d'Economia i Història Econòmica",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261209O76",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636620,
+   "url": "https://cido.diba.cat/oposicions/22636620/1-placa-de-tecnic-superior-de-suport-a-la-recerca-amb-destinacio-al-departament-denginyeria-quimica-biologica-i-ambiental-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament d'Enginyeria Química, Biològica i Ambiental",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261209O122",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635029,
+   "url": "https://cido.diba.cat/oposicions/22635029/1-placa-de-tecnic-de-grau-mitja-a-ladministracio-de-centre-de-fisica-i-de-quimica-institut-de-ciencies-del-cosmos-iccub-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic de grau mitjà a l'Administració de Centre de Física i de Química - Institut de Ciències del Cosmos (ICCUB)",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O92",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635100,
+   "url": "https://cido.diba.cat/oposicions/22635100/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-del-campus-clinic-departament-de-biomedicina-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre del Campus Clínic - Departament de Biomedicina",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O96",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22635063,
+   "url": "https://cido.diba.cat/oposicions/22635063/1-placa-de-tecnic-superior-a-ladministracio-de-centre-de-biologia-i-de-ciencies-de-la-terra-departament-de-genetica-microbiologia-i-estadistica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic superior a l'Administració de Centre de Biologia i de Ciències de la Terra - Departament de Genètica, Microbiologia i Estadística",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O94",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634951,
+   "url": "https://cido.diba.cat/oposicions/22634951/1-placa-de-tecnic-superior-a-ladministracio-de-centre-de-fisica-i-de-quimica-departament-denginyeria-quimica-i-quimica-analitica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic superior a l'Administració de Centre de Física i de Química - Departament d'Enginyeria Química i Química Analítica",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O86",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634982,
+   "url": "https://cido.diba.cat/oposicions/22634982/1-placa-de-tecnic-superior-a-ladministracio-de-centre-del-campus-mundet-departament-de-psicologia-clinica-i-psicobiologia-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic superior a l'Administració de Centre del Campus Mundet - Departament de Psicologia Clínica i Psicobiologia",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O87",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634991,
+   "url": "https://cido.diba.cat/oposicions/22634991/1-placa-de-tecnic-superior-a-ladministracio-de-centre-del-campus-mundet-departament-de-psicologia-clinica-i-psicobiologia-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic superior a l'Administració de Centre del Campus Mundet - Departament de Psicologia Clínica i Psicobiologia",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261209O88",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634777,
+   "url": "https://cido.diba.cat/oposicions/22634777/1-placa-de-tecnic-especialitzat-a-linstitut-de-quimica-computacional-i-catalisi-universitat-de-girona-udg",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Institut de Química Computacional i Catàlisi",
+   "ens": "Universitat de Girona (UdG)",
+   "referencia": "20261209O75",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634611,
+   "url": "https://cido.diba.cat/oposicions/22634611/1-placa-de-tecnic-especialitzat-a-linstitut-de-recerca-sobre-qualitat-de-vida-universitat-de-girona-udg",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Institut de Recerca sobre Qualitat de Vida",
+   "ens": "Universitat de Girona (UdG)",
+   "referencia": "20261209O73",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22634745,
+   "url": "https://cido.diba.cat/oposicions/22634745/1-placa-de-tecnic-superior-al-departament-dinformatica-matematica-aplicada-i-estadistica-universitat-de-girona-udg",
+   "titulo": "1 plaça de Tècnic superior al Departament d'Informàtica, Matemàtica Aplicada i Estadística",
+   "ens": "Universitat de Girona (UdG)",
+   "referencia": "20261209O74",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636533,
+   "url": "https://cido.diba.cat/oposicions/22636533/1-placa-dinvestigador-amb-experiencia-per-al-projecte-encasa-del-grup-de-recerca-carenet-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça d'Investigador amb experiència per al projecte ENCASA del grup de recerca CareNet",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261209O121",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636213,
+   "url": "https://cido.diba.cat/oposicions/22636213/1-placa-dinvestigador-al-departament-de-ciencia-i-enginyeria-de-materials-30277020001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador al Departament de Ciència i Enginyeria de Materials (30277020001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261209O117",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636117,
+   "url": "https://cido.diba.cat/oposicions/22636117/1-placa-dinvestigador-al-departament-de-fisica-30277480003-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador al Departament de Física (30277480003)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261209O116",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636067,
+   "url": "https://cido.diba.cat/oposicions/22636067/1-placa-dinvestigador-al-departament-denginyeria-civil-i-ambiental-30277510004-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador al Departament d'Enginyeria Civil i Ambiental (30277510004)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261209O114",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22636088,
+   "url": "https://cido.diba.cat/oposicions/22636088/1-placa-dinvestigador-al-laboratori-denginyeria-maritima-10279090001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça d'Investigador al Laboratori d'Enginyeria Marítima (10279090001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261209O115",
+   "publicada": "2026-12-09"
+  },
+  {
+   "id": 22632945,
+   "url": "https://cido.diba.cat/oposicions/22632945/1-placa-de-systems-engineer-institut-de-fisica-daltes-energies-ifae",
+   "titulo": "1 plaça de Systems Engineer",
+   "ens": "Institut de Física d'Altes Energies (IFAE)",
+   "referencia": "20261208O1",
+   "publicada": "2026-12-08"
+  },
+  {
+   "id": 22619825,
+   "url": "https://cido.diba.cat/oposicions/22619825/1-placa-de-tecnic-de-persones-i-organitzacio-ajuntament-de-barcelona-informacio-i-comunicacio-de-barcelona-sa",
+   "titulo": "1 plaça de Tècnic de persones i organització",
+   "ens": "Ajuntament de Barcelona - Informació i Comunicació de Barcelona, SA",
+   "referencia": "20261207O2",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22625636,
+   "url": "https://cido.diba.cat/oposicions/22625636/1-placa-de-gestor-de-projectes-per-al-programa-2026-2029-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça de Gestor de projectes per al programa 2026-2029",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261207O34",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22625601,
+   "url": "https://cido.diba.cat/oposicions/22625601/1-placa-de-responsable-tecnic-de-nomines-per-al-contracte-programa-2026-2029-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça de Responsable tècnic de nòmines per al contracte programa 2026-2029",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261207O33",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22625536,
+   "url": "https://cido.diba.cat/oposicions/22625536/1-placa-de-technician-position-for-the-projects-nemor-and-sure-future-consorci-del-centre-de-recerca-ecologica-i-aplicacions-forestals-creaf",
+   "titulo": "1 plaça de Technician position for the Projects NEMOR and SURE FUTURE",
+   "ens": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "referencia": "20261207O32",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22621529,
+   "url": "https://cido.diba.cat/oposicions/22621529/1-placa-de-director-de-linstitut-destudis-secundaris-i-artistics-conservatori-professional-de-dansa-iesa-cpd-diputacio-de-barcelona-institut-del-teatre",
+   "titulo": "1 plaça de Director de l'Institut d'Estudis Secundaris i Artístics - Conservatori Professional de Dansa (IESA-CPD)",
+   "ens": "Diputació de Barcelona - Institut del Teatre",
+   "referencia": "20260407O218",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 21360032,
+   "url": "https://cido.diba.cat/oposicions/21360032/1-placa-de-director-del-conservatori-superior-de-dansa-csd-diputacio-de-barcelona-institut-del-teatre",
+   "titulo": "1 plaça de Director del Conservatori Superior de Dansa (CSD)",
+   "ens": "Diputació de Barcelona - Institut del Teatre",
+   "referencia": "20260407O16",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22633491,
+   "url": "https://cido.diba.cat/oposicions/22633491/1-placa-de-tecnic-ajudant-de-projectes-de-carreteres-lleida-catalunya-empresa-de-transformacion-agraria-sa-sme-mp-tragsa",
+   "titulo": "1 plaça de Tècnic ajudant de projectes de carreteres (Lleida, Catalunya)",
+   "ens": "Empresa de Transformación Agraria, SA, SME, MP (TRAGSA)",
+   "referencia": "20261205O4",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22629745,
+   "url": "https://cido.diba.cat/oposicions/22629745/1-plaaa-doficial-1a-de-larea-de-recursos-genatics-forestals-sant-feliu-de-buixalleu-forestal-catalana-sa",
+   "titulo": "1 plaça d'Oficial 1a de l'Àrea de Recursos Genètics Forestals (Sant Feliu de Buixalleu)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261207O50",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22629748,
+   "url": "https://cido.diba.cat/oposicions/22629748/1-plaaa-doficial-1a-de-larea-de-recursos-genatics-forestals-tremp-forestal-catalana-sa",
+   "titulo": "1 plaça d'Oficial 1a de l'Àrea de Recursos Genètics Forestals (Tremp)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261207O51",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627400,
+   "url": "https://cido.diba.cat/oposicions/22627400/1-placa-de-clinical-researcher-hepatobiliary-and-pancreatic-surgery-hbp-and-liver-transplantation-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Clinical Researcher (Hepatobiliary and Pancreatic Surgery (HBP) and Liver Transplantation)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261207O45",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627372,
+   "url": "https://cido.diba.cat/oposicions/22627372/1-placa-de-data-manager-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Data Manager",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261207O44",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627092,
+   "url": "https://cido.diba.cat/oposicions/22627092/1-placa-dadministratiu-al-servei-de-gestio-economica-i-administrativa-mollet-del-valles-generalitat-de-catalunya-institut-de-seguretat-publica-de-catalunya",
+   "titulo": "1 plaça d'Administratiu al Servei de Gestió Econòmica i Administrativa (Mollet del Vallès)",
+   "ens": "Generalitat de Catalunya - Institut de Seguretat Pública de Catalunya",
+   "referencia": "20261204O67",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627038,
+   "url": "https://cido.diba.cat/oposicions/22627038/1-placa-dauxiliar-administratiu-a-la-subdireccio-general-destudis-universitaris-recerca-i-desenvolupament-mollet-del-valles-generalitat-de-catalunya-institut-de-seguretat-publica-de-catalunya",
+   "titulo": "1 plaça d'Auxiliar administratiu a la Subdirecció General d'Estudis Universitaris, Recerca i Desenvolupament (Mollet del Vallès)",
+   "ens": "Generalitat de Catalunya - Institut de Seguretat Pública de Catalunya",
+   "referencia": "20261204O66",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627143,
+   "url": "https://cido.diba.cat/oposicions/22627143/1-placa-de-tecnic-superior-a-lescola-de-bombers-proteccio-civil-i-agents-rurals-de-catalunya-mollet-del-valles-generalitat-de-catalunya-institut-de-seguretat-publica-de-catalunya",
+   "titulo": "1 plaça de Tècnic superior a l'Escola de Bombers, Protecció Civil i Agents Rurals de Catalunya (Mollet del Vallès)",
+   "ens": "Generalitat de Catalunya - Institut de Seguretat Pública de Catalunya",
+   "referencia": "20261204O70",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627128,
+   "url": "https://cido.diba.cat/oposicions/22627128/1-placa-de-tecnic-superior-al-servei-de-gestio-economica-mollet-del-valles-generalitat-de-catalunya-institut-de-seguretat-publica-de-catalunya",
+   "titulo": "1 plaça de Tècnic superior al Servei de Gestió Econòmica (Mollet del Vallès)",
+   "ens": "Generalitat de Catalunya - Institut de Seguretat Pública de Catalunya",
+   "referencia": "20261204O69",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22628736,
+   "url": "https://cido.diba.cat/oposicions/22628736/1-placa-de-tecnic-administratiu-contractacio-i-compres-generalitat-de-catalunya-museu-nacional-dart-de-catalunya-mnac",
+   "titulo": "1 plaça de Tècnic administratiu - contractació i compres",
+   "ens": "Generalitat de Catalunya - Museu Nacional d'Art de Catalunya (MNAC)",
+   "referencia": "20261207O47",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22628733,
+   "url": "https://cido.diba.cat/oposicions/22628733/1-placa-de-tecnic-de-gestio-contractacio-i-compres-generalitat-de-catalunya-museu-nacional-dart-de-catalunya-mnac",
+   "titulo": "1 plaça de Tècnic de gestió - contractació i compres",
+   "ens": "Generalitat de Catalunya - Museu Nacional d'Art de Catalunya (MNAC)",
+   "referencia": "20261207O46",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22633483,
+   "url": "https://cido.diba.cat/oposicions/22633483/1-placa-despecialista-a-linstitut-despecialitats-mediques-i-quirurgiques-icemeq-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça d'Especialista a l'Institut d'Especialitats Mèdiques i Quirúrgiques (ICEMEQ)",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261207O77",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22626375,
+   "url": "https://cido.diba.cat/oposicions/22626375/1-placa-de-tecnic-de-suport-directe-a-la-recerca-per-al-laboratori-de-microscopia-institut-catala-de-paleoecologia-humana-i-evolucio-social",
+   "titulo": "1 plaça de Tècnic de suport directe a la recerca per al laboratori de Microscòpia",
+   "ens": "Institut Català de Paleoecologia Humana i Evolució Social",
+   "referencia": "20261207O35",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22626776,
+   "url": "https://cido.diba.cat/oposicions/22626776/1-placa-de-photon-harvesting-in-plants-and-biomolecules-group-post-doctoral-position-in-ultrafast-multipulse-spectroscopy-institut-de-ciencies-fotoniques-icfo",
+   "titulo": "1 plaça de Photon Harvesting in Plants and Biomolecules Group: Post-doctoral position in ultrafast multipulse spectroscopy",
+   "ens": "Institut de Ciències Fotòniques (ICFO)",
+   "referencia": "20261207O36",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22626884,
+   "url": "https://cido.diba.cat/oposicions/22626884/1-placa-de-lab-manager-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Lab Manager",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261207O37",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22626954,
+   "url": "https://cido.diba.cat/oposicions/22626954/1-placa-de-gis-technician-severo-ochoa-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de GIS technician Severo Ochoa",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261207O38",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22626975,
+   "url": "https://cido.diba.cat/oposicions/22626975/1-placa-de-postdoc-severo-ochoa-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Postdoc Severo Ochoa",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261207O39",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627062,
+   "url": "https://cido.diba.cat/oposicions/22627062/3-places-de-phd-opportunities-pif2026-predoctoral-fellowships-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencia-de-materials-de-barcelona-icmab",
+   "titulo": "3 places de PhD Opportunities - PIF2026 Predoctoral Fellowships",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciència de Materials de Barcelona (ICMAB)",
+   "referencia": "20261207O40",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 21113894,
+   "url": "https://cido.diba.cat/oposicions/21113894/1-placa-de-personal-de-suport-i-atencio-patronat-de-turisme-costa-brava-girona-sa",
+   "titulo": "1 plaça de Personal de suport i atenció",
+   "ens": "Patronat de Turisme Costa Brava-Girona, SA",
+   "referencia": "20260219O1",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22633549,
+   "url": "https://cido.diba.cat/oposicions/22633549/1-placa-dinvestigador-postdoctoral-a-linstitut-de-ciencia-i-tecnologia-ambientals-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral a l'Institut de Ciència i Tecnologia Ambientals",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261207O78",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22636241,
+   "url": "https://cido.diba.cat/oposicions/22636241/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-deconomia-i-empresa-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre d'Economia i Empresa",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261207O80",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22628964,
+   "url": "https://cido.diba.cat/oposicions/22628964/1-placa-de-tecnic-de-serveis-datencio-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça de Tècnic de serveis d'atenció",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261204O126",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22627251,
+   "url": "https://cido.diba.cat/oposicions/22627251/1-placa-de-junior-project-manager-departament-de-ciencies-politiques-i-socials-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de Junior Project Manager - Departament de Ciències Polítiques i Socials",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261207O43",
+   "publicada": "2026-12-07"
+  },
+  {
+   "id": 22633385,
+   "url": "https://cido.diba.cat/oposicions/22633385/1-placa-de-redactor-de-projectes-de-carreteres-lleida-catalunya-empresa-de-transformacion-agraria-sa-sme-mp-tragsa",
+   "titulo": "1 plaça de Redactor de projectes de carreteres (Lleida, Catalunya)",
+   "ens": "Empresa de Transformación Agraria, SA, SME, MP (TRAGSA)",
+   "referencia": "20261205O2",
+   "publicada": "2026-12-05"
+  },
+  {
+   "id": 22633431,
+   "url": "https://cido.diba.cat/oposicions/22633431/1-placa-dinfermer-de-salut-mental-especialista-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça d'Infermer de Salut Mental - Especialista",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261205O3",
+   "publicada": "2026-12-05"
+  },
+  {
+   "id": 22613264,
+   "url": "https://cido.diba.cat/oposicions/22613264/1-placa-de-monitor-cosmoludic-2026-2027-ajuntament-de-balaguer-institut-municipal-de-progres-i-cultura",
+   "titulo": "1 plaça de Monitor (Cosmolúdic 2026-2027)",
+   "ens": "Ajuntament de Balaguer - Institut Municipal de Progrés i Cultura",
+   "referencia": "20261204O15",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22605085,
+   "url": "https://cido.diba.cat/oposicions/22605085/1-placa-de-tecnic-deducacio-infantil-tei-per-a-les-llars-dinfants-municipals-ajuntament-de-cambrils-infraestructures-i-gestio-de-sol-ingesol",
+   "titulo": "1 plaça de Tècnic d'educació infantil (TEI) per a les llars d'infants municipals",
+   "ens": "Ajuntament de Cambrils - Infraestructures i Gestió de Sòl (INGESOL)",
+   "referencia": "20261203O21",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627497,
+   "url": "https://cido.diba.cat/oposicions/22627497/1-placa-de-funerari-polivalent-de-recollides-ajuntament-de-terrassa-funeraria-de-terrassa-sa",
+   "titulo": "1 plaça de Funerari polivalent de recollides",
+   "ens": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "referencia": "20261204O81",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627529,
+   "url": "https://cido.diba.cat/oposicions/22627529/2-places-dauxiliar-de-recepcio-de-tanatoris-ajuntament-de-terrassa-funeraria-de-terrassa-sa",
+   "titulo": "2 places d'Auxiliar de recepció de Tanatoris",
+   "ens": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "referencia": "20261204O83",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22538776,
+   "url": "https://cido.diba.cat/oposicions/22538776/1-placa-de-director-de-lescola-municipal-de-musica-i-del-conservatori-professional-de-musica-ajuntament-de-vila-seca-patronat-municipal-de-musica",
+   "titulo": "1 plaça de Director de l'Escola municipal de Música i del Conservatori professional de Música",
+   "ens": "Ajuntament de Vila-seca - Patronat Municipal de Música",
+   "referencia": "20261123O15",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625963,
+   "url": "https://cido.diba.cat/oposicions/22625963/1-placa-de-tecnic-de-gestio-i-suport-a-la-recerca-ecofun-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça de Tècnic de gestió i suport a la recerca ECOFUN",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261204O40",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626003,
+   "url": "https://cido.diba.cat/oposicions/22626003/1-placa-de-tecnic-de-suport-a-la-recerca-ecofun-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça de Tècnic de suport a la recerca ECOFUN",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261204O41",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625927,
+   "url": "https://cido.diba.cat/oposicions/22625927/1-placa-dindependent-research-fellow-at-the-barcelona-collaboratorium-for-modelling-and-predictive-biology-centre-de-regulacio-genomica-crg",
+   "titulo": "1 plaça d'Independent Research Fellow at the Barcelona Collaboratorium for Modelling and Predictive Biology",
+   "ens": "Centre de Regulació Genòmica (CRG)",
+   "referencia": "20261204O38",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627865,
+   "url": "https://cido.diba.cat/oposicions/22627865/1-placa-de-metge-especialista-en-neurologia-consorci-corporacio-sanitaria-parc-tauli-de-sabadell",
+   "titulo": "1 plaça de Metge especialista en neurologia",
+   "ens": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "referencia": "20261204O97",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22612774,
+   "url": "https://cido.diba.cat/oposicions/22612774/2-places-dinvestigador-associat-consorci-institut-de-ciencies-politiques-i-socials",
+   "titulo": "2 places d'Investigador associat",
+   "ens": "Consorci Institut de Ciències Polítiques i Socials",
+   "referencia": "20261204O11",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22617695,
+   "url": "https://cido.diba.cat/oposicions/22617695/1-placa-de-tecnic-superior-en-enginyeria-de-la-direccio-de-gestio-consorci-mar-parc-de-salut-de-barcelona",
+   "titulo": "1 plaça de Tècnic superior en enginyeria de la Direcció de Gestió",
+   "ens": "Consorci Mar Parc de Salut de Barcelona",
+   "referencia": "20261204O19",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627100,
+   "url": "https://cido.diba.cat/oposicions/22627100/1-placa-de-teacher-training-officer-absence-cover-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Teacher Training Officer (Absence Cover) (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261204O68",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627365,
+   "url": "https://cido.diba.cat/oposicions/22627365/1-placa-de-research-technician-cardio-lab-malalties-cardiovasculars-am-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Research Technician (Cardio-Lab /Malalties Cardiovasculars-am)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261204O78",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22624278,
+   "url": "https://cido.diba.cat/oposicions/22624278/1-placa-de-data-scientist-fundacio-institut-dinvestigacio-i-innovacio-parc-tauli-i3pt",
+   "titulo": "1 plaça de Data Scientist",
+   "ens": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "referencia": "20261204O21",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22624438,
+   "url": "https://cido.diba.cat/oposicions/22624438/1-placa-de-monitor-i-gestor-destudis-clinics-fundacio-institut-dinvestigacio-i-innovacio-parc-tauli-i3pt",
+   "titulo": "1 plaça de Monitor i gestor d'estudis clínics",
+   "ens": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "referencia": "20261204O22",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22624458,
+   "url": "https://cido.diba.cat/oposicions/22624458/1-placa-de-project-manager-destudis-clinics-fundacio-institut-dinvestigacio-i-innovacio-parc-tauli-i3pt",
+   "titulo": "1 plaça de Project Manager d'estudis clínics",
+   "ens": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "referencia": "20261204O23",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627439,
+   "url": "https://cido.diba.cat/oposicions/22627439/1-placa-de-professor-associat-fundacio-rego",
+   "titulo": "1 plaça de Professor associat",
+   "ens": "Fundació Rego",
+   "referencia": "20261204O79",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626342,
+   "url": "https://cido.diba.cat/oposicions/22626342/1-placa-dauxiliar-de-suport-a-la-transferencia-i-investigacio-del-projecte-multiplexed-smart-patch-for-female-hormone-monitoring-fundacio-universitat-rovira-i-virgili-fundacio-urv",
+   "titulo": "1 plaça d'Auxiliar de suport a la transferència i investigació del Projecte Multiplexed Smart Patch for Female Hormone Monitoring",
+   "ens": "Fundació Universitat Rovira i Virgili (Fundació URV)",
+   "referencia": "20261204O49",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629101,
+   "url": "https://cido.diba.cat/oposicions/22629101/1-placa-dauxiliar-de-suport-a-la-transferencia-i-investigacio-multiplexed-smart-patch-for-female-monitoring-fundacio-universitat-rovira-i-virgili-fundacio-urv",
+   "titulo": "1 plaça d'Auxiliar de suport a la transferència i investigació (Multiplexed smart patch for female monitoring)",
+   "ens": "Fundació Universitat Rovira i Virgili (Fundació URV)",
+   "referencia": "20261204O128",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626360,
+   "url": "https://cido.diba.cat/oposicions/22626360/1-placa-de-tecnic-mitja-de-suport-a-la-transferencia-a-la-unitat-de-micologia-i-microbiologia-ambiental-fundacio-universitat-rovira-i-virgili-fundacio-urv",
+   "titulo": "1 plaça de Tècnic mitjà de suport a la transferència a la Unitat de Micologia i Microbiologia Ambiental",
+   "ens": "Fundació Universitat Rovira i Virgili (Fundació URV)",
+   "referencia": "20261204O50",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22614012,
+   "url": "https://cido.diba.cat/oposicions/22614012/1-placa-de-tecnic-economicofinancer-funecamp-serveis-funeraris-municipals-sa",
+   "titulo": "1 plaça de Tècnic Economicofinancer",
+   "ens": "Funecamp Serveis Funeraris Municipals, SA",
+   "referencia": "20261204O17",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625958,
+   "url": "https://cido.diba.cat/oposicions/22625958/1-placa-de-tecnic-superior-del-departament-de-produccio-i-tallers-barcelona-generalitat-de-catalunya-centre-diniciatives-per-a-la-reinsercio-cire",
+   "titulo": "1 plaça de Tècnic superior del Departament de Producció i Tallers (Barcelona)",
+   "ens": "Generalitat de Catalunya - Centre d'Iniciatives per a la Reinserció (CIRE)",
+   "referencia": "20261204O39",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628129,
+   "url": "https://cido.diba.cat/oposicions/22628129/1-placa-de-responsable-doperacio-centralitzada-sant-joan-despi-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça de Responsable d'operació centralitzada (Sant Joan Despí)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O106",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628108,
+   "url": "https://cido.diba.cat/oposicions/22628108/1-placa-de-tecnic-dautomatitzacio-i-de-programacio-sant-joan-despi-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça de Tècnic d'automatització i de programació (Sant Joan Despí)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O105",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628155,
+   "url": "https://cido.diba.cat/oposicions/22628155/1-placa-de-tecnic-de-bim-i-dinformacio-tecnica-sant-joan-despi-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça de Tècnic de BIM i d'informació tècnica (Sant Joan Despí)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O107",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628236,
+   "url": "https://cido.diba.cat/oposicions/22628236/1-placa-de-tecnic-de-laboratori-etap-llobregat-cardedeu-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça de Tècnic de laboratori ETAP Llobregat (Cardedeu)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O111",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628175,
+   "url": "https://cido.diba.cat/oposicions/22628175/1-placa-dencarregat-general-especialitat-en-cabalimetres-i-equips-rotatius-cardedeu-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça d'Encarregat general - Especialitat en Cabalímetres i equips rotatius (Cardedeu)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O108",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628204,
+   "url": "https://cido.diba.cat/oposicions/22628204/1-placa-doficial-etap-terrassa-abrera-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça d'Oficial ETAP Terrassa (Abrera)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O110",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628319,
+   "url": "https://cido.diba.cat/oposicions/22628319/1-placa-doficial-itam-llobregat-el-prat-de-llobregat-generalitat-de-catalunya-ens-dabastament-daigua-ter-llobregat-atl",
+   "titulo": "1 plaça d'Oficial ITAM Llobregat (El Prat de Llobregat)",
+   "ens": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "referencia": "20261204O112",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627706,
+   "url": "https://cido.diba.cat/oposicions/22627706/1-placa-dadministratiu-barcelona-generalitat-de-catalunya-escola-dadministracio-publica-de-catalunya-eapc",
+   "titulo": "1 plaça d'Administratiu (Barcelona)",
+   "ens": "Generalitat de Catalunya - Escola d'Administració Pública de Catalunya (EAPC)",
+   "referencia": "20261204O90",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627016,
+   "url": "https://cido.diba.cat/oposicions/22627016/1-placa-de-tecnic-superior-barcelona-generalitat-de-catalunya-institut-catala-de-les-dones-icd",
+   "titulo": "1 plaça de Tècnic superior (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català de les Dones (ICD)",
+   "referencia": "20261204O65",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626799,
+   "url": "https://cido.diba.cat/oposicions/22626799/1-plaaa-de-personal-de-larea-destadastiques-demografiques-i-socials-barcelona-generalitat-de-catalunya-institut-destadastica-de-catalunya-idescat",
+   "titulo": "1 plaça de Personal de l'Àrea d'estadístiques demogràfiques i socials (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut d'Estadística de Catalunya (Idescat)",
+   "referencia": "20261204O56",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628100,
+   "url": "https://cido.diba.cat/oposicions/22628100/1-placa-de-r2-ici25-isciii-al-grup-dimmunoterapia-cellular-i-terapia-genica-hospital-de-la-santa-creu-i-sant-pau",
+   "titulo": "1 plaça de R2 ICI25 ISCIII al Grup d'Immunoteràpia Cel·lular i Teràpia Gènica",
+   "ens": "Hospital de la Santa Creu i Sant Pau",
+   "referencia": "20261204O104",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626740,
+   "url": "https://cido.diba.cat/oposicions/22626740/1-placa-danalista-1-especialitat-analisi-mixta-barcelona-institut-catala-davaluacio-de-politiques-publiques-ivalua",
+   "titulo": "1 plaça d'Analista 1 - Especialitat anàlisi mixta (Barcelona)",
+   "ens": "Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)",
+   "referencia": "20261204O53",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626751,
+   "url": "https://cido.diba.cat/oposicions/22626751/1-placa-danalista-2-especialitat-analisi-qualitativa-barcelona-institut-catala-davaluacio-de-politiques-publiques-ivalua",
+   "titulo": "1 plaça d'Analista 2 - Especialitat anàlisi qualitativa (Barcelona)",
+   "ens": "Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)",
+   "referencia": "20261204O55",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626746,
+   "url": "https://cido.diba.cat/oposicions/22626746/1-placa-de-cap-de-labor-affairs-institut-de-ciencies-fotoniques-icfo",
+   "titulo": "1 plaça de Cap de Labor Affairs",
+   "ens": "Institut de Ciències Fotòniques (ICFO)",
+   "referencia": "20261204O54",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625652,
+   "url": "https://cido.diba.cat/oposicions/22625652/1-placa-de-data-entry-neurologic-diseases-and-neurogenetics-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Data Entry - Neurologic diseases and neurogenetics",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O27",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625873,
+   "url": "https://cido.diba.cat/oposicions/22625873/1-placa-de-data-entry-usrc-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Data Entry USRC",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O36",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625668,
+   "url": "https://cido.diba.cat/oposicions/22625668/1-placa-de-fish-facility-maternity-leave-cover-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Fish Facility (Maternity Leave Cover)",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O28",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625824,
+   "url": "https://cido.diba.cat/oposicions/22625824/1-placa-de-medical-research-fellow-in-hepato-biliary-diseases-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Medical research fellow in hepato-biliary diseases",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O35",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625791,
+   "url": "https://cido.diba.cat/oposicions/22625791/1-placa-de-postdoctoral-researcher-in-translational-cardiology-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Postdoctoral Researcher in Translational Cardiology",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O34",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625885,
+   "url": "https://cido.diba.cat/oposicions/22625885/1-placa-de-predoctoral-researcher-stem-cell-aging-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Predoctoral Researcher - Stem Cell Aging group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O37",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625771,
+   "url": "https://cido.diba.cat/oposicions/22625771/1-placa-de-predoctoral-researcher-translational-imaging-biomarkers-group-of-bellvitge-tribio-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Predoctoral researcher - Translational Imaging Biomarkers Group of Bellvitge (TRIBIO)",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O33",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625726,
+   "url": "https://cido.diba.cat/oposicions/22625726/1-placa-de-research-technician-experimental-nephrology-unit-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Research Technician - Experimental Nephrology Unit",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O31",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625673,
+   "url": "https://cido.diba.cat/oposicions/22625673/1-placa-de-research-technician-pancreatic-cancer-lab-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Research Technician - Pancreatic Cancer Lab",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O29",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625744,
+   "url": "https://cido.diba.cat/oposicions/22625744/1-placa-de-specialist-technician-neurological-diseases-and-neurogenetics-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Specialist Technician - Neurological Diseases and Neurogenetics Group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O32",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22625699,
+   "url": "https://cido.diba.cat/oposicions/22625699/1-placa-de-specialist-technician-neurological-diseases-and-neurogenetics-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Specialist Technician - Neurological Diseases and Neurogenetics Group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261204O30",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626432,
+   "url": "https://cido.diba.cat/oposicions/22626432/1-placa-despecialista-en-gestio-de-loteries-a-la-direccio-comercial-i-doperacions-barcelona-loteries-de-catalunya-sau",
+   "titulo": "1 plaça d'Especialista en gestió de loteries a la Direcció Comercial i d'Operacions (Barcelona)",
+   "ens": "Loteries de Catalunya, SAU",
+   "referencia": "20261204O52",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626050,
+   "url": "https://cido.diba.cat/oposicions/22626050/1-placa-de-ml-engineerresearcher-for-earth-observation-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça de ML engineer/Researcher for Earth Observation",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261204O42",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22626209,
+   "url": "https://cido.diba.cat/oposicions/22626209/1-placa-de-phd-position-in-cosmology-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-espacials-ice",
+   "titulo": "1 plaça de PhD position in Cosmology",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències Espacials (ICE)",
+   "referencia": "20261204O46",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629894,
+   "url": "https://cido.diba.cat/oposicions/22629894/1-placa-dinvestigador-postdoctoral-al-departament-de-prehistoria-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Prehistòria",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261204O136",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629903,
+   "url": "https://cido.diba.cat/oposicions/22629903/1-placa-dinvestigador-postdoctoral-al-departament-denginyeria-quimica-biologica-i-ambiental-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament d'Enginyeria Química, Biològica i Ambiental",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261204O137",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629350,
+   "url": "https://cido.diba.cat/oposicions/22629350/1-placa-de-tecnic-de-grau-mitja-dinfraestructures-a-ladministracio-de-centre-de-fisica-i-de-quimica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic de grau mitjà d'infraestructures a l'Administració de Centre de Física i de Química",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261204O129",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629599,
+   "url": "https://cido.diba.cat/oposicions/22629599/1-placa-dinvestigador-postdoctoral-al-departament-de-ciencia-de-materials-i-quimica-fisica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Ciència de Materials i Química Física",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261204O131",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629679,
+   "url": "https://cido.diba.cat/oposicions/22629679/1-placa-dinvestigador-postdoctoral-al-departament-de-fisica-de-la-materia-condensada-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Física de la Matèria Condensada",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261204O132",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629383,
+   "url": "https://cido.diba.cat/oposicions/22629383/1-placa-dinvestigador-postdoctoral-al-departament-de-genetica-microbiologia-i-estadistica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Genètica, Microbiologia i Estadística",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261204O130",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628030,
+   "url": "https://cido.diba.cat/oposicions/22628030/1-placa-dinvestigador-postdoctoral-al-departament-de-genetica-microbiologia-i-estadistica-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Genètica, Microbiologia i Estadística",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261204O102",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22629774,
+   "url": "https://cido.diba.cat/oposicions/22629774/1-placa-dinvestigador-postdoctoral-al-departament-de-ciencia-i-enginyeria-forestal-i-agricola-universitat-de-lleida-udl",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Ciència i Enginyeria Forestal i Agrícola",
+   "ens": "Universitat de Lleida (UdL)",
+   "referencia": "20261204O133",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628855,
+   "url": "https://cido.diba.cat/oposicions/22628855/1-placa-dagent-comercial-telefonic-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça d'Agent comercial telefònic",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261204O124",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628843,
+   "url": "https://cido.diba.cat/oposicions/22628843/1-placa-dassessor-telefonic-de-matriculacio-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça d'Assessor telefònic de matriculació",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261204O123",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627739,
+   "url": "https://cido.diba.cat/oposicions/22627739/1-placa-de-beques-predoctorals-en-els-programes-de-doctorat-interuniversitaris-curs-2027-2028-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça de Beques predoctorals en els programes de doctorat interuniversitaris, curs 2027-2028",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261204O92",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22624731,
+   "url": "https://cido.diba.cat/oposicions/22624731/1-placa-de-consultor-de-projectes-de-custom-programs-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça de Consultor de projectes de Custom Programs",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261204O24",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627546,
+   "url": "https://cido.diba.cat/oposicions/22627546/1-placa-de-technician-for-developing-autonomous-vehicles-30279150001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Technician for developing autonomous vehicles (30279150001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261204O85",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627519,
+   "url": "https://cido.diba.cat/oposicions/22627519/1-placa-de-technician-for-the-valorization-of-desalination-brines-30277130002-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Technician for the valorization of desalination brines (30277130002)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261204O82",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627481,
+   "url": "https://cido.diba.cat/oposicions/22627481/1-placa-de-technician-to-develop-and-optimize-biodegradable-conductive-inks-30277130001-universitat-politecnica-de-catalunya-upc",
+   "titulo": "1 plaça de Technician to develop and optimize biodegradable conductive inks (30277130001)",
+   "ens": "Universitat Politècnica de Catalunya (UPC)",
+   "referencia": "20261204O80",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22628368,
+   "url": "https://cido.diba.cat/oposicions/22628368/1-placa-de-bibliotecari-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de Bibliotecari",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261204O113",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627197,
+   "url": "https://cido.diba.cat/oposicions/22627197/1-placa-de-phd-studentship-in-physics-informed-generative-ai-for-medical-imaging-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de PhD studentship in physics-informed generative AI for medical imaging",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261204O71",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22627228,
+   "url": "https://cido.diba.cat/oposicions/22627228/1-placa-de-tecnic-mitja-de-suport-enginyeria-biomedica-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de Tècnic mitjà de suport: Enginyeria biomèdica",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261204O73",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22636724,
+   "url": "https://cido.diba.cat/oposicions/22636724/1-placa-dinvestigador-postdoctoral-a-lambit-de-la-citometria-de-flux-del-departament-de-medicina-i-ciencies-de-la-vida-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça d'Investigador postdoctoral a l'àmbit de la Citometria de flux, del Departament de Medicina i Ciències de la Vida",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261204O138",
+   "publicada": "2026-12-04"
+  },
+  {
+   "id": 22604563,
+   "url": "https://cido.diba.cat/oposicions/22604563/1-placa-dauxiliar-tecnic-consorci-del-ter",
+   "titulo": "1 plaça d'Auxiliar tècnic",
+   "ens": "Consorci del Ter",
+   "referencia": "20261203O8",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613643,
+   "url": "https://cido.diba.cat/oposicions/22613643/1-placa-dauxiliar-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Auxiliar administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O185",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613654,
+   "url": "https://cido.diba.cat/oposicions/22613654/1-placa-dauxiliar-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Auxiliar administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O186",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613681,
+   "url": "https://cido.diba.cat/oposicions/22613681/1-placa-dauxiliar-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Auxiliar administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O187",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613819,
+   "url": "https://cido.diba.cat/oposicions/22613819/1-placa-dauxiliar-oficis-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Auxiliar Oficis - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O197",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613125,
+   "url": "https://cido.diba.cat/oposicions/22613125/1-placa-de-farmaceutic-en-farmacia-hospitalaria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Farmacèutic en Farmàcia Hospitalària - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O159",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612334,
+   "url": "https://cido.diba.cat/oposicions/22612334/1-placa-de-metge-especialista-en-aparell-digestiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Aparell Digestiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O106",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612283,
+   "url": "https://cido.diba.cat/oposicions/22612283/1-placa-de-metge-especialista-en-cardiologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cardiologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O102",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612319,
+   "url": "https://cido.diba.cat/oposicions/22612319/1-placa-de-metge-especialista-en-cardiologia-hospital-igualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cardiologia - Hospital Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O105",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612407,
+   "url": "https://cido.diba.cat/oposicions/22612407/1-placa-de-metge-especialista-en-cirurgia-ortopedica-i-traumatologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cirurgia Ortopèdica i Traumatologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O112",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612363,
+   "url": "https://cido.diba.cat/oposicions/22612363/1-placa-de-metge-especialista-en-cirurgia-ortopedica-i-traumatologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cirurgia Ortopèdica i Traumatologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O108",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612388,
+   "url": "https://cido.diba.cat/oposicions/22612388/1-placa-de-metge-especialista-en-cirurgia-ortopedica-i-traumatologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cirurgia Ortopèdica i Traumatologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O111",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612415,
+   "url": "https://cido.diba.cat/oposicions/22612415/1-placa-de-metge-especialista-en-cirurgia-ortopedica-i-traumatologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Cirurgia Ortopèdica i Traumatologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O113",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612444,
+   "url": "https://cido.diba.cat/oposicions/22612444/1-placa-de-metge-especialista-en-geriatria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Geriatria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O115",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612429,
+   "url": "https://cido.diba.cat/oposicions/22612429/1-placa-de-metge-especialista-en-geriatria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Geriatria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O114",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612922,
+   "url": "https://cido.diba.cat/oposicions/22612922/1-placa-de-metge-especialista-en-medicina-familiar-i-comunitaria-o-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Familiar i Comunitària o Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O145",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612898,
+   "url": "https://cido.diba.cat/oposicions/22612898/1-placa-de-metge-especialista-en-medicina-familiar-i-comunitaria-o-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Familiar i Comunitària o Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O144",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612942,
+   "url": "https://cido.diba.cat/oposicions/22612942/1-placa-de-metge-especialista-en-medicina-familiar-i-comunitaria-o-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Familiar i Comunitària o Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O147",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612458,
+   "url": "https://cido.diba.cat/oposicions/22612458/1-placa-de-metge-especialista-en-medicina-intensiva-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Intensiva - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O117",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612534,
+   "url": "https://cido.diba.cat/oposicions/22612534/1-placa-de-metge-especialista-en-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O120",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612664,
+   "url": "https://cido.diba.cat/oposicions/22612664/1-placa-de-metge-especialista-en-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O124",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612680,
+   "url": "https://cido.diba.cat/oposicions/22612680/1-placa-de-metge-especialista-en-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O125",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612707,
+   "url": "https://cido.diba.cat/oposicions/22612707/1-placa-de-metge-especialista-en-medicina-interna-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Medicina Interna - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O126",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612746,
+   "url": "https://cido.diba.cat/oposicions/22612746/1-placa-de-metge-especialista-en-nefrologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Nefrologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O131",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612733,
+   "url": "https://cido.diba.cat/oposicions/22612733/1-placa-de-metge-especialista-en-neurologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Neurologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O129",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612718,
+   "url": "https://cido.diba.cat/oposicions/22612718/1-placa-de-metge-especialista-en-neurologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Neurologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O127",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612768,
+   "url": "https://cido.diba.cat/oposicions/22612768/1-placa-de-metge-especialista-en-pediatria-hospital-digualada-io-cap-nord-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Pediatria - Hospital d'Igualada i/o CAP Nord",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O133",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612780,
+   "url": "https://cido.diba.cat/oposicions/22612780/1-placa-de-metge-especialista-en-pediatria-hospital-digualada-io-cap-nord-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Pediatria - Hospital d'Igualada i/o CAP Nord",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O134",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612797,
+   "url": "https://cido.diba.cat/oposicions/22612797/1-placa-de-metge-especialista-en-pediatria-hospital-digualada-io-cap-nord-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Pediatria - Hospital d'Igualada i/o CAP Nord",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O136",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612827,
+   "url": "https://cido.diba.cat/oposicions/22612827/1-placa-de-metge-especialista-en-psiquiatria-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Psiquiatria - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O139",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612807,
+   "url": "https://cido.diba.cat/oposicions/22612807/1-placa-de-metge-especialista-en-psiquiatria-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Psiquiatria - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O137",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612846,
+   "url": "https://cido.diba.cat/oposicions/22612846/1-placa-de-metge-especialista-en-psiquiatria-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Psiquiatria - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O140",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612869,
+   "url": "https://cido.diba.cat/oposicions/22612869/1-placa-de-metge-especialista-en-radiodiagnostic-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Radiodiagnòstic - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O142",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612858,
+   "url": "https://cido.diba.cat/oposicions/22612858/1-placa-de-metge-especialista-en-radiodiagnostic-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Radiodiagnòstic - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O141",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612883,
+   "url": "https://cido.diba.cat/oposicions/22612883/1-placa-de-metge-especialista-en-urologia-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Metge especialista en Urologia - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O143",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612956,
+   "url": "https://cido.diba.cat/oposicions/22612956/1-placa-de-psicoleg-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O148",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613101,
+   "url": "https://cido.diba.cat/oposicions/22613101/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O157",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613113,
+   "url": "https://cido.diba.cat/oposicions/22613113/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O158",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613069,
+   "url": "https://cido.diba.cat/oposicions/22613069/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O156",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613043,
+   "url": "https://cido.diba.cat/oposicions/22613043/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O154",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613022,
+   "url": "https://cido.diba.cat/oposicions/22613022/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O152",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613008,
+   "url": "https://cido.diba.cat/oposicions/22613008/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O150",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613031,
+   "url": "https://cido.diba.cat/oposicions/22613031/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O153",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613052,
+   "url": "https://cido.diba.cat/oposicions/22613052/1-placa-de-psicoleg-clinic-salut-mental-i-addiccions-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Psicòleg clínic - Salut Mental i Addiccions",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O155",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613523,
+   "url": "https://cido.diba.cat/oposicions/22613523/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O176",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613546,
+   "url": "https://cido.diba.cat/oposicions/22613546/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O179",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613597,
+   "url": "https://cido.diba.cat/oposicions/22613597/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O182",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613505,
+   "url": "https://cido.diba.cat/oposicions/22613505/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O174",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613499,
+   "url": "https://cido.diba.cat/oposicions/22613499/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O173",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613514,
+   "url": "https://cido.diba.cat/oposicions/22613514/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O175",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613535,
+   "url": "https://cido.diba.cat/oposicions/22613535/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O177",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613383,
+   "url": "https://cido.diba.cat/oposicions/22613383/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O171",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613577,
+   "url": "https://cido.diba.cat/oposicions/22613577/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O181",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613567,
+   "url": "https://cido.diba.cat/oposicions/22613567/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O180",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613540,
+   "url": "https://cido.diba.cat/oposicions/22613540/1-placa-de-tecnic-en-cures-auxiliar-dinfermeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Cures Auxiliar d'infermeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O178",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613608,
+   "url": "https://cido.diba.cat/oposicions/22613608/1-placa-de-tecnic-en-diagnostic-per-la-imatge-i-medicina-nuclear-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Diagnòstic per la Imatge i Medicina Nuclear - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O183",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613624,
+   "url": "https://cido.diba.cat/oposicions/22613624/1-placa-de-tecnic-en-enginyeria-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça de Tècnic en Enginyeria - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O184",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613254,
+   "url": "https://cido.diba.cat/oposicions/22613254/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O165",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613301,
+   "url": "https://cido.diba.cat/oposicions/22613301/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O168",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613218,
+   "url": "https://cido.diba.cat/oposicions/22613218/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O163",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613319,
+   "url": "https://cido.diba.cat/oposicions/22613319/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O169",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613232,
+   "url": "https://cido.diba.cat/oposicions/22613232/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O164",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613193,
+   "url": "https://cido.diba.cat/oposicions/22613193/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O162",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613285,
+   "url": "https://cido.diba.cat/oposicions/22613285/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O167",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613276,
+   "url": "https://cido.diba.cat/oposicions/22613276/1-placa-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O166",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613168,
+   "url": "https://cido.diba.cat/oposicions/22613168/1-placa-dinfermer-hospital-digualada-cap-nord-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer - Hospital d'Igualada - CAP Nord",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O161",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613145,
+   "url": "https://cido.diba.cat/oposicions/22613145/1-placa-dinfermer-adjunt-cap-nord-hospital-digualada-cap-nord-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Infermer adjunt Cap Nord - Hospital d'Igualada - CAP Nord",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O160",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613714,
+   "url": "https://cido.diba.cat/oposicions/22613714/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O189",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613808,
+   "url": "https://cido.diba.cat/oposicions/22613808/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O196",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613757,
+   "url": "https://cido.diba.cat/oposicions/22613757/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O192",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613778,
+   "url": "https://cido.diba.cat/oposicions/22613778/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O193",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613744,
+   "url": "https://cido.diba.cat/oposicions/22613744/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O191",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613733,
+   "url": "https://cido.diba.cat/oposicions/22613733/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O190",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613789,
+   "url": "https://cido.diba.cat/oposicions/22613789/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O194",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613693,
+   "url": "https://cido.diba.cat/oposicions/22613693/1-placa-doficial-administratiu-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "1 plaça d'Oficial administratiu - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O188",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22613331,
+   "url": "https://cido.diba.cat/oposicions/22613331/3-places-dinfermer-hospital-digualada-consorci-sanitari-de-lanoia",
+   "titulo": "3 places d'Infermer - Hospital d'Igualada",
+   "ens": "Consorci Sanitari de l'Anoia",
+   "referencia": "20261203O170",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628027,
+   "url": "https://cido.diba.cat/oposicions/22628027/1-placa-deducador-social-residencia-collblanc-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça d'Educador social - Residència Collblanc",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O212",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628057,
+   "url": "https://cido.diba.cat/oposicions/22628057/1-placa-doptometrista-hospital-general-de-lhospitalet-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça d'Optometrista - Hospital General de l'Hospitalet",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O214",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628063,
+   "url": "https://cido.diba.cat/oposicions/22628063/2-places-de-nutricionista-consorci-sanitari-integral-csi",
+   "titulo": "2 places de Nutricionista",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O215",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628207,
+   "url": "https://cido.diba.cat/oposicions/22628207/4-places-de-tecnic-valorador-de-dependencia-io-discapacitat-consorci-sanitari-integral-csi",
+   "titulo": "4 places de Tècnic valorador de dependència i/o discapacitat",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O217",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628051,
+   "url": "https://cido.diba.cat/oposicions/22628051/5-places-de-treballador-social-consorci-sanitari-integral-csi",
+   "titulo": "5 places de Treballador social",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O213",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22628069,
+   "url": "https://cido.diba.cat/oposicions/22628069/9-places-de-fisioterapeuta-consorci-sanitari-integral-csi",
+   "titulo": "9 places de Fisioterapeuta",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261203O216",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609973,
+   "url": "https://cido.diba.cat/oposicions/22609973/1-placa-de-data-manager-research-cancer-area-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Data Manager - Research Cancer Area",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261203O68",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22610000,
+   "url": "https://cido.diba.cat/oposicions/22610000/1-placa-de-r2-i-recognised-researcher-peripheral-nervous-system-research-group-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de R2-I Recognised Researcher (Peripheral Nervous System Research Group)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261203O69",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612449,
+   "url": "https://cido.diba.cat/oposicions/22612449/1-placa-de-consultor-del-gabinet-tecnic-barcelona-generalitat-de-catalunya-agencia-per-a-la-competitivitat-de-lempresa-accio",
+   "titulo": "1 plaça de Consultor del Gabinet Tècnic (Barcelona)",
+   "ens": "Generalitat de Catalunya - Agència per a la Competitivitat de l'Empresa (ACCIÓ)",
+   "referencia": "20261203O116",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614152,
+   "url": "https://cido.diba.cat/oposicions/22614152/1-placa-de-diplomat-arquitecte-tecnic-a-loficina-territorial-a-la-bisbal-demporda-generalitat-de-catalunya-agencia-tributaria-de-catalunya",
+   "titulo": "1 plaça de Diplomat arquitecte tècnic a l'Oficina Territorial a la Bisbal d'Empordà",
+   "ens": "Generalitat de Catalunya - Agència Tributària de Catalunya",
+   "referencia": "20261203O205",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614134,
+   "url": "https://cido.diba.cat/oposicions/22614134/1-plaaa-dadministratiu-per-a-larea-daprenentatge-i-coneixement-gerancia-datencia-primaria-i-a-la-comunitat-de-catalunya-central-generalitat-de-catalunya-institut-catala-de-la-salut-ics",
+   "titulo": "1 plaça d'Administratiu per a l'Àrea d'Aprenentatge i Coneixement - Gerència d'Atenció Primària i a la Comunitat de Catalunya Central",
+   "ens": "Generalitat de Catalunya - Institut Català de la Salut (ICS)",
+   "referencia": "20261203O204",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614213,
+   "url": "https://cido.diba.cat/oposicions/22614213/1-placa-de-facultatiu-especialista-en-medicina-familiar-i-comunitaria-eap-arenys-de-mar-gerencia-datencio-primaria-i-a-la-comunitat-barcelones-nord-i-maresme-generalitat-de-catalunya-institut-catala-de-la-salut-ics",
+   "titulo": "1 plaça de Facultatiu especialista en Medicina Familiar i Comunitària EAP Arenys de Mar - Gerència d'Atenció Primària i a la Comunitat Barcelonès Nord i Maresme",
+   "ens": "Generalitat de Catalunya - Institut Català de la Salut (ICS)",
+   "referencia": "20261203O207",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614178,
+   "url": "https://cido.diba.cat/oposicions/22614178/1-placa-de-tecnic-en-dret-de-proteccio-de-dades-i-privacitat-per-a-la-unitat-de-sistemes-dinformacio-generalitat-de-catalunya-institut-catala-de-la-salut-ics",
+   "titulo": "1 plaça de Tècnic en dret de protecció de dades i privacitat per a la Unitat de Sistemes d'informació",
+   "ens": "Generalitat de Catalunya - Institut Català de la Salut (ICS)",
+   "referencia": "20261203O206",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609857,
+   "url": "https://cido.diba.cat/oposicions/22609857/1-placa-de-patro-dembarcacions-i-tecnic-de-treball-de-camp-la-rapita-generalitat-de-catalunya-institut-de-recerca-i-tecnologia-agroalimentaries-irta",
+   "titulo": "1 plaça de Patró d'embarcacions i tècnic de treball de camp (La Ràpita)",
+   "ens": "Generalitat de Catalunya - Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
+   "referencia": "20261203O65",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612547,
+   "url": "https://cido.diba.cat/oposicions/22612547/1-placa-de-professor-especialista-dactivitats-gimnastiques-lleida-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista d'Activitats gimnàstiques (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O121",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612569,
+   "url": "https://cido.diba.cat/oposicions/22612569/1-placa-de-professor-especialista-de-judo-lleida-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista de judo (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O122",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612787,
+   "url": "https://cido.diba.cat/oposicions/22612787/1-placa-de-professor-especialista-de-piraguisme-la-seu-durgell-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista de Piragüisme (La Seu d'Urgell)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O135",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612738,
+   "url": "https://cido.diba.cat/oposicions/22612738/1-placa-de-professor-especialista-de-programa-openlab-de-tecnologia-de-lesport-i-teoria-de-lentrenament-lleida-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista de Programa openlab de tecnologia de l'esport i teoria de l'entrenament (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O130",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612723,
+   "url": "https://cido.diba.cat/oposicions/22612723/1-placa-de-professor-especialista-destadistica-i-metodologia-de-la-investigacio-lleida-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista d'Estadística i metodologia de la investigació (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O128",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612815,
+   "url": "https://cido.diba.cat/oposicions/22612815/1-placa-de-professor-especialista-destadistica-i-metodologia-la-seu-durgell-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista d'Estadística i Metodologia (La Seu d'Urgell)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O138",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612650,
+   "url": "https://cido.diba.cat/oposicions/22612650/1-placa-de-professor-especialista-dintervencio-educativa-lleida-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista d'Intervenció Educativa (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O123",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612757,
+   "url": "https://cido.diba.cat/oposicions/22612757/1-placa-de-professor-especialista-en-recursos-per-a-la-gestio-i-organitzacio-de-lesport-alt-pirineu-i-aran-generalitat-de-catalunya-institut-nacional-deducacio-fisica-de-catalunya-inefc",
+   "titulo": "1 plaça de Professor especialista en Recursos per a la gestió i organització de l'esport (Alt Pirineu i Aran)",
+   "ens": "Generalitat de Catalunya - Institut Nacional d'Educació Física de Catalunya (INEFC)",
+   "referencia": "20261203O132",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609846,
+   "url": "https://cido.diba.cat/oposicions/22609846/1-placa-despecialista-a-linstitut-clinic-de-nefrologia-i-urologia-icnu-nefrologia-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça d'Especialista a l'Institut Clínic de Nefrologia i Urologia (ICNU) - Nefrologia",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261203O64",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609863,
+   "url": "https://cido.diba.cat/oposicions/22609863/1-placa-dinfermer-hospitalitzacio-hospital-clinic-de-barcelona-hcb",
+   "titulo": "1 plaça d'Infermer hospitalització",
+   "ens": "Hospital Clínic de Barcelona (HCB)",
+   "referencia": "20261203O66",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609661,
+   "url": "https://cido.diba.cat/oposicions/22609661/1-placa-de-tecnic-de-suport-directe-grup-arpalira-tarragona-institut-catala-darqueologia-classica-icac",
+   "titulo": "1 plaça de Tècnic de suport directe - Grup ArPA&LIRA (Tarragona)",
+   "ens": "Institut Català d'Arqueologia Clàssica (ICAC)",
+   "referencia": "20261203O47",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612279,
+   "url": "https://cido.diba.cat/oposicions/22612279/1-placa-danalista-1-especialitat-analisi-qualitativa-barcelona-institut-catala-davaluacio-de-politiques-publiques-ivalua",
+   "titulo": "1 plaça d'Analista 1 (especialitat anàlisi qualitativa) (Barcelona)",
+   "ens": "Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)",
+   "referencia": "20261203O101",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614100,
+   "url": "https://cido.diba.cat/oposicions/22614100/1-placa-danalista-1-especialitat-analisi-qualitativa-barcelona-institut-catala-davaluacio-de-politiques-publiques-ivalua",
+   "titulo": "1 plaça d'Analista 1 (especialitat anàlisi qualitativa) (Barcelona)",
+   "ens": "Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)",
+   "referencia": "20261203O203",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22612267,
+   "url": "https://cido.diba.cat/oposicions/22612267/1-placa-danalista-3-especialitat-analisi-qualitativa-barcelona-institut-catala-davaluacio-de-politiques-publiques-ivalua",
+   "titulo": "1 plaça d'Analista 3 (especialitat anàlisi qualitativa) (Barcelona)",
+   "ens": "Institut Català d'Avaluació de Polítiques Públiques (Ivàlua)",
+   "referencia": "20261203O100",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609709,
+   "url": "https://cido.diba.cat/oposicions/22609709/1-placa-de-postdoctoral-researcher-ab-initio-quantum-transport-in-disordered-and-altermagnetic-materials-institut-catala-de-nanociencia-i-nanotecnologia-icn2",
+   "titulo": "1 plaça de Postdoctoral Researcher - Ab Initio Quantum Transport in Disordered and Altermagnetic Materials",
+   "ens": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "referencia": "20261203O49",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609837,
+   "url": "https://cido.diba.cat/oposicions/22609837/1-placa-de-laboratory-technician-badalona-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Laboratory Technician (Badalona)",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261203O63",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609776,
+   "url": "https://cido.diba.cat/oposicions/22609776/1-placa-de-tecnic-superior-de-sequenciacio-genomica-badalona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça de Tècnic superior de seqüenciació genòmica (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261203O56",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609767,
+   "url": "https://cido.diba.cat/oposicions/22609767/1-placa-dinfermer-de-recerca-projecte-dm1-hub-badalona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça d'Infermer de recerca - Projecte DM1-HUB (Badalona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261203O55",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22610245,
+   "url": "https://cido.diba.cat/oposicions/22610245/1-placa-denginyer-de-processos-junior-ia-i-automatitzacio-institut-dinvestigacio-oncologica-de-vall-dhebron-vhio",
+   "titulo": "1 plaça d'Enginyer de processos júnior - IA i automatització",
+   "ens": "Institut d'Investigació Oncològica de Vall d'Hebron (VHIO)",
+   "referencia": "20261203O82",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609627,
+   "url": "https://cido.diba.cat/oposicions/22609627/1-placa-deu-research-funding-candidate-support-coordinator-and-manager-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça d'EU Research Funding - Candidate Support Coordinator and Manager",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261203O46",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22610078,
+   "url": "https://cido.diba.cat/oposicions/22610078/1-placa-de-tecnic-en-disseny-grafic-per-donar-suport-al-disseny-de-materials-corporatius-institucionals-i-digitals-servei-catala-de-la-salut-catsalut-salut-sant-joan-de-reus-baix-camp",
+   "titulo": "1 plaça de Tècnic en disseny gràfic per donar suport al disseny de materials corporatius, institucionals i digitals",
+   "ens": "Servei Català de la Salut (CatSalut) - Salut Sant Joan de Reus-Baix Camp",
+   "referencia": "20261203O72",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609806,
+   "url": "https://cido.diba.cat/oposicions/22609806/1-placa-de-tecnic-especialista-de-suport-a-la-recerca-amb-destinacio-a-linstitut-de-ciencia-i-tecnologia-ambientals-universitat-autonoma-de-barcelona-uab",
+   "titulo": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Ciència i Tecnologia Ambientals",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261203O60",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614245,
+   "url": "https://cido.diba.cat/oposicions/22614245/1-placa-dinvestigador-postdoctoral-a-la-ufr-de-treball-social-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral a la UFR de Treball Social",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261203O208",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22614319,
+   "url": "https://cido.diba.cat/oposicions/22614319/1-placa-dinvestigador-postdoctoral-al-departament-de-fisica-de-la-materia-condensada-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Física de la Matèria Condensada",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261203O209",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22611349,
+   "url": "https://cido.diba.cat/oposicions/22611349/1-placa-dinvestigador-postdoctoral-al-departament-de-tecnologia-enginyeria-i-ciencia-dels-aliments-universitat-de-lleida-udl",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Tecnologia, Enginyeria i Ciència dels Aliments",
+   "ens": "Universitat de Lleida (UdL)",
+   "referencia": "20261203O91",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22627274,
+   "url": "https://cido.diba.cat/oposicions/22627274/1-placa-dinvestigador-postdoctoral-al-departament-denginyeria-industrial-i-de-ledificacio-universitat-de-lleida-udl",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament d'Enginyeria Industrial i de l'Edificació",
+   "ens": "Universitat de Lleida (UdL)",
+   "referencia": "20261203O211",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22421436,
+   "url": "https://cido.diba.cat/oposicions/22421436/1-placa-de-personal-investigador-dacces-al-departament-de-medicina-i-ciencies-de-la-vida-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de Personal investigador d'accés al Departament de Medicina i Ciències de la vida",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261030O68",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22609899,
+   "url": "https://cido.diba.cat/oposicions/22609899/1-placa-de-postdoctoral-researcher-for-training-development-in-legal-and-fair-ai-in-recruitment-universitat-pompeu-fabra-upf",
+   "titulo": "1 plaça de Postdoctoral Researcher for Training Development in Legal and Fair AI in Recruitment",
+   "ens": "Universitat Pompeu Fabra (UPF)",
+   "referencia": "20261203O67",
+   "publicada": "2026-12-03"
+  },
+  {
+   "id": 22580179,
+   "url": "https://cido.diba.cat/oposicions/22580179/1-placa-de-responsable-de-serveis-financers-ajuntament-de-cerdanyola-del-valles-cerdanyola-promocions-municipals-slu",
+   "titulo": "1 plaça de Responsable de Serveis Financers",
+   "ens": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "referencia": "20261127O49",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22580242,
+   "url": "https://cido.diba.cat/oposicions/22580242/1-placa-de-tecnic-mitja-en-recursos-humans-ajuntament-de-cerdanyola-del-valles-cerdanyola-promocions-municipals-slu",
+   "titulo": "1 plaça de Tècnic mitjà en Recursos Humans",
+   "ens": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "referencia": "20261127O51",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22590392,
+   "url": "https://cido.diba.cat/oposicions/22590392/1-placa-de-director-densenyaments-postobligatoris-consorci-deducacio-de-barcelona-ceb",
+   "titulo": "1 plaça de Director d'Ensenyaments Postobligatoris",
+   "ens": "Consorci d'Educació de Barcelona (CEB)",
+   "referencia": "20261201O13",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602415,
+   "url": "https://cido.diba.cat/oposicions/22602415/1-placa-dadministrative-interntrainee-hamburg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça d'Administrative Intern/Trainee (Hamburg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261202O42",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602483,
+   "url": "https://cido.diba.cat/oposicions/22602483/1-placa-de-jardiner-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Jardiner (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261202O43",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602404,
+   "url": "https://cido.diba.cat/oposicions/22602404/1-placa-de-postdoc-in-ai-driven-microscopy-and-single-cell-genomics-in-the-korbel-lab-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Postdoc in AI Driven Microscopy and Single Cell Genomics in the Korbel Lab (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261202O41",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604269,
+   "url": "https://cido.diba.cat/oposicions/22604269/1-placa-de-cap-de-complexos-industrials-madrid-epe-renfe-operadora",
+   "titulo": "1 plaça de Cap de Complexos Industrials (Madrid)",
+   "ens": "EPE Renfe Operadora",
+   "referencia": "20261202O71",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604285,
+   "url": "https://cido.diba.cat/oposicions/22604285/1-placa-de-cap-de-gestio-dobres-barcelona-epe-renfe-operadora",
+   "titulo": "1 plaça de Cap de gestió d'obres (Barcelona)",
+   "ens": "EPE Renfe Operadora",
+   "referencia": "20261202O73",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602569,
+   "url": "https://cido.diba.cat/oposicions/22602569/1-placa-de-budget-technician-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Budget Technician",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261202O45",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602585,
+   "url": "https://cido.diba.cat/oposicions/22602585/1-placa-de-r1-predoctoral-researcher-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de R1 Predoctoral Researcher",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261202O47",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602576,
+   "url": "https://cido.diba.cat/oposicions/22602576/1-placa-de-r2-i-recognised-researcher-liver-diseases-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de R2-I Recognised Researcher (Liver Diseases)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261202O46",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602025,
+   "url": "https://cido.diba.cat/oposicions/22602025/1-placa-de-researcher-in-apple-and-pear-breeding-for-the-fruit-production-program-lleida-generalitat-de-catalunya-institut-de-recerca-i-tecnologia-agroalimentaries-irta",
+   "titulo": "1 plaça de Researcher in Apple and Pear Breeding for the Fruit Production Program (Lleida)",
+   "ens": "Generalitat de Catalunya - Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
+   "referencia": "20261202O32",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604297,
+   "url": "https://cido.diba.cat/oposicions/22604297/1-placa-dadministratiu-al-servei-territorial-de-transit-de-tarragona-generalitat-de-catalunya-servei-catala-de-transit",
+   "titulo": "1 plaça d'Administratiu al Servei Territorial de Trànsit de Tarragona",
+   "ens": "Generalitat de Catalunya - Servei Català de Trànsit",
+   "referencia": "20261202O74",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604307,
+   "url": "https://cido.diba.cat/oposicions/22604307/1-placa-dadministratiu-al-servei-territorial-de-transit-de-tarragona-generalitat-de-catalunya-servei-catala-de-transit",
+   "titulo": "1 plaça d'Administratiu al Servei Territorial de Trànsit de Tarragona",
+   "ens": "Generalitat de Catalunya - Servei Català de Trànsit",
+   "referencia": "20261202O75",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601887,
+   "url": "https://cido.diba.cat/oposicions/22601887/1-placa-de-catalonia-quantum-academy-cqa-program-communication-manager-institut-de-ciencies-fotoniques-icfo",
+   "titulo": "1 plaça de Catalonia Quantum Academy (CQA) Program & Communication Manager",
+   "ens": "Institut de Ciències Fotòniques (ICFO)",
+   "referencia": "20261202O27",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601911,
+   "url": "https://cido.diba.cat/oposicions/22601911/1-placa-de-head-of-technical-infrastructure-laboratory-technical-coordinator-institut-de-fisica-daltes-energies-ifae",
+   "titulo": "1 plaça de Head of Technical Infrastructure Laboratory (Technical Coordinator)",
+   "ens": "Institut de Física d'Altes Energies (IFAE)",
+   "referencia": "20261202O28",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601926,
+   "url": "https://cido.diba.cat/oposicions/22601926/1-placa-deu-research-project-manager-institut-de-fisica-daltes-energies-ifae",
+   "titulo": "1 plaça d'EU Research Project Manager",
+   "ens": "Institut de Física d'Altes Energies (IFAE)",
+   "referencia": "20261202O29",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601986,
+   "url": "https://cido.diba.cat/oposicions/22601986/1-placa-de-tecnic-de-laboratori-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Tècnic de laboratori",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261202O30",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602535,
+   "url": "https://cido.diba.cat/oposicions/22602535/1-placa-dinvestigador-predoctoral-al-grup-evasio-immunitaria-i-vacunes-virievac-institut-de-recerca-de-la-sida-irsicaixa",
+   "titulo": "1 plaça d'Investigador predoctoral al grup Evasió Immunitària i Vacunes (VIRIEVAC)",
+   "ens": "Institut de Recerca de la Sida (IrsiCaixa)",
+   "referencia": "20261202O44",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604160,
+   "url": "https://cido.diba.cat/oposicions/22604160/1-placa-de-r1b-investigador-predoctoral-prep-2025-miciu-al-grup-de-fisiopatologia-de-les-malalties-relacionades-amb-lipids-institut-de-recerca-de-lhospital-de-la-santa-creu-i-sant-pau",
+   "titulo": "1 plaça de R1B - Investigador predoctoral PREP 2025 MICIU al Grup de Fisiopatologia de les Malalties Relacionades amb Lípids",
+   "ens": "Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau",
+   "referencia": "20261202O64",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601804,
+   "url": "https://cido.diba.cat/oposicions/22601804/1-placa-de-coordinador-post-award-nacional-institut-de-recerca-sant-joan-de-deu-irsjd",
+   "titulo": "1 plaça de Coordinador Post Award Nacional",
+   "ens": "Institut de Recerca Sant Joan de Déu (IRSJD)",
+   "referencia": "20261202O24",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601762,
+   "url": "https://cido.diba.cat/oposicions/22601762/1-placa-de-phd-position-translational-pediatric-cancer-research-institut-de-recerca-sant-joan-de-deu-irsjd",
+   "titulo": "1 plaça de PhD Position - Translational Pediatric Cancer Research",
+   "ens": "Institut de Recerca Sant Joan de Déu (IRSJD)",
+   "referencia": "20261202O22",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601774,
+   "url": "https://cido.diba.cat/oposicions/22601774/1-placa-de-postdoctoral-researcher-in-patient-derived-tumour-models-institut-de-recerca-sant-joan-de-deu-irsjd",
+   "titulo": "1 plaça de Postdoctoral Researcher in Patient-Derived Tumour Models",
+   "ens": "Institut de Recerca Sant Joan de Déu (IRSJD)",
+   "referencia": "20261202O23",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602051,
+   "url": "https://cido.diba.cat/oposicions/22602051/1-placa-de-fieldworker-for-the-shield-project-he-lump-sum-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Fieldworker for the SHIELD project HE LUMP SUM",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261202O33",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602237,
+   "url": "https://cido.diba.cat/oposicions/22602237/1-placa-de-graphic-designer-for-the-ucci-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Graphic Designer for the UCC+i",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261202O38",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602171,
+   "url": "https://cido.diba.cat/oposicions/22602171/1-placa-de-lab-technician-for-la-marato-project-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Lab Technician for La Marató Project",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261202O36",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22602285,
+   "url": "https://cido.diba.cat/oposicions/22602285/1-placa-de-postdoctoral-in-c-match-project-institut-de-salut-global-de-barcelona-isglobal",
+   "titulo": "1 plaça de Postdoctoral in C-MATCH project",
+   "ens": "Institut de Salut Global de Barcelona (ISGlobal)",
+   "referencia": "20261202O39",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601855,
+   "url": "https://cido.diba.cat/oposicions/22601855/1-placa-de-biomedical-research-laboratory-technician-bio-heart-research-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Biomedical Research Laboratory Technician - BIO-HEART Research Group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261202O25",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601872,
+   "url": "https://cido.diba.cat/oposicions/22601872/1-placa-destadistic-tarragona-institut-dinvestigacio-en-ciencies-de-la-salut-germans-trias-i-pujol-igtp",
+   "titulo": "1 plaça d'Estadístic (Tarragona)",
+   "ens": "Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol (IGTP)",
+   "referencia": "20261202O26",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601598,
+   "url": "https://cido.diba.cat/oposicions/22601598/1-placa-de-phd-student-in-satellite-remote-sensing-of-sea-ice-pif-2026-call-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça de PhD Student in Satellite Remote Sensing of Sea Ice - PIF 2026 Call",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261202O17",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601612,
+   "url": "https://cido.diba.cat/oposicions/22601612/1-placa-de-project-gapflow-phd-grant-offer-pif-2026-call-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça de Project GAPFLOW PhD grant offer - PIF 2026 Call",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261202O18",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601637,
+   "url": "https://cido.diba.cat/oposicions/22601637/1-placa-de-project-pescaelolo-phd-grant-offer-pif-2026-call-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça de Project PESCAELOLO PhD grant offer - PIF 2026 Call",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261202O19",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22601672,
+   "url": "https://cido.diba.cat/oposicions/22601672/1-placa-dinternship-offer-grant-application-for-phdpostdoc-ecotoxicology-group-ministerio-de-ciencia-innovacion-y-universidades-consejo-superior-de-investigaciones-cientificas-csic-institut-de-ciencies-del-mar-icm",
+   "titulo": "1 plaça d'Internship Offer & Grant application for PhD/Postdoc - Ecotoxicology group",
+   "ens": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències del Mar (ICM)",
+   "referencia": "20261202O20",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604186,
+   "url": "https://cido.diba.cat/oposicions/22604186/1-placa-danalista-de-mercat-serbia-ministerio-de-industria-comercio-y-turismo-icex-espana-exportacion-e-inversiones",
+   "titulo": "1 plaça d'Analista de mercat (Sèrbia)",
+   "ens": "Ministerio de Industria, Comercio y Turismo - ICEX España Exportación e Inversiones",
+   "referencia": "20261202O66",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604087,
+   "url": "https://cido.diba.cat/oposicions/22604087/1-placa-de-tecnic-especialitzat-a-ladministracio-de-centre-deconomia-i-empresa-universitat-de-barcelona-ub",
+   "titulo": "1 plaça de Tècnic especialitzat a l'Administració de Centre d'Economia i Empresa",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261202O60",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22604059,
+   "url": "https://cido.diba.cat/oposicions/22604059/1-placa-dinvestigador-postdoctoral-al-departament-de-biologia-evolutiva-ecologia-i-ciencies-ambientals-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Biologia Evolutiva, Ecologia i Ciències Ambientals",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261202O59",
+   "publicada": "2026-12-02"
+  },
+  {
+   "id": 22594706,
+   "url": "https://cido.diba.cat/oposicions/22594706/1-placa-dencarregat-de-neteja-ajuntament-de-sabadell-promocio-economica-de-sabadell-sl",
+   "titulo": "1 plaça d'Encarregat de neteja",
+   "ens": "Ajuntament de Sabadell - Promoció Econòmica de Sabadell, SL",
+   "referencia": "20261201O44",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22593271,
+   "url": "https://cido.diba.cat/oposicions/22593271/1-placa-dinvestigador-postdoctoral-en-ecologia-fungica-forestal-per-al-grup-de-recerca-en-ecosistemes-forestals-globals-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça d'Investigador postdoctoral en ecologia fúngica forestal per al Grup de Recerca en Ecosistemes Forestals Globals",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261201O19",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22593258,
+   "url": "https://cido.diba.cat/oposicions/22593258/1-placa-dinvestigador-postdoctoral-per-al-grup-de-recerca-en-ecosistemes-forestals-globals-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça d'Investigador postdoctoral per al Grup de Recerca en Ecosistemes Forestals Globals",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261201O18",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22593970,
+   "url": "https://cido.diba.cat/oposicions/22593970/1-placa-dinvestigador-principal-senior-investigador-distingit-centre-de-regulacio-genomica-crg",
+   "titulo": "1 plaça d'Investigador principal sènior - Investigador distingit",
+   "ens": "Centre de Regulació Genòmica (CRG)",
+   "referencia": "20261201O35",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594203,
+   "url": "https://cido.diba.cat/oposicions/22594203/1-placa-de-general-counsel-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de General Counsel (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261201O38",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594725,
+   "url": "https://cido.diba.cat/oposicions/22594725/1-placa-de-director-de-sistemes-dinformacio-i-tic-corporacio-de-salut-del-maresme-i-la-selva",
+   "titulo": "1 plaça de Director de Sistemes d'Informació i TIC",
+   "ens": "Corporació de Salut del Maresme i la Selva",
+   "referencia": "20261201O45",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594276,
+   "url": "https://cido.diba.cat/oposicions/22594276/1-placa-de-research-technician-group-of-biomedical-research-in-gynecology-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Research Technician (Group of Biomedical Research in Gynecology)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261201O41",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594227,
+   "url": "https://cido.diba.cat/oposicions/22594227/1-placa-de-research-technician-peripheral-nervous-system-group-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Research Technician (Peripheral Nervous System Group)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261201O39",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594240,
+   "url": "https://cido.diba.cat/oposicions/22594240/1-placa-de-study-coordinator-peripheral-nervous-system-research-group-fundacio-hospital-universitari-vall-dhebron-institut-de-recerca-huvh-ir",
+   "titulo": "1 plaça de Study Coordinator (Peripheral Nervous System Research Group)",
+   "ens": "Fundació Hospital Universitari Vall d'Hebron - Institut de Recerca (HUVH IR)",
+   "referencia": "20261201O40",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597325,
+   "url": "https://cido.diba.cat/oposicions/22597325/1-plaaa-de-consultor-sanior-de-descarbonitzacia-industrial-per-al-projecte-europeu-apleh2c-a-larea-dambits-estratagics-de-la-secretaria-executiva-generalitat-de-catalunya-agancia-per-a-la-competitivitat-de-lempresa-accia",
+   "titulo": "1 plaça de Consultor sènior de Descarbonització Industrial per al projecte europeu APLEH2C, a l'àrea d'Àmbits Estratègics de la Secretaria Executiva",
+   "ens": "Generalitat de Catalunya - Agència per a la Competitivitat de l'Empresa (ACCIÓ)",
+   "referencia": "20261201O90",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597344,
+   "url": "https://cido.diba.cat/oposicions/22597344/1-placa-dadministratiu-generalitat-de-catalunya-centre-de-la-propietat-forestal-cpf",
+   "titulo": "1 plaça d'Administratiu",
+   "ens": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+   "referencia": "20261201O91",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597382,
+   "url": "https://cido.diba.cat/oposicions/22597382/2-places-denginyer-forestal-santa-perpetua-de-mogoda-generalitat-de-catalunya-centre-de-la-propietat-forestal-cpf",
+   "titulo": "2 places d'Enginyer forestal (Santa Perpètua de Mogoda)",
+   "ens": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+   "referencia": "20261201O94",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596624,
+   "url": "https://cido.diba.cat/oposicions/22596624/1-placa-de-tecnic-superior-2-a-larea-de-fotogrametria-generalitat-de-catalunya-institut-cartografic-i-geologic-de-catalunya-icgc",
+   "titulo": "1 plaça de Tècnic superior 2 a l'àrea de Fotogrametria",
+   "ens": "Generalitat de Catalunya - Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+   "referencia": "20261201O64",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596679,
+   "url": "https://cido.diba.cat/oposicions/22596679/3-places-de-tecnic-1-a-larea-de-fotogrametria-generalitat-de-catalunya-institut-cartografic-i-geologic-de-catalunya-icgc",
+   "titulo": "3 places de Tècnic 1 a l'àrea de Fotogrametria",
+   "ens": "Generalitat de Catalunya - Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+   "referencia": "20261201O65",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597701,
+   "url": "https://cido.diba.cat/oposicions/22597701/1-placa-despecialista-en-gestio-de-recursos-humans-barcelona-generalitat-de-catalunya-institut-catala-del-sol-incasol",
+   "titulo": "1 plaça d'Especialista en gestió de recursos humans (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Català del Sòl (INCASOL)",
+   "referencia": "20261201O103",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597197,
+   "url": "https://cido.diba.cat/oposicions/22597197/1-plaaa-de-personal-madic-especialista-en-medicina-nuclear-a-larea-de-medicina-nuclear-a-la-direccia-clanica-territorial-de-diagnastic-per-la-imatge-i-medicina-nuclear-de-lidi-girona-generalitat-de-catalunya-institut-de-diagnastic-per-la-imatge-idi",
+   "titulo": "1 plaça de Personal mèdic especialista en medicina nuclear a l'Àrea de Medicina Nuclear a la Direcció Clínica Territorial de Diagnòstic per la Imatge i Medicina Nuclear de l'IDI - Girona",
+   "ens": "Generalitat de Catalunya - Institut de Diagnòstic per la Imatge (IDI)",
+   "referencia": "20261201O88",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596560,
+   "url": "https://cido.diba.cat/oposicions/22596560/8-places-de-tecnic-en-cures-auxiliars-dinfermeria-per-a-lhospital-datencio-intermedia-generalitat-de-catalunya-parc-sanitari-pere-i-virgili-pspv",
+   "titulo": "8 places de Tècnic en cures auxiliars d'infermeria per a l'Hospital d'Atenció Intermèdia",
+   "ens": "Generalitat de Catalunya - Parc Sanitari Pere i Virgili (PSPV)",
+   "referencia": "20261201O63",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594114,
+   "url": "https://cido.diba.cat/oposicions/22594114/1-placa-de-group-leader-position-in-ai-and-data-science-for-bioengineering-institut-de-bioenginyeria-de-catalunya-ibec",
+   "titulo": "1 plaça de Group Leader Position in AI and Data Science for Bioengineering",
+   "ens": "Institut de Bioenginyeria de Catalunya (IBEC)",
+   "referencia": "20261201O36",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594187,
+   "url": "https://cido.diba.cat/oposicions/22594187/1-placa-de-tecnic-de-laboratori-en-formacio-institut-de-recerca-contra-la-leucemia-josep-carreras",
+   "titulo": "1 plaça de Tècnic de laboratori en formació",
+   "ens": "Institut de Recerca contra la Leucèmia Josep Carreras",
+   "referencia": "20261201O37",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22491364,
+   "url": "https://cido.diba.cat/oposicions/22491364/1-placa-dauxiliary-support-animal-facility-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça d'Auxiliary Support - Animal Facility",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261112O83",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22593333,
+   "url": "https://cido.diba.cat/oposicions/22593333/1-placa-de-postdoctoral-researcher-hereditary-cancer-group-institut-dinvestigacio-biomedica-de-bellvitge-idibell",
+   "titulo": "1 plaça de Postdoctoral Researcher - Hereditary Cancer Group",
+   "ens": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "referencia": "20261201O22",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597113,
+   "url": "https://cido.diba.cat/oposicions/22597113/1-plaaa-de-practiques-a-larea-de-comunicacia-i-mitjans-barcelona-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Comunicació i mitjans (Barcelona)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O85",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597117,
+   "url": "https://cido.diba.cat/oposicions/22597117/1-plaaa-de-practiques-a-larea-de-polatiques-pabliques-barcelona-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Polítiques públiques (Barcelona)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O86",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597109,
+   "url": "https://cido.diba.cat/oposicions/22597109/1-plaaa-de-practiques-a-larea-de-relacions-institucionals-i-protocol-barcelona-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Relacions institucionals i protocol (Barcelona)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O84",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597105,
+   "url": "https://cido.diba.cat/oposicions/22597105/1-plaaa-de-practiques-a-larea-de-relacions-internacionals-delegacions-del-govern-a-lexterior-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals (Delegacions del Govern a l'exterior)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O83",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22597121,
+   "url": "https://cido.diba.cat/oposicions/22597121/1-plaaa-de-practiques-a-larea-de-relacions-internacionals-i-ambit-juradic-barcelona-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals i àmbit jurídic (Barcelona)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O87",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596920,
+   "url": "https://cido.diba.cat/oposicions/22596920/1-plaaa-de-practiques-a-larea-de-relacions-internacionals-i-cooperacia-al-desenvolupament-barcelona-universitat-autanoma-de-barcelona-uab",
+   "titulo": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals i cooperació al desenvolupament (Barcelona)",
+   "ens": "Universitat Autònoma de Barcelona (UAB)",
+   "referencia": "20261201O68",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596319,
+   "url": "https://cido.diba.cat/oposicions/22596319/1-placa-dinvestigador-postdoctoral-al-departament-de-biologia-evolutiva-ecologia-i-ciencies-ambientals-irbio-ub-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador postdoctoral al Departament de Biologia Evolutiva, Ecologia i Ciències Ambientals (IRBIo-UB)",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261201O56",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22596432,
+   "url": "https://cido.diba.cat/oposicions/22596432/1-placa-dinvestigador-predoctoral-en-formacio-per-al-projecte-pid2024-157190nb-c21-universitat-de-barcelona-ub",
+   "titulo": "1 plaça d'Investigador predoctoral en formació per al projecte PID2024-157190NB-C21",
+   "ens": "Universitat de Barcelona (UB)",
+   "referencia": "20261201O62",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22593316,
+   "url": "https://cido.diba.cat/oposicions/22593316/1-placa-de-tecnic-datraccio-i-seleccio-data-driven-recruiting-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça de Tècnic d'Atracció i Selecció (Data-Driven Recruiting)",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261201O21",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22594285,
+   "url": "https://cido.diba.cat/oposicions/22594285/1-placa-dinvestigador-junior-per-al-projecte-encasa-del-grup-de-recerca-carenet-universitat-oberta-de-catalunya-uoc",
+   "titulo": "1 plaça d'Investigador júnior per al projecte ENCASA del grup de recerca CareNet",
+   "ens": "Universitat Oberta de Catalunya (UOC)",
+   "referencia": "20261201O42",
+   "publicada": "2026-12-01"
+  },
+  {
+   "id": 22582956,
+   "url": "https://cido.diba.cat/oposicions/22582956/2-places-de-tecnic-administratiu-centrals-i-infraestructures-per-a-la-mobilitat-i-les-activitats-logistiques-cimalsa",
+   "titulo": "2 places de Tècnic administratiu",
+   "ens": "Centrals i Infraestructures per a la Mobilitat i les Activitats Logístiques (CIMALSA)",
+   "referencia": "20261130O16",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22586638,
+   "url": "https://cido.diba.cat/oposicions/22586638/1-placa-de-doctorat-en-canvi-climatic-gestio-forestal-i-biodiversitat-en-les-suredes-mediterranies-projecte-corklink-centre-de-ciencia-i-tecnologia-forestal-de-catalunya-ctfc",
+   "titulo": "1 plaça de Doctorat en Canvi climàtic, gestió forestal i biodiversitat en les suredes mediterrànies - Projecte CORKLINK",
+   "ens": "Centre de Ciència i Tecnologia Forestal de Catalunya (CTFC)",
+   "referencia": "20261130O19",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22588770,
+   "url": "https://cido.diba.cat/oposicions/22588770/1-placa-de-terapeuta-ocupacional-per-al-centre-sociosanitari-frederica-montseny-consorci-de-salut-i-datencio-social-de-catalunya",
+   "titulo": "1 plaça de Terapeuta ocupacional per al Centre Sociosanitari Frederica Montseny",
+   "ens": "Consorci de Salut i d'Atenció Social de Catalunya",
+   "referencia": "20261130O44",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589535,
+   "url": "https://cido.diba.cat/oposicions/22589535/1-placa-de-science-education-and-public-engagement-trainee-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Science Education and Public Engagement Trainee (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261130O76",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589592,
+   "url": "https://cido.diba.cat/oposicions/22589592/1-placa-de-senior-application-security-engineer-hinxton-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Senior Application Security Engineer (Hinxton)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261130O78",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589621,
+   "url": "https://cido.diba.cat/oposicions/22589621/1-placa-de-software-developer-pythondjango-genomic-laboratory-information-management-system-lims-heidelberg-consorci-parc-de-recerca-biomedica-de-barcelona-prbb-european-molecular-biology-laboratory-embl",
+   "titulo": "1 plaça de Software Developer (Python/Django) - Genomic Laboratory Information Management System - LIMS (Heidelberg)",
+   "ens": "Consorci Parc de Recerca Biomèdica de Barcelona (PRBB) - European Molecular Biology Laboratory (EMBL)",
+   "referencia": "20261130O79",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22588974,
+   "url": "https://cido.diba.cat/oposicions/22588974/1-placa-de-personal-medic-especialista-en-digestologia-suplencies-consorci-sanitari-de-terrassa",
+   "titulo": "1 plaça de Personal mèdic especialista en Digestologia (suplències)",
+   "ens": "Consorci Sanitari de Terrassa",
+   "referencia": "20261130O53",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593775,
+   "url": "https://cido.diba.cat/oposicions/22593775/1-placa-de-mosso-de-neteja-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça de Mosso de neteja",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O91",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593934,
+   "url": "https://cido.diba.cat/oposicions/22593934/1-placa-de-suport-administratiu-consorci-sanitari-integral-csi",
+   "titulo": "1 plaça de Suport administratiu",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O96",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593860,
+   "url": "https://cido.diba.cat/oposicions/22593860/10-places-de-netejador-consorci-sanitari-integral-csi",
+   "titulo": "10 places de Netejador",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O93",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593714,
+   "url": "https://cido.diba.cat/oposicions/22593714/2-places-de-conserge-consorci-sanitari-integral-csi",
+   "titulo": "2 places de Conserge",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O90",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593959,
+   "url": "https://cido.diba.cat/oposicions/22593959/2-places-de-suport-auxiliar-consorci-sanitari-integral-csi",
+   "titulo": "2 places de Suport auxiliar",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O97",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22593391,
+   "url": "https://cido.diba.cat/oposicions/22593391/5-places-dajudant-de-magatzem-consorci-sanitari-integral-csi",
+   "titulo": "5 places d'Ajudant de magatzem",
+   "ens": "Consorci Sanitari Integral (CSI)",
+   "referencia": "20261130O89",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589048,
+   "url": "https://cido.diba.cat/oposicions/22589048/1-placa-de-metge-especialista-en-angiologia-i-cirurgia-vascular-per-a-lhospital-sant-jaume-de-calella-corporacio-de-salut-del-maresme-i-la-selva",
+   "titulo": "1 plaça de Metge especialista en Angiologia i Cirurgia Vascular per a l'Hospital Sant Jaume de Calella",
+   "ens": "Corporació de Salut del Maresme i la Selva",
+   "referencia": "20261130O57",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589118,
+   "url": "https://cido.diba.cat/oposicions/22589118/1-placa-de-tecnic-de-gestio-forestal-amposta-tarragona-forestal-catalana-sa",
+   "titulo": "1 plaça de Tècnic de gestió forestal (Amposta-Tarragona)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261130O61",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589146,
+   "url": "https://cido.diba.cat/oposicions/22589146/1-placa-de-tecnic-especialista-superior-tic-barcelona-forestal-catalana-sa",
+   "titulo": "1 plaça de Tècnic especialista superior TIC (Barcelona)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261130O63",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589091,
+   "url": "https://cido.diba.cat/oposicions/22589091/1-placa-doficial-1a-despais-naturals-protegits-al-parc-natural-dels-ports-roquetes-tarragona-forestal-catalana-sa",
+   "titulo": "1 plaça d'Oficial 1a d'espais naturals protegits al Parc Natural dels Ports (Roquetes - Tarragona)",
+   "ens": "Forestal Catalana, SA",
+   "referencia": "20261130O59",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22589493,
+   "url": "https://cido.diba.cat/oposicions/22589493/1-placa-denginyer-de-recerca-modelitzacio-predictiva-per-a-xarxes-no-terrestres-autonomes-ntn-projecte-cortant-fundacio-i2cat-internet-i-innovacio-digital-a-catalunya",
+   "titulo": "1 plaça d'Enginyer de recerca - Modelització Predictiva per a Xarxes No Terrestres Autònomes (NTN) - Projecte CORTANT",
+   "ens": "Fundació i2CAT, Internet i Innovació Digital a Catalunya",
+   "referencia": "20261130O75",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22588842,
+   "url": "https://cido.diba.cat/oposicions/22588842/1-plaaa-de-responsable-1-area-intelligancia-artificial-fundacia-ticsalut",
+   "titulo": "1 plaça de Responsable 1 Àrea Intel·ligència Artificial",
+   "ens": "Fundació Ticsalut",
+   "referencia": "20261130O49",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22588798,
+   "url": "https://cido.diba.cat/oposicions/22588798/1-placa-de-tecnic-senior-1-coordinador-de-larea-de-formacio-i-administracio-de-loficina-del-delegat-de-proteccio-de-dades-barcelona-fundacio-ticsalut",
+   "titulo": "1 plaça de Tècnic sènior 1 coordinador de l'àrea de formació i administració de l'Oficina del Delegat de Protecció de Dades (Barcelona)",
+   "ens": "Fundació Ticsalut",
+   "referencia": "20261130O46",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22588821,
+   "url": "https://cido.diba.cat/oposicions/22588821/1-placa-de-tecnic-senior-1-especialitzat-en-entitats-de-recerca-per-loficina-del-delegat-de-proteccio-de-dades-odpd-fundacio-ticsalut",
+   "titulo": "1 plaça de Tècnic sènior 1 especialitzat en entitats de recerca per L'Oficina del Delegat de Protecció de Dades (ODPD)",
+   "ens": "Fundació Ticsalut",
+   "referencia": "20261130O48",
+   "publicada": "2026-11-30"
+  },
+  {
+   "id": 22594655,
+   "url": "https://cido.diba.cat/oposicions/22594655/1-placa-de-tecnic-superior-barcelona-generalitat-de-catalunya-institut-cartografic-i-geologic-de-catalunya-icgc",
+   "titulo": "1 plaça de Tècnic superior (Barcelona)",
+   "ens": "Generalitat de Catalunya - Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+   "referencia": "20261130O107",
+   "publicada": "2026-11-30"
+  }
+ ]
+}

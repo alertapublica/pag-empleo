@@ -1,0 +1,77 @@
+{
+ "ref": 223360,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223360?selectorServicio=bolsa_empleo&selectorget=223360",
+ "titulo": "ADMINISTRACIÓN TRIBUTARIA",
+ "plazas": [
+  "Convocadas: 5",
+  "Libres: 5",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "CANARIAS",
+  "Titulación": "Doctor/a, Licenciado/a, Ingeniero/a, o Arquitecto/a.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Agencia Tributaria Canaria"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Cuerpo Superior de Administradores, Escala de Administradores Tributarios",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Tener la nacionalidad española.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965",
+   "enlaces": [
+    "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 26/01/2027 Hasta el 26/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965",
+   "enlaces": [
+    "https://sede.gobiernodecanarias.org/tributos/ov/publico/procedimientos/tramite/8965"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANARIAS",
+   "fecha": "2026-11-20",
+   "titulo": "RESOLUCIÓN de 9 de noviembre de 2026, de la Presidenta, por la que se convocan las pruebas selectivas para el ingreso, por el sistema general de acceso libre y promoción interna, a la Escala de Administración Tributaria del Cuerpo Superior de Administración (Grupo A, Subgrupo A1).",
+   "enlaces": [
+    "https://www.gobiernodecanarias.org/boc/2026/234/4062.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2027-01-26",
+ "plazo_fin": "2027-01-26",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "5"
+ },
+ "leida": "2026-11-21T02:07:30+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-24T02:07:27+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-26"
+  }
+ ]
+}

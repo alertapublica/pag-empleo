@@ -1,0 +1,59 @@
+{
+ "ref": 222877,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222877?selectorServicio=bolsa_empleo&selectorget=222877",
+ "titulo": "JURISTA LINGÜISTA",
+ "plazas": [
+  "Convocadas: 154",
+  "Libres: 154",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "INTERNACIONAL",
+  "Titulación": "Ver en la convocatoria",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "UNIÓN EUROPEA"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "EPSO/AD/431/26 — BG — Juristas lingüistas de lengua búlgara (12) EPSO/AD/431/26 — DE — Juristas lingüistas de lengua alemana (30) EPSO/AD/431/26 — EL — Juristas lingüistas de lengua griega (20) EPSO/AD/431/26 — ES — Juristas lingüistas de lengua española (20) EPSO/AD/431/26 — GA — Juristas lingüistas de lengua irlandesa (30) EPSO/AD/431/26 — MT — Juristas lingüistas de lengua maltesa (10) EPSO/AD/431/26 — NL — Juristas lingüistas de lengua neerlandesa (20) EPSO/AD/431/26 — RO — Juristas lingüistas de lengua rumana (12)",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://epso.europa.eu/es",
+   "enlaces": [
+    "https://epso.europa.eu/es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 22/10/2026 Hasta el 25/11/2026. Plazo para la presentación de candidaturas: 25 de noviembre de 2026 a las 12.00 horas del mediodía (hora de Luxemburgo)",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARIO OFICIAL DE LA UNIÓN EUROPEA",
+   "fecha": "2026-10-21",
+   "titulo": "Convocatoria de oposiciones generales — EPSO/AD/431/26 — BG — Juristas lingüistas de lengua búlgara (AD 7) — EPSO/AD/431/26 — DE — Juristas lingüistas de lengua alemana (AD 7) — EPSO/AD/431/26 — EL — Juristas lingüistas de lengua griega (AD 7) — EPSO/AD/431/26 — ES — Juristas lingüistas de lengua española (AD 7) — EPSO/AD/431/26 — GA — Juristas lingüistas de lengua irlandesa (AD 7) — EPSO/AD/431/26 — MT — Juristas lingüistas de lengua maltesa (AD 7) — EPSO/AD/431/26 — NL — Juristas lingüistas de lengua neerlandesa (AD 7) — EPSO/AD/431/26 — RO — Juristas lingüistas de lengua rumana (AD 7)",
+   "enlaces": [
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ:C_202605283"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-22",
+ "plazo_fin": "2026-11-25",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "1",
+  "idsAmbitogeografico": "1"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-07T02:07:34+00:00"
+}

@@ -1,0 +1,74 @@
+{
+ "ref": 223605,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223605?selectorServicio=bolsa_empleo&selectorget=223605",
+ "titulo": "AYUDANTES TECNICOS",
+ "plazas": [
+  "Convocadas: 18",
+  "Libres: 17",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Técnico Superior Educación Infantil.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Educación Especial",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.larioja.org/empleo-publico/es",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 14/09/2026 Hasta el 09/10/2026. (20) días hábiles",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general",
+   "enlaces": [
+    "https://www.larioja.org/empleo-publico/es/oposiciones/administracion-general"
+   ]
+  },
+  "Seguimiento": {
+   "texto": "04/12/2026: CORRECCIÓN DE ERRORES EDUCACIÓN ESPECIAL:corrección de errores en la relación provisional de personas admitidas y excluidas del Cuerpo de Ayudante Técnico (FA.14/23-26) https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43734891-1-PDF-581337-X 25/11/2026: ADMITIDOS Y/O EXCLUIDOS PROVISIONAL EDUCACIÓN ESPECIAL: relación provisional de personas admitidas y excluidas del Cuerpo de Ayudante Técnico (FA.14/23-26) https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43529164-1-PDF-581127 06/10/2026: CORRECCIÓN DE ERRORES EDUCACIÓN INFANTIL Y EDUCACIÓN ESPECIAL: corrección de errores de las resoluciones de la convocatorias de las pruebas selectivas del Cuerpo de Ayudante Técnico (FA.13/23-26) y (FA.14/23-26) https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42500058-1-PDF-579892",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43734891-1-PDF-581337-X",
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43529164-1-PDF-581127",
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42500058-1-PDF-579892"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": null,
+   "titulo": "Resolución 2148/2026, de 9 de septiembre, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo de Ayudante Técnico. Escala: Educación Especial por el turno libre, y plazas por el sistema de promoción interna vertical (FA. 14/23-26).",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42145350-1-PDF-579645-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-09-14",
+ "plazo_fin": "2026-10-09",
+ "codigos": {
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-12-09T02:07:33+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

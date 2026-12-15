@@ -1,0 +1,63 @@
+{
+ "ref": 223019,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223019?selectorServicio=bolsa_empleo&selectorget=223019",
+ "titulo": "AYUDANTE TECNICO DE AGENTES FORESTALES",
+ "plazas": [
+  "Convocadas: 6",
+  "Libres: 4",
+  "Internas: 2",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "Técnico Superior en Gestión Forestal y del Medio Natural o equivalentes: - Técnico Superior en Gestión y Organización de los Recursos Naturales y Paisajísticos - Técnico Especialista en Explotación Forestal, rama agraria - Técnico Especialista en Aprovechamientos Forestales y Conservación de la Naturaleza, rama agraria. Técnico Superior de la Familia Profesional Seguridad y Medio Ambiente o equivalente: - Técnico Superior en Educación y Control Ambiental - Técnico Superior en Coordinación de Emergencias y Protección Civil - Técnico Superior en Química y Salud Ambiental",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Estar en posesión de los permisos de conducción A2 y B. Ver restantes requisitos en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "www.larioja.org/",
+   "enlaces": [
+    "www.larioja.org/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "www.larioja.org/empleopublico",
+   "enlaces": [
+    "www.larioja.org/empleopublico"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA RIOJA",
+   "fecha": "2026-10-30",
+   "titulo": "Resolución 2556/2026 de 27 de octubre, de la Consejería de Hacienda, Gobernanza Pública, Sociedad Digital y Portavocía del Gobierno, por la que se convocan pruebas selectivas para la provisión de plazas vacantes del Cuerpo de Ayudante Técnico de Agentes Forestales por el turno libre, y por el sistema de promoción interna (FA.15/24-26).",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=42998127-1-PDF-580507-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "3",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-12-09T02:07:33+00:00"
+}

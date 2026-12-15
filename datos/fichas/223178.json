@@ -1,0 +1,63 @@
+{
+ "ref": 223178,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223178?selectorServicio=bolsa_empleo&selectorget=223178",
+ "titulo": "TÉCNICO DE GRADO MEDIO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "MADRID, COMUNIDAD DE",
+  "Titulación": "Grado en Ingeniería Agrícola, Grado en Ingeniería Forestal, Ingeniero Técnico Agrícola, Ingeniero Técnico Forestal o equivalentes.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Inst. Madrileño de Invest. y Desarrollo Rural, Agrario y Alimentario (IMIDRA)"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://sede.comunidad.madrid/",
+   "enlaces": [
+    "https://sede.comunidad.madrid/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 11/11/2026 Hasta el 19/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.comunidad.madrid/oferta-empleo/cobertura-interina-tecnico-grado-medio-1#make-actions",
+   "enlaces": [
+    "https://sede.comunidad.madrid/oferta-empleo/cobertura-interina-tecnico-grado-medio-1#make-actions"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-11-10",
+   "titulo": "RESOLUCIÓN de 29 de octubre de 2026, de la Directora-Gerente del Instituto Madrileño de Investigación y Desarrollo Rural, Agrario y Alimentario (IMIDRA), por la que se convoca para su cobertura interina un puesto de trabajo vacante y se prevé la constitución de la lista de espera.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/10/BOCM-20261110-28.PDF"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-11",
+ "plazo_fin": "2026-11-19",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "13"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-01T02:07:29+00:00"
+}

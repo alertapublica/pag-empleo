@@ -1,0 +1,66 @@
+{
+ "ref": 223206,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223206?selectorServicio=bolsa_empleo&selectorget=223206",
+ "titulo": "MÉDICO DE FAMILIA EQUIPOS DE ATENCIÓN PRIMARIA",
+ "plazas": [
+  "Convocadas: 45",
+  "Libres: 15",
+  "Internas: 26",
+  "Discapacidad general: 4",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "RIOJA, LA",
+  "Titulación": "P. Licenciado Sanitario (LOPS) -Titulado especialista en Ciencias de la Salud: Medicina Familiar y Comunitaria",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Servicio Riojano de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Médico de Familia de Equipo en Atención Primaria en el Servicio Riojano de Salud",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.riojasalud.es",
+   "enlaces": [
+    "https://www.riojasalud.es"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 13/11/2026 Hasta el 14/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas/detalle-convocatoria/1102",
+   "enlaces": [
+    "https://gamera.riojasalud.es/meritoteca/convocatorias-publicas/detalle-convocatoria/1102"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": null,
+   "titulo": "Resolución de 9 de noviembre de la Dirección de Recursos Humanos de la Gerencia del Servicio Riojano de Salud por la que se aprueba la convocatoria específica del proceso selectivo para el acceso a la condición de personal estatutario fijo de la categoría de Médico de Familia de Equipo en Atención Primaria en el Servicio Riojano de Salud, correspondiente a la Oferta de Empleo Público del año 2026.",
+   "enlaces": [
+    "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=43245522-1-PDF-580831-X"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-13",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "17"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00"
+}

@@ -1,0 +1,61 @@
+{
+ "ref": 223064,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223064?selectorServicio=bolsa_empleo&selectorget=223064",
+ "titulo": "FACULTATIVOS MÉDICOS Y TÉCNICOS",
+ "plazas": [
+  "Convocadas: 3",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "PAÍS VASCO",
+  "Titulación": "Licenciado/a o equivalente en Medicina y Cirugía y la especialidad requerida para el desempeño del puesto funcional al que se accede",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Osakidetza-Servicio Vasco de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Facultativo/a especialista médico/a-técnico/a radiofísica hospitalaria",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 02/11/2026 Hasta el 27/11/2026. hasta las 14.00 horas",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/",
+   "enlaces": [
+    "https://www.osakidetza.euskadi.eus/ope-2023-2024-2025/webosk00-procon/es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PAÍS VASCO",
+   "fecha": "2026-10-30",
+   "titulo": "RESOLUCIÓN 1687/2026, de 1 de octubre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se aprueban las bases específicas que han de regir el proceso selectivo para la adquisición del vínculo estatutario fijo en la categoría de radiofísico/a hospitalario/a (puesto funcional de facultativo/a especialista médico/a-técnico/a radiofísica hospitalaria) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+   "enlaces": [
+    "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604585a.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-02",
+ "plazo_fin": "2026-11-27",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "16"
+ },
+ "leida": "2026-11-15T08:23:06+00:00",
+ "comprobada": "2026-12-11T02:07:32+00:00"
+}

@@ -1,0 +1,78 @@
+{
+ "ref": 223389,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223389?selectorServicio=bolsa_empleo&selectorget=223389",
+ "titulo": "GRUPO IV",
+ "plazas": [
+  "Convocadas: 9",
+  "Libres: 9",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN FIJA",
+  "Órgano convocante": "Universidad Nacional de Educación a Distancia"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Grupo IV, nivel B, en la Unidad de Servicios Generales I. Conserjería",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos/ptgas/laboral/convocatorias-libres-laborales/2025/GIV-Conserjer%C3%ADa-9-plazas.html",
+   "enlaces": [
+    "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos/ptgas/laboral/convocatorias-libres-laborales/2025/GIV-Conserjer%C3%ADa-9-plazas.html"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 24/11/2026 Hasta el 23/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos.html",
+   "enlaces": [
+    "https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos.html"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-23",
+   "titulo": "Resolución de 10 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plazas de personal laboral, Grupo IV, Nivel B.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/23/pdfs/BOE-A-2026-24559.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-24",
+ "plazo_fin": "2026-12-23",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-24T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-27T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-23"
+  }
+ ]
+}

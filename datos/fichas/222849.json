@@ -1,0 +1,72 @@
+{
+ "ref": 222849,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222849?selectorServicio=bolsa_empleo&selectorget=222849",
+ "titulo": "ESCALA ESPECIAL TÉCNICA",
+ "plazas": [
+  "Bolsa de Empleo"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "MADRID",
+  "Titulación": "Título de Grado, Diplomado/a Universitario/a, Arquitecto/a Técnico/a, Ingeniero/a Técnico/a o equivalente, o en condiciones de obtener en la fecha en que finalice el plazo de presentación de solicitudes.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INTERINIDAD",
+  "Órgano convocante": "Universidad Autónoma de Madrid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Escala Especial Técnica de Laboratorios de Investigación y Docencia de la Universidad Autónoma de Madrid (A2).",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uam.es/uam/ptgas/concursos-oposiciones-bolsas/convocatoria-proceso-selectivo-lista-espera-escala-especial-tecnica-de-laboratorios-investigacion-docencia-octubre-2026",
+   "enlaces": [
+    "https://www.uam.es/uam/ptgas/concursos-oposiciones-bolsas/convocatoria-proceso-selectivo-lista-espera-escala-especial-tecnica-de-laboratorios-investigacion-docencia-octubre-2026"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 21/10/2026 Hasta el 18/11/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.uam.es/sede/procesoselectivos",
+   "enlaces": [
+    "https://sede.uam.es/sede/procesoselectivos"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID",
+   "fecha": "2026-10-20",
+   "titulo": "RESOLUCIÓN de 8 de octubre de 2026, de la Universidad Autónoma de Madrid, por la que se convoca proceso selectivo para elaborar una lista de espera de funcionarios/as interinos/as de la Escala Especial Técnica de Laboratorios de Investigación y Docencia de la Universidad Autónoma de Madrid.",
+   "enlaces": [
+    "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/20/BOCM-20261020-14.PDF"
+   ]
+  },
+  {
+   "diario": "WEB ORGANISMO",
+   "fecha": "2026-10-20",
+   "titulo": "RESOLUCIÓN DE LA UNIVERSIDAD AUTÓNOMA DE MADRID, POR LA QUE SE CONVOCAN PRUEBAS SELECTIVAS PARA ELABORAR UNA LISTA DE ESPERA DE FUNCIONARIOS/AS INTERINOS/AS DE LA ESCALA ESPECIAL TÉCNICA DE LABORATORIOS DE INVESTIGACIÓN Y DOCENCIA DE LA UNIVERSIDAD AUTÓNOMA DE MADRID.",
+   "enlaces": [
+    "https://www.uam.es/uam/media/doc/1607056287484/ico373-bases-interinos-a2-eet-lid-fmc.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-21",
+ "plazo_fin": "2026-11-18",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "13",
+  "idsProvincia": "28"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-11-30T02:07:26+00:00"
+}

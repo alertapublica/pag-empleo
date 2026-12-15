@@ -1,0 +1,82 @@
+{
+ "ref": 223601,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223601?selectorServicio=bolsa_empleo&selectorget=223601",
+ "titulo": "OFICIAL",
+ "plazas": [
+  "Convocadas: 4",
+  "Libres: 3",
+  "Internas: 0",
+  "Discapacidad general: 1",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Graduado en Educación Secundaria Obligatoria o titulación equivalente",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Alicante/Alacant"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Oficial/a de Vías Públicas y Obras",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "Se reserva 1 plaza para personas con diversidad funcional PSÍQUICA/MENTAL con un grado igualo superior al 33 %, además de las 3 de acceso libre.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://w3.alicante.es/rrhh/oposiciones/",
+   "enlaces": [
+    "https://w3.alicante.es/rrhh/oposiciones/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 07/12/2026 Hasta el 07/01/2027.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sedeelectronica.alicante.es/",
+   "enlaces": [
+    "https://sedeelectronica.alicante.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-12-04",
+   "titulo": "Resolución de 8 de octubre de 2026, del Ayuntamiento de Alacant/Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25516.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-12-07",
+ "plazo_fin": "2027-01-07",
+ "codigos": {
+  "idsGrupo": "4",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "3"
+ },
+ "leida": "2026-12-05T02:07:30+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-09T02:07:33+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2027-01-07"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "ref": 223417,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223417?selectorServicio=bolsa_empleo&selectorget=223417",
+ "titulo": "PERSONAL INVESTIGADOR PREDOCTORAL EN FORMACIÓN",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "CASTELLÓN",
+  "Titulación": "Estar en posesión de las titulaciones universitarias oficiales de grado y máster: - - Grado en Estudios Ingleses o grado en Filología Inglesa o equivalentes. Máster Universitario en Profesor/a de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanzas de Idiomas o el Máster Universitario en Lengua Inglesa para el Comercio Internacional.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Jaume I de Castellón"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyectos de generación de conocimiento y actuaciones para la formación de personal investigador predoctoral asociadas a estos proyectos de innovación 2024-2027.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.uji.es/seu/info-adm/tao/",
+   "enlaces": [
+    "https://www.uji.es/seu/info-adm/tao/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 25/11/2026 Hasta el 10/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "http://www.registre.uji.es/",
+   "enlaces": [
+    "http://www.registre.uji.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": "2026-11-24",
+   "titulo": "RESOLUCIÓN de 16 de noviembre de 2026, del Vicerrectorado de Investigación, por la que se convoca una oferta pública de contratos de personal investigador predoctoral en formación, enmarcada dentro de convocatoria de tramitación anticipada para el año 2025 del procedimiento de concesión de ayudas a proyectos de generación de conocimiento y actuaciones para la formación de personal investigador predoctoral asociadas a estos proyectos de innovación 2024-2027.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/24/pdf/2026_36221_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-25",
+ "plazo_fin": "2026-12-10",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10",
+  "idsProvincia": "12"
+ },
+ "leida": "2026-11-25T02:07:27+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-28T02:07:24+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-10"
+  }
+ ]
+}

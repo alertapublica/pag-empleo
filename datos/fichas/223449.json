@@ -1,0 +1,86 @@
+{
+ "ref": 223449,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223449?selectorServicio=bolsa_empleo&selectorget=223449",
+ "titulo": "TÉCNICO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "VALLADOLID",
+  "Titulación": "Diplomatura Universitaria, Grado o Licenciatura en Enfermería, Biología, Farmacia o Química, o el título que habilite para el ejercicio de esta profesión regulada.",
+  "Tipo de personal": "PERSONAL FUNCIONARIO",
+  "Tipo de vía": "INGRESO LIBRE",
+  "Órgano convocante": "Ayuntamiento de Valladolid"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Técnico de Salud Pública",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid-tablon-oficial.buscar?formName=searchForm&searchType=0&sortIndex=861&text=T%C3%A9cnico+de+Salud+P%C3%BAblica&S_REMITENTE_min=&S_TEMA_EDICTO_min=&OEP_TIPO_min=&S_TIPO_DOC_min=&ACTIVATIONDATE_min=&ACTIVATIONDATE_max=&search=Buscar",
+   "enlaces": [
+    "https://www.valladolid.gob.es/es/tablon-oficial/ayuntamiento-valladolid-tablon-oficial.buscar?formName=searchForm&searchType=0&sortIndex=861&text=T%C3%A9cnico+de+Salud+P%C3%BAblica&S_REMITENTE_min=&S_TEMA_EDICTO_min=&OEP_TIPO_min=&S_TIPO_DOC_min=&ACTIVATIONDATE_min=&ACTIVATIONDATE_max=&search=Buscar"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 16/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sede.valladolid.es/opencms/system/modules/sede/elements/secciones/index",
+   "enlaces": [
+    "https://sede.valladolid.es/opencms/system/modules/sede/elements/secciones/index"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL ESTADO",
+   "fecha": "2026-11-26",
+   "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de Valladolid, referente a la convocatoria para proveer una plaza",
+   "enlaces": [
+    "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24870.pdf"
+   ]
+  },
+  {
+   "diario": "BOLETÍN OFICIAL DE LA PROVINCIA",
+   "fecha": "2026-11-20",
+   "titulo": "Convocatoria para la provisión, mediante acceso libre, de una plaza de Técnico/a Medio de Salud Pública, correspondiente a la Oferta de Empleo Público del año 2024, en la plantilla del Ayuntamiento de Valladolid.",
+   "enlaces": [
+    "https://bop.sede.diputaciondevalladolid.es/boletines/2026/noviembre/20/BOPVA-A-2026-03424.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-16",
+ "codigos": {
+  "idsGrupo": "2",
+  "idsPersonal": "1",
+  "idsAdminconvocante": "3",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "7",
+  "idsProvincia": "47"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-16"
+  }
+ ]
+}

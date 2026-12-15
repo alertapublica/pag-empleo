@@ -1,0 +1,70 @@
+{
+ "ref": 223286,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223286?selectorServicio=bolsa_empleo&selectorget=223286",
+ "titulo": "INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "ALICANTE",
+  "Titulación": "Licenciado en Economía, licenciado en Administración y Dirección de Empresas, así como otras titulaciones cuyo plan de estudios pueda considerarse equivalente o ii) grado en Economía, grado en Administración y Dirección de Empresas, así como otras titulaciones cuyo plan de estudios pueda considerarse equivalente",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Alicante"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Formación",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyectos «Resiliencia, productividad y riesgo para un crecimiento sostenible e inclusivo» y «From School to Old Age: Understanding Inequality Before, During, and After Working Life». Referencia: I-PI 84-26.",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://ssp.ua.es/es/",
+   "enlaces": [
+    "https://ssp.ua.es/es/"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 18/11/2026 Hasta el 01/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://seuelectronica.ua.es/",
+   "enlaces": [
+    "https://seuelectronica.ua.es/"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "DIARI OFICIAL DE LA COMUNITAT VALENCIANA",
+   "fecha": null,
+   "titulo": "RESOLUCIÓN de 9 de noviembre de 2026, del Rectorado, por la que se convoca un proceso selectivo para la contratación temporal de personal de investigación de la categoría de personal investigador en formación para colaborar con los proyectos «Resiliencia, productividad y riesgo para un crecimiento sostenible e inclusivo» y «From School to Old Age: Understanding Inequality Before, During, and After Working Life». Referencia: I-PI 84-26.",
+   "enlaces": [
+    "https://dogv.gva.es/datos/2026/11/17/pdf/2026_35381_es.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-18",
+ "plazo_fin": "2026-12-01",
+ "codigos": {
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "10"
+ },
+ "leida": "2026-11-18T02:07:27+00:00",
+ "comprobada": "2026-12-13T02:07:31+00:00"
+}

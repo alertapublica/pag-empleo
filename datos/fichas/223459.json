@@ -1,0 +1,81 @@
+{
+ "ref": 223459,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223459?selectorServicio=bolsa_empleo&selectorget=223459",
+ "titulo": "PERSONAL INVESTIGADOR",
+ "plazas": [
+  "Convocadas: 0",
+  "Libres: 0",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "NAVARRA, COMUNIDAD FORAL DE",
+  "Titulación": "Grado con al menos 300 ECTS, máster, licenciatura, arquitectura, ingeniería o titulaciones correspondientes al nivel 3 del Marco Español de Cualificaciones para la Educación Superior (MECES)",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad Pública de Navarra"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Colaborador de proyecto, con carácter preeminentemente investigador.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver en la convocatoria.",
+   "enlaces": []
+  },
+  "Observaciones": {
+   "texto": "proyecto de investigación: \"000/717–Recursos fitogenéticos: prospección, conservación, identificación, caracterización genética y evaluación agronómica de variedades y clones de especies leñosas\".",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.unavarra.es/sede/tablon-electronico",
+   "enlaces": [
+    "https://www.unavarra.es/sede/tablon-electronico"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 30/11/2026 Hasta el 14/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://sedeelectronica.unavarra.es/oficina/tramites/acceso.do?id=8734&block=PDI-RR-HH_1096&blockType=AREAS_SEDE&entity=1096",
+   "enlaces": [
+    "https://sedeelectronica.unavarra.es/oficina/tramites/acceso.do?id=8734&block=PDI-RR-HH_1096&blockType=AREAS_SEDE&entity=1096"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE NAVARRA",
+   "fecha": "2026-11-27",
+   "titulo": "RESOLUCIÓN 2853/2026, de 19 de noviembre, del vicerrector de Investigación de la Universidad Pública de Navarra, por la que se convoca proceso selectivo para la contratación indefinida, mediante la modalidad de contrato de actividades científico-técnicas, de personal investigador en el marco de la línea de investigación \"000/717–Recursos fitogenéticos: prospección, conservación, identificación, caracterización genética y evaluación agronómica de variedades y clones de especies leñosas\".",
+   "enlaces": [
+    "https://bon.navarra.es/es/anuncio/-/texto/2026/237/22"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-30",
+ "plazo_fin": "2026-12-14",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "15"
+ },
+ "leida": "2026-11-28T02:07:24+00:00",
+ "comprobada": "2026-12-15T02:07:28+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-12-01T02:07:29+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-14"
+  }
+ ]
+}

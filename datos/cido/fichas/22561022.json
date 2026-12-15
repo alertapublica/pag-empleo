@@ -1,0 +1,52 @@
+{
+ "id": 22561022,
+ "url": "https://cido.diba.cat/oposicions/22561022/1-placa-despecialista-doficis-al-servei-dadministracio-barcelona-generalitat-de-catalunya-biblioteca-de-catalunya",
+ "ens": "Generalitat de Catalunya - Biblioteca de Catalunya",
+ "titulo": "1 plaça d'Especialista d'oficis al Servei d'Administració (Barcelona)",
+ "campos": {
+  "Identificador": "20261125O38",
+  "Expedient": "CLT377-26",
+  "Inici de presentació de sol·licituds": "25/11/2026",
+  "Finalització de presentació de sol·licituds": "07/12/2026",
+  "Sistema de selecció": "Concurs o valoració de mèrits",
+  "Tipus de personal": "Laboral temporal",
+  "Grup de titulació o assimilat": "C1 - Batxillerat, FP 2n grau, cicles formatius grau superior",
+  "Titulació requerida": "Títol de batxillerat, títol de tècnic superior corresponent a cicles formatius de grau superior, títol de tècnic especialista corresponent a formació professional de 2n grau o equivalent",
+  "Altres requisits": "Nivell B2 de català",
+  "Matèries": "Obres / Manteniment",
+  "Observacions": "Segons els requisits de participació, té prioritat el personal laboral fix de la Generalitat de Catalunya i, excepcionalment, qualsevol persona que tingui la titulació requerida",
+  "Web de l'ens convocant": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal",
+  "Accés al tràmit": "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idioma=ca_ES&idServei=BCATRHSOLC"
+ },
+ "enlaces": {
+  "Web de l'ens convocant": [
+   "https://web.gencat.cat/ca/generalitat/treballar-generalitat/ofertes-treball-temporal"
+  ],
+  "Accés al tràmit": [
+   "https://ovt.gencat.cat/gsitgf/AppJava/traint/renderitzar.do?reqCode=inicial&set-locale=ca_ES&idioma=ca_ES&idServei=BCATRHSOLC"
+  ]
+ },
+ "plazo_fin": "2026-12-07",
+ "estat": "Termini obert",
+ "publicaciones": [
+  {
+   "fecha": "2026-11-25",
+   "butlleti": "TA",
+   "numero": "0",
+   "descripcion": "Bases específiques. Convocatòria",
+   "enlaces": [
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/132967.pdf",
+    "https://documents.dadesobertes.gencat.cat/ofertes-treball/docs/1/132967.pdf"
+   ]
+  }
+ ],
+ "rss": {
+  "id": 22561022,
+  "url": "https://cido.diba.cat/oposicions/22561022/1-placa-despecialista-doficis-al-servei-dadministracio-barcelona-generalitat-de-catalunya-biblioteca-de-catalunya",
+  "titulo": "1 plaça d'Especialista d'oficis al Servei d'Administració (Barcelona)",
+  "ens": "Generalitat de Catalunya - Biblioteca de Catalunya",
+  "referencia": "20261125O38",
+  "publicada": "2026-11-25"
+ },
+ "leida": "2026-12-05T02:47:48+00:00"
+}

@@ -1,0 +1,74 @@
+{
+ "ref": 223448,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=223448?selectorServicio=bolsa_empleo&selectorget=223448",
+ "titulo": "TÉCNICO DE APOYO",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "LOCAL",
+  "Provincia": "LAS PALMAS",
+  "Titulación": "Titulación en el marco de la formación profesional del sistema educativo (Grupo III): Técnico Superior.",
+  "Tipo de personal": "PERSONAL LABORAL",
+  "Tipo de vía": "CONTRATACIÓN TEMPORAL",
+  "Órgano convocante": "Universidad de Las Palmas de Gran Canaria"
+ },
+ "secciones": {
+  "Requisitos": {
+   "texto": "Ver en la convocatoria",
+   "enlaces": []
+  },
+  "Más información": {
+   "texto": "https://www.ulpgc.es/vinvestigacion/convocatorias-idi-rrhh-tecnicos-apoyo",
+   "enlaces": [
+    "https://www.ulpgc.es/vinvestigacion/convocatorias-idi-rrhh-tecnicos-apoyo"
+   ]
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 27/11/2026 Hasta el 11/12/2026.",
+   "enlaces": []
+  },
+  "Pruebas Selectivas": {
+   "texto": "https://administracion.ulpgc.es/catalog/t/b156fd3c-1ce1-4ab8-82dd-6975e3de6a52",
+   "enlaces": [
+    "https://administracion.ulpgc.es/catalog/t/b156fd3c-1ce1-4ab8-82dd-6975e3de6a52"
+   ]
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DE CANARIAS",
+   "fecha": "2026-11-26",
+   "titulo": "RESOLUCIÓN de 11 de noviembre de 2026, por la que se aprueba la convocatoria 2026 de contratos de Personal Técnico de Apoyo y Gestores de la Investigación para los Institutos Universitarios de Investigación IUMA, IUCES, IOCAG, IUSA y ECOAQUA.",
+   "enlaces": [
+    "https://www.gobiernodecanarias.org/boc/2026/238/4154.html"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-11-27",
+ "plazo_fin": "2026-12-11",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "2",
+  "idsAdminconvocante": "4",
+  "idsAmbitogeografico": "4",
+  "idsCcaa": "5",
+  "idsProvincia": "35"
+ },
+ "leida": "2026-11-27T02:07:33+00:00",
+ "comprobada": "2026-12-14T02:07:30+00:00",
+ "cambios": [
+  {
+   "fecha": "2026-11-30T02:07:26+00:00",
+   "campos": [
+    "disposiciones",
+    "codigos"
+   ],
+   "plazo_fin_anterior": "2026-12-11"
+  }
+ ]
+}

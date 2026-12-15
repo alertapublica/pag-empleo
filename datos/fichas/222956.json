@@ -1,0 +1,55 @@
+{
+ "ref": 222956,
+ "url": "https://administracion.gob.es/empleopublico/resultados-empleo/detalle-empleo;r=222956?selectorServicio=bolsa_empleo&selectorget=222956",
+ "titulo": "FACULTATIVO ESPECIALISTA DE ÁREA",
+ "plazas": [
+  "Convocadas: 1",
+  "Libres: 1",
+  "Internas: 0",
+  "Discapacidad general: 0",
+  "Discapacidad intelectual: 0"
+ ],
+ "campos": {
+  "Ámbito geográfico": "AUTONÓMICO",
+  "Comunidad Autónoma": "ASTURIAS, PRINCIPADO DE",
+  "Titulación": "Licenciado o Graduado en las titulaciones que den acceso a la especialidad,",
+  "Tipo de personal": "PERSONAL ESTATUTARIO, MILITAR, OTRO",
+  "Tipo de vía": "ESTATUTARIA",
+  "Órgano convocante": "Consejería de Salud"
+ },
+ "secciones": {
+  "Descripción": {
+   "texto": "Servicio de Genética y Genómica, Área de Gestión Clínica de laboratorio de Medicina.",
+   "enlaces": []
+  },
+  "Requisitos": {
+   "texto": "Ver requisitos en la base de la convocatoria",
+   "enlaces": []
+  },
+  "Plazo de presentación": {
+   "texto": "Desde el 28/10/2026 Hasta el 17/11/2026. 15 días hábiles",
+   "enlaces": []
+  }
+ },
+ "disposiciones": [
+  {
+   "diario": "BOLETÍN OFICIAL DEL PRINCIPADO DE ASTURIAS",
+   "fecha": "2026-10-27",
+   "titulo": "ResoluCión de 15 de octubre de 2026, de la Gerencia del Área de salud ii Centro-suroccidente del servicio de salud del Principado de Asturias, por la que se convoca la cobertura temporal de una plaza de Facultativo especia lista de Área, en el servicio de Genética y Genómica, Área de Gestión Clínica de laboratorio de Medicina.",
+   "enlaces": [
+    "https://miprincipado.asturias.es/bopa/2026/10/27/2026-08495.pdf"
+   ]
+  }
+ ],
+ "plazo_inicio": "2026-10-28",
+ "plazo_fin": "2026-11-17",
+ "codigos": {
+  "idsGrupo": "1",
+  "idsPersonal": "3",
+  "idsAdminconvocante": "2",
+  "idsAmbitogeografico": "3",
+  "idsCcaa": "3"
+ },
+ "leida": "2026-11-17T02:07:27+00:00",
+ "comprobada": "2026-11-29T02:07:35+00:00"
+}
